@@ -13,7 +13,7 @@ earlier deterministic audit and must not be substituted for the ten-run tables.
 
 ## A1: Sparse generative-coding operator
 
-Control: UCP-PSE/SGCO. Treatments: full-vector DE/rand/1/bin, PSO, and GA.
+Control: UCP-PEA/SGCO. Treatments: full-vector DE/rand/1/bin, PSO, and GA.
 Keep the surrogate policy and parallel framework fixed. Use the comparison
 driver's `standard_de`, `standard_pso`, and `standard_ga` choices or a dedicated
 operator build with otherwise identical flags. The interpretation is limited

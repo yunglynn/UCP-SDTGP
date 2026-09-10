@@ -1,191 +1,125 @@
-# UCP-PSE
+# UCP-PEA
 
-Source code, four-scale datasets, baseline adaptations, ablation settings and
-reproducibility material for *Policy-Guided Generative Coding Evolution for
-Million-Scale Cloud-Edge-Device Collaborative Task Scheduling*.
+Source code and reproducibility materials for million-scale cloud-edge-device
+collaborative task scheduling. **UCP-PEA** is the current algorithm name;
+**UCP-PSE** is the legacy name retained in historical logs and the repository URL.
 
-## Algorithm overview
+The method combines a sparse generative-coding operator, a lightweight hybrid
+surrogate, a uniform control policy and MPI parallel search. Scheduling solutions
+use random keys for cloud/edge placement, compute-resource assignment,
+manufacturing-device assignment and operation priority. Policies learn online;
+no pretrained model is required.
 
-UCP-PSE is a Uniform Control Policy-Guided Parallel Sparse Evolution framework
-for large cloud-edge-device collaborative scheduling. A scheduling solution is
-encoded as random keys covering manufacturing-device assignment, operation
-priority, cloud/edge placement and compute-resource assignment.
+## Revised comparison
 
-The framework contains four main components:
+The comparison now includes **ten baseline methods**: MadDE, QPHH, FCA-G,
+SoEA-BBRL, HGA, Bi-Population CDE, AMTSA, NL-SHADE-LBC, SLPSO-ARS and **MetaDE**.
+There are eleven methods including UCP-PEA.
 
-1. **Sparse generative-coding operator.** Only selected variables or complete
-   task-associated blocks are modified. Directional evolution, local
-   perturbation and problem-guided transformations are combined without a
-   full-dimensional update at every step.
-2. **Lightweight hybrid surrogate.** A 24-feature representation feeds nearest
-   neighbor, binary-classifier and RBF estimators plus two-stage residual
-   correction. Promising or uncertain candidates are audited with the exact
-   scheduling objective; every final reported solution is exact.
-3. **Uniform control policy.** State-dependent policies learn sampling,
-   perturbation, guidance and surrogate actions from cost-aware improvement
-   rewards. No offline training is required.
-4. **Parallel sparse evolution.** Eight MPI subpopulations search independently,
-   retain local verified archives and exchange their best solutions through a
-   ring every ten generations.
+| Tasks | Factories | Cloud / edge / industrial resources | Decision variables |
+|---:|---:|---:|---:|
+| 1,000 | 1 | 16 / 4 / 64 | 12,000 |
+| 10,000 | 10 | 160 / 40 / 640 | 120,000 |
+| 100,000 | 100 | 1,600 / 400 / 6,400 | 1,200,000 |
+| 1,000,000 | 1,000 | 16,000 / 4,000 / 64,000 | 12,000,000 |
 
-The public benchmark contains `10^3`, `10^4`, `10^5` and `10^6`
-computational/manufacturing task pairs. The million-task case uses compact
-geometry and one active individual per MPI rank to control memory use.
+The four scales are used in the paper comparison. The separate fixed-seed
+canonical checks and million-task stress-test conventions remain documented in
+[EXPERIMENT_RUNBOOK.md](EXPERIMENT_RUNBOOK.md).
 
-## Repository contents
+| Paper artifact | Published data | Runs per scale |
+|---|---|---:|
+| Tables III–IV | [All eleven methods](results/paper_inputs/tables_iii_iv.csv), printed mean/SD | 10 |
+| Figs. 2–4 | Archived three-run baseline summaries + first three MetaDE seeds | 3 |
+| Fig. 5 | Archived baseline mean trajectories + MetaDE mean trajectories | 10 |
+| MetaDE reproduction | [40 raw logs and summaries](results/metade_shared_10x_20260908) | 10 |
 
-| Path | Purpose |
-|---|---|
-| `CED_schedule/` | UCP-PSE, policy, surrogate and exact scheduling objective |
-| `standalone_ced/` | Seven standalone matched-budget baseline adaptations |
-| `data/` | Metadata, checksums and power data; matrices are Release assets |
-| `tools/` | Dataset generators, downloader, experiment and summary scripts |
-| `docs/` | Function guides, baseline provenance, ablations and dataset manual |
-| `EXPERIMENT_RUNBOOK.md` | Canonical configuration and reporting contract |
+Tables and convergence plots originate from distinct archived campaigns;
+rounded table values must not be substituted for curve endpoints. See
+[experiment provenance](docs/EXPERIMENT_RESULTS.md) for units and limitations.
 
-All published C/C++ and shell sources contain paragraph-level comments. The
-nine comparison algorithms are matched-budget CED adaptations; they are not
-claimed to be exact reproductions of the source papers' native benchmarks.
+## Requirements and data
 
-## Requirements
+- C++17 compiler and MPI (`mpic++`, `mpirun`), eight MPI processes.
+- `zsh`, `rg`, `curl`, `gzip`, `shasum` for the experiment/data scripts.
+- Python 3 for MetaDE summaries; NumPy and Matplotlib for plotting.
+- Legally installed **Times New Roman** for figure regeneration. The published
+  SVGs embed glyph outlines and can be viewed without installing the font.
 
-- A C++17 compiler
-- An MPI implementation providing `mpic++` and `mpirun`
-- Eight available MPI processes
-- `curl`, `gzip` and `shasum` for dataset installation
-- Approximately 1 GB free disk space for downloaded and expanded datasets
-
-The paper configuration uses `-O2`, `MAXGEN=50`, `POPSIZE=8`, eight MPI
-processes and the seed rules in `EXPERIMENT_RUNBOOK.md`.
-
-## 1. Clone and download all datasets
-
-The expanded `10^5` and `10^6` matrices exceed normal Git file limits, so all
-four matrices are distributed through the public
-[`datasets-v1` Release](https://github.com/yunglynn/UCP-PSE/releases/tag/datasets-v1).
-
-```bash
+```sh
 git clone https://github.com/yunglynn/UCP-PSE.git
 cd UCP-PSE
+# Download only when matrices are absent. Existing local datasets can be reused.
 tools/download_datasets.sh
-```
-
-The downloader resumes interrupted transfers, verifies the compressed assets,
-extracts them into `data/`, and verifies the expanded files again. Before any
-experiment, the following command must succeed:
-
-```bash
 (cd data && shasum -a 256 -c SHA256SUMS)
 ```
 
-## 2. Build UCP-PSE
+Matrices remain in the [datasets-v1 release](https://github.com/yunglynn/UCP-PSE/releases/tag/datasets-v1).
+The dataset files and checksums are unchanged by this update.
 
-Build the three formal baseline scales and the optional million-task stress
-test from the repository root:
+## Build and run UCP-PEA
 
-```bash
+Read the runbook before compiling/running. The paper's component-policy build is:
+
+```sh
 mkdir -p build
 for scale in 1000 10000 100000 1000000; do
-  mpic++ -std=c++17 -O2 -DUSE_MPI \
-    -DTNUM=$scale -DMAXGEN=50 -DPOPSIZE=8 -DVERBOSE_OUTPUT=0 \
-    CED_schedule/main.cpp \
-    CED_schedule/Multimethod.cpp \
-    CED_schedule/MultimethodMeme.cpp \
-    CED_schedule/Problems.cpp \
-    -o build/ucp_pse_t${scale}
+  mpic++ -std=c++17 -O2 -DUSE_MPI -DTNUM=$scale \
+    -DMAXGEN=50 -DPOPSIZE=8 -DVERBOSE_OUTPUT=0 -DPAPER_COMPONENT_POLICY=1 \
+    CED_schedule/main.cpp CED_schedule/Multimethod.cpp \
+    CED_schedule/MultimethodMeme.cpp CED_schedule/Problems.cpp \
+    -o build/ucp_pea_t${scale}
 done
+mpirun -np 8 build/ucp_pea_t1000
 ```
 
-The default data paths are relative to the repository:
+Use a clean shell without `CED_*` overrides for a canonical fixed-seed check.
+The accepted ten-run scripts explicitly use seeds 20260616–20260625 for the
+paper comparison. `The best solution` is exactly verified. `Time` is search-loop
+time, excluding data loading, initialization/prewarming, final verification and
+MPI startup/shutdown. Equal generation limits do not imply equal evaluation counts.
 
-```text
-data/datamatrix_1000
-data/datamatrix_10000
-data/datamatrix_100000
-data/datamatrix_1000000_compact
-```
+## Reproduce the comparisons
 
-To use a matrix elsewhere, add a compile-time override such as:
-
-```bash
--DDATA_FILE_PATH='"/absolute/path/to/datamatrix_10000"'
-```
-
-## 3. Run UCP-PSE
-
-The canonical baseline uses eight MPI ranks and no experiment environment
-overrides:
-
-```bash
-env -u CED_SEED \
-    -u CED_GLOBAL_SEARCH_ENABLED \
-    -u CED_GLOBAL_SEARCH_ALG \
-    -u CED_MEME_SEARCH_MODE \
-    mpirun -np 8 build/ucp_pse_t1000
-```
-
-Replace `1000` with `10000` or `100000` for the other formal scales.
-`1000000` is the optional compact stress test and must be reported separately
-from the canonical three-scale baseline.
-
-Critical output fields are:
-
-```text
-The best solution = ...
-Time = ... s
-```
-
-`The best solution` is recomputed with the exact scheduling objective and
-reduced across MPI ranks. `Time` is algorithm search-loop time. Do not replace
-it with shell wall-clock time in the main result table.
-
-## 4. Run repeated paper comparisons
-
-The ten-run comparison of UCP-PSE and the nine paper baselines is automated by:
-
-```bash
+```sh
+# UCP-PEA and the original nine baselines:
 tools/run_component_vs_nine_metrics_10x.sh
+# MetaDE, preserving the published logs by writing new runs elsewhere:
+METADE_RESULTS_DIR="$PWD/results/metade_new_runs" tools/run_metade_shared_10x.sh
+METADE_RESULTS_DIR="$PWD/results/metade_new_runs" python3 tools/summarize_metade_shared.py
+# Validate/rebuild the archived MetaDE summaries without running optimization:
+python3 tools/summarize_metade_shared.py
+# Regenerate the accepted compact Times New Roman Figs. 2–5:
+python3 tools/plot_paper_figures.py
 ```
 
-It uses the four scales and paired seeds `20260616` through `20260625`. Review
-the script and `docs/BASELINES_GUIDE.md` before running: the experiment is much
-larger than the single canonical check, and every method must use the same
-budget, data, process count and exact final audit.
+Set `MPICXX` and `MPIRUN` when MPI is not on PATH. Plotting fails explicitly if
+Times New Roman cannot be found; an installed `.ttf` can be supplied through
+`TIMES_NEW_ROMAN_FONT`. No silent font substitution is used.
 
-The nine baseline rows are MadDE, QPHH, FCA-G, SoEA-BBRL, HGA,
-Bi-Population CDE, AMTSA, NL-SHADE-LBC and SLPSO-ARS. Seven have standalone
-drivers under `standalone_ced/`; NL-SHADE-LBC and SLPSO-ARS use
-`CED_schedule/main_recent_algorithms.cpp`.
+MetaDE retains its six control parameters and DE operators. Its inner search is
+replaced with two single-candidate evaluations, one for the current parameter
+setting and one for a newly generated setting, using the same starting solution
+and reference population. The setting producing the better exact objective is
+retained. See the [MetaDE protocol](docs/METADE_PROTOCOL.md) for the shared
+population layout, reference-slot adaptation and evaluation accounting.
 
-## 5. Generate new datasets
+## Figures
 
-The published matrices should be used for paper reproduction. New robustness
-instances can be generated with:
+[Fig. 2](results/metade_shared_10x_20260908/fig2_with_metade_review.svg) ·
+[Fig. 3](results/metade_shared_10x_20260908/fig3_with_metade_review.svg) ·
+[Fig. 4](results/metade_shared_10x_20260908/fig4_with_metade_review.svg) ·
+[Fig. 5](results/metade_shared_10x_20260908/fig5_with_metade_review.svg)
 
-```bash
-c++ -std=c++17 -O2 tools/main_industrial_benchmark_dense.cpp \
-  -o build/generate_dense
-c++ -std=c++17 -O2 tools/main_industrial_benchmark_compact.cpp \
-  -o build/generate_compact
+## Documentation
 
-build/generate_dense 1000 data/new_datamatrix_1000
-build/generate_compact 1000000 data/new_datamatrix_1000000_compact
-```
+- [Paper-to-code index](docs/INDEX.md)
+- [UCP-PEA implementation](docs/UCP_PEA_GUIDE.md)
+- [Ten baseline implementations](docs/BASELINES_GUIDE.md)
+- [Five ablation studies](docs/ABLATIONS_GUIDE.md)
+- [Experiment results and provenance](docs/EXPERIMENT_RESULTS.md)
+- [Dataset formats and generation](docs/DATASETS_GUIDE.md)
 
-Newly generated matrices that do not match `data/SHA256SUMS` are new benchmark
-instances and must not be mixed with the paper tables as if they were the
-published data.
-
-## Detailed documentation
-
-- [`docs/INDEX.md`](docs/INDEX.md): complete paper-to-code index
-- [`EXPERIMENT_RUNBOOK.md`](EXPERIMENT_RUNBOOK.md): protected canonical settings
-- [`docs/UCP_PSE_GUIDE.md`](docs/UCP_PSE_GUIDE.md): UCP-PSE functions and flow
-- [`docs/BASELINES_GUIDE.md`](docs/BASELINES_GUIDE.md): nine baseline sources and use
-- [`docs/ABLATIONS_GUIDE.md`](docs/ABLATIONS_GUIDE.md): five paper ablations
-- [`docs/DATASETS_GUIDE.md`](docs/DATASETS_GUIDE.md): download, formats,
-  generation, validation and troubleshooting
-
-For reproducible reporting, record the commit, compiler/MPI versions, complete
-compile command, seed, process count, dataset checksum, stdout and timing
-convention with every result.
+Historical internal identifiers and archived raw logs remain unchanged for
+traceability. MetaDE's upstream GPL-3.0 license is retained in
+[MetaDE_LICENSE](standalone_ced/reproduction_2026/MetaDE_LICENSE).

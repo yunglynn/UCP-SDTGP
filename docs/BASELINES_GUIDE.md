@@ -1,12 +1,17 @@
-# Nine baseline implementations
+# Ten baseline implementations
 
 ## Scientific scope
 
-All rows use the same CED instance, random-key decoder, exact objective,
-`NP=8`, 50 generations, eight MPI ranks, paired seeds, and exact final audit.
-Their source operators are adapted to this common representation and budget.
-Accordingly, report them as **matched-budget CED adaptations**, not as exact
-reproductions of the source papers' native benchmarks.
+The comparison includes UCP-PEA and ten CED baseline implementations. The
+paper scripts use four task scales, 50 generations, eight MPI ranks, paired
+seeds, the common decoder/objective and exact final verification. The native
+operators are adapted to the CED representation and small populations.
+
+Population access and communication are method-specific. The seven original
+standalone solvers do not all implement eight independent islands with eight
+local reference solutions and ring migration. MetaDE uses eight shared schedule
+individuals and per-generation synchronization. Do not infer a common island
+layout or equal true-evaluation counts from the common generation limit.
 
 ## Publication and implementation index
 
@@ -21,6 +26,7 @@ reproductions of the source papers' native benchmarks.
 | AMTSA | IEEE TEVC, DOI `10.1109/TEVC.2026.3659072`; paper-guided single-objective CED mapping because the author archive was unavailable | `standalone_ced/amtsa.cpp` |
 | NL-SHADE-LBC | Stanovov et al., IEEE CEC 2022 top-ranked submission; official C++ snapshot retained locally | `CED_schedule/RecentSchedulingAlgorithms.cpp` |
 | SLPSO-ARS | Jian et al., IEEE TEVC 25(4), 2021, DOI `10.1109/TEVC.2021.3065659`; equation-level implementation | `CED_schedule/RecentSchedulingAlgorithms.cpp` |
+| MetaDE | Chen, Feng and Cheng, DOI `10.1109/TEVC.2025.3541587`; upstream [EMI-Group/metade](https://github.com/EMI-Group/metade), GPL-3.0 | `standalone_ced/metade.cpp` |
 
 Where the draft citation does not yet expose a DOI in the supplied manuscript,
 the table deliberately records the paper citation key and local primary
@@ -59,7 +65,7 @@ Algorithm stages:
 
 ## Build and run
 
-The authoritative all-method script is:
+The original nine-baseline script is:
 
 ```bash
 tools/run_component_vs_nine_metrics_10x.sh
@@ -73,3 +79,11 @@ For NL-SHADE-LBC and SLPSO-ARS, `CED_COMPARISON_ALG` selects the method through
 Never compare a baseline run using a different population, generation count,
 seed set, objective path, or MPI count with the paper table without explicitly
 labelling it as a separate ablation.
+
+## MetaDE
+
+Run `tools/run_metade_shared_10x.sh` with a new `METADE_RESULTS_DIR`, then
+`tools/summarize_metade_shared.py` with the same output-directory setting.
+The source and accepted 40 logs are included. [METADE_PROTOCOL.md](METADE_PROTOCOL.md)
+explains the single-candidate parameter comparison and 816 total true evaluations.
+The optimizer has no UCP operator, surrogate, policy or pretrained state.

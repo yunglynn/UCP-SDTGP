@@ -1,4 +1,4 @@
-# UCP-PSE implementation guide
+# UCP-PEA implementation guide
 
 ## Execution flow
 

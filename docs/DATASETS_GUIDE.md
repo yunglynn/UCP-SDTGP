@@ -107,7 +107,7 @@ eligible device lists, eligible edge lists and resource properties.
 Both generators require `TNUM` to be a positive multiple of 1,000 and write a
 `.meta` sidecar. Preserve the sidecar with the matrix.
 
-## 6. Use the data with UCP-PSE
+## 6. Use the data with UCP-PEA
 
 After `tools/download_datasets.sh`, run from the repository root. The public
 source defaults to:
