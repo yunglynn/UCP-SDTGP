@@ -1,4 +1,4 @@
-# UCP-PSE four-scale datasets
+# UCP-PEA four-scale datasets
 
 The matrices are distributed as compressed assets in the GitHub Release
 `datasets-v1`. Run `tools/download_datasets.sh` from the repository root to

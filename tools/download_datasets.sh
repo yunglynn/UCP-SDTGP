@@ -5,7 +5,7 @@ set -eu
 # 以脚本所在仓库为根目录，避免调用者当前目录影响输出位置。
 repo=${0:A:h:h}
 data_dir="$repo/data"
-release_url="https://github.com/yunglynn/UCP-PSE/releases/download/datasets-v1"
+release_url="https://github.com/yunglynn/UCP-PEA/releases/download/datasets-v1"
 assets=(datamatrix_1000.gz datamatrix_10000.gz datamatrix_100000.gz
         datamatrix_1000000_compact.gz)
 
@@ -30,4 +30,4 @@ done
 
 # 再检查未压缩矩阵，确保解压、磁盘写入和换行均未改变数据。
 shasum -a 256 -c SHA256SUMS
-print -r -- "All four UCP-PSE datasets are ready in $data_dir"
+print -r -- "All four UCP-PEA datasets are ready in $data_dir"

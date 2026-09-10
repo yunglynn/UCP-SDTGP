@@ -35,7 +35,7 @@ and extraction is about 1.0 GB.
 Manual download is also possible:
 
 ```bash
-base=https://github.com/yunglynn/UCP-PSE/releases/download/datasets-v1
+base=https://github.com/yunglynn/UCP-PEA/releases/download/datasets-v1
 curl -fLO "$base/datamatrix_1000.gz"
 curl -fLO "$base/datamatrix_10000.gz"
 curl -fLO "$base/datamatrix_100000.gz"

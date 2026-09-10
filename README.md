@@ -2,7 +2,7 @@
 
 Source code and reproducibility materials for million-scale cloud-edge-device
 collaborative task scheduling. **UCP-PEA** is the current algorithm name;
-**UCP-PSE** is the legacy name retained in historical logs and the repository URL.
+**UCP-PSE** is the legacy name retained only in historical experiment records.
 
 The method combines a sparse generative-coding operator, a lightweight hybrid
 surrogate, a uniform control policy and MPI parallel search. Scheduling solutions
@@ -47,14 +47,14 @@ rounded table values must not be substituted for curve endpoints. See
   SVGs embed glyph outlines and can be viewed without installing the font.
 
 ```sh
-git clone https://github.com/yunglynn/UCP-PSE.git
-cd UCP-PSE
+git clone https://github.com/yunglynn/UCP-PEA.git
+cd UCP-PEA
 # Download only when matrices are absent. Existing local datasets can be reused.
 tools/download_datasets.sh
 (cd data && shasum -a 256 -c SHA256SUMS)
 ```
 
-Matrices remain in the [datasets-v1 release](https://github.com/yunglynn/UCP-PSE/releases/tag/datasets-v1).
+Matrices remain in the [datasets-v1 release](https://github.com/yunglynn/UCP-PEA/releases/tag/datasets-v1).
 The dataset files and checksums are unchanged by this update.
 
 ## Build and run UCP-PEA
