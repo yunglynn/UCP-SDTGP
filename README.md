@@ -1,8 +1,7 @@
 # UCP-PEA
 
 Source code and reproducibility materials for million-scale cloud-edge-device
-collaborative task scheduling. **UCP-PEA** is the current algorithm name;
-**UCP-PSE** is the legacy name retained only in historical experiment records.
+collaborative task scheduling using **UCP-PEA**.
 
 The method combines a sparse generative-coding operator, a lightweight hybrid
 surrogate, a uniform control policy and MPI parallel search. Scheduling solutions
@@ -10,9 +9,9 @@ use random keys for cloud/edge placement, compute-resource assignment,
 manufacturing-device assignment and operation priority. Policies learn online;
 no pretrained model is required.
 
-## Revised comparison
+## Comparative studies
 
-The comparison now includes **ten baseline methods**: MadDE, QPHH, FCA-G,
+The comparison includes **ten baseline methods**: MadDE, QPHH, FCA-G,
 SoEA-BBRL, HGA, Bi-Population CDE, AMTSA, NL-SHADE-LBC, SLPSO-ARS and **MetaDE**.
 There are eleven methods including UCP-PEA.
 
@@ -120,6 +119,5 @@ population layout, reference-slot adaptation and evaluation accounting.
 - [Experiment results and provenance](docs/EXPERIMENT_RESULTS.md)
 - [Dataset formats and generation](docs/DATASETS_GUIDE.md)
 
-Historical internal identifiers and archived raw logs remain unchanged for
-traceability. MetaDE's upstream GPL-3.0 license is retained in
+MetaDE's upstream GPL-3.0 license is retained in
 [MetaDE_LICENSE](standalone_ced/reproduction_2026/MetaDE_LICENSE).
