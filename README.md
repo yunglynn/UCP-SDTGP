@@ -12,7 +12,7 @@ no pretrained model is required.
 ## Comparative studies
 
 The comparison includes **ten baseline methods**: MadDE, QPHH, FCA-G,
-SoEA-BBRL, HGA, Bi-Population CDE, AMTSA, NL-SHADE-LBC, SLPSO-ARS and **MetaDE**.
+SoEA-BBRL, HGA, Bi-Population CDE, AMTSA, NL-SHADE-LBC, SLPSO-ARS and MetaDE.
 There are eleven methods including UCP-PEA.
 
 | Tasks | Factories | Cloud / edge / industrial resources | Decision variables |
@@ -95,20 +95,6 @@ python3 tools/plot_paper_figures.py
 Set `MPICXX` and `MPIRUN` when MPI is not on PATH. Plotting fails explicitly if
 Times New Roman cannot be found; an installed `.ttf` can be supplied through
 `TIMES_NEW_ROMAN_FONT`. No silent font substitution is used.
-
-MetaDE retains its six control parameters and DE operators. Its inner search is
-replaced with two single-candidate evaluations, one for the current parameter
-setting and one for a newly generated setting, using the same starting solution
-and reference population. The setting producing the better exact objective is
-retained. See the [MetaDE protocol](docs/METADE_PROTOCOL.md) for the shared
-population layout, reference-slot adaptation and evaluation accounting.
-
-## Figures
-
-[Fig. 2](results/metade_shared_10x_20260908/fig2_with_metade_review.svg) ·
-[Fig. 3](results/metade_shared_10x_20260908/fig3_with_metade_review.svg) ·
-[Fig. 4](results/metade_shared_10x_20260908/fig4_with_metade_review.svg) ·
-[Fig. 5](results/metade_shared_10x_20260908/fig5_with_metade_review.svg)
 
 ## Documentation
 
