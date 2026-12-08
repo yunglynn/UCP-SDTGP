@@ -1,109 +1,88 @@
-# UCP-PEA
+# UCP-SDTGP
 
-Source code and reproducibility materials for million-scale cloud-edge-device
-collaborative task scheduling using **UCP-PEA**.
+Selected tested C++ implementations for million-scale cloud-edge-device collaborative task scheduling: **UCP-SDTGP and twelve comparison algorithms**.
 
-The method combines a sparse generative-coding operator, a lightweight hybrid
-surrogate, a uniform control policy and MPI parallel search. Scheduling solutions
-use random keys for cloud/edge placement, compute-resource assignment,
-manufacturing-device assignment and operation priority. Policies learn online;
-no pretrained model is required.
+UCP-SDTGP uses sigmoid dual-tree genetic programming, online control policies,
+a two-group Gaussian surrogate, verified dual-tree archives, periodic elite
+synchronization and ring migration. It learns online without a pretrained model.
+This distribution preserves the selected implementations and their original
+numerical conventions; it does not silently substitute a newer problem model.
 
-## Comparative studies
+## Algorithms
 
-The comparison includes **ten baseline methods**: MadDE, QPHH, FCA-G,
-SoEA-BBRL, HGA, Bi-Population CDE, AMTSA, NL-SHADE-LBC, SLPSO-ARS and MetaDE.
-There are eleven methods including UCP-PEA.
+| Proposed method | Comparison methods |
+|---|---|
+| UCP-SDTGP | DTGP, DTGP-AM, MadDE, QPHH, FCA-G, SoEA-BBRL, HGA, BP-CDE, AMTSA, NL-SHADE-LBC, SLPSO-ARS, MetaDE |
 
-| Tasks | Factories | Cloud / edge / industrial resources | Decision variables |
+`NL-SHADE` is the command-line name for the selected NL-SHADE-LBC CED adaptation.
+The exact entrypoints, source fingerprints, translation units and compiler flags
+are recorded in [manifest.json](manifest.json). See [version selection](docs/VERSIONS.md)
+for individual adaptations and the distinction between selected code and historical paper runs.
+
+## Requirements and data
+
+C++17, MPI (`mpic++` and `mpirun`), Python 3.9 or later, and a POSIX filesystem
+supporting symbolic links (macOS/Linux). Identical source definitions live in
+`shared/`; their original include paths are symbolic links. Clone normally or
+extract the supplied tar archive so those links are preserved.
+
+```sh
+git clone https://github.com/yunglynn/UCP-SDTGP.git
+cd UCP-SDTGP
+zsh tools/download_datasets.sh
+```
+
+The four benchmark matrices remain in the [datasets-v1 release](https://github.com/yunglynn/UCP-SDTGP/releases/tag/datasets-v1).
+Dataset contents, checksums and the power curve are unchanged. Source archives
+exclude the large matrices; the downloader verifies both compressed and raw files.
+
+| Tasks / manufacturing jobs per family | Factories | Cloud / edge / industrial devices | Variables |
 |---:|---:|---:|---:|
 | 1,000 | 1 | 16 / 4 / 64 | 12,000 |
 | 10,000 | 10 | 160 / 40 / 640 | 120,000 |
 | 100,000 | 100 | 1,600 / 400 / 6,400 | 1,200,000 |
 | 1,000,000 | 1,000 | 16,000 / 4,000 / 64,000 | 12,000,000 |
 
-The four scales are used in the paper comparison. The separate fixed-seed
-canonical checks and million-task stress-test conventions remain documented in
-[EXPERIMENT_RUNBOOK.md](EXPERIMENT_RUNBOOK.md).
+## Build and run
 
-| Paper artifact | Published data | Runs per scale |
-|---|---|---:|
-| Tables III–IV | [All eleven methods](results/paper_inputs/tables_iii_iv.csv), printed mean/SD | 10 |
-| Figs. 2–4 | Archived three-run baseline summaries + first three MetaDE seeds | 3 |
-| Fig. 5 | Archived baseline mean trajectories + MetaDE mean trajectories | 10 |
-| MetaDE reproduction | [40 raw logs and summaries](results/metade_shared_10x_20260908) | 10 |
-
-Tables and convergence plots originate from distinct archived campaigns;
-rounded table values must not be substituted for curve endpoints. See
-[experiment provenance](docs/EXPERIMENT_RESULTS.md) for units and limitations.
-
-## Requirements and data
-
-- C++17 compiler and MPI (`mpic++`, `mpirun`), eight MPI processes.
-- `zsh`, `rg`, `curl`, `gzip`, `shasum` for the experiment/data scripts.
-- Python 3 for MetaDE summaries; NumPy and Matplotlib for plotting.
-- Legally installed **Times New Roman** for figure regeneration. The published
-  SVGs embed glyph outlines and can be viewed without installing the font.
+Read [EXPERIMENT_RUNBOOK.md](EXPERIMENT_RUNBOOK.md) first.
 
 ```sh
-git clone https://github.com/yunglynn/UCP-PEA.git
-cd UCP-PEA
-# Download only when matrices are absent. Existing local datasets can be reused.
-tools/download_datasets.sh
-(cd data && shasum -a 256 -c SHA256SUMS)
+python3 tools/build.py --method UCP-SDTGP --scale 1000
+python3 tools/run.py --method UCP-SDTGP --scale 1000
+python3 tools/build.py --method DTGP-AM --scale 1000
+python3 tools/run.py --method DTGP-AM --scale 1000
 ```
 
-Matrices remain in the [datasets-v1 release](https://github.com/yunglynn/UCP-PEA/releases/tag/datasets-v1).
-The dataset files and checksums are unchanged by this update.
+Select any method in `manifest.json`; supported scales are 1000, 10000, 100000
+and 1000000. Set `MPICXX` or `MPIRUN` if MPI is not on PATH. The launcher uses
+exactly eight ranks, clears stale `CED_*` overrides and sets only the original
+NL-SHADE driver selector when needed. Build commands are saved next to binaries. Use `--seed 20260616` through
+`--seed 20260625` explicitly when reproducing a historical matched-seed campaign;
+this does not change the default fixed-seed check.
 
-## Build and run UCP-PEA
+Canonical settings retain `-O2`, 50-generation limits, population/MPI size eight,
+base seed 20260616, original rank seed formulas, and disabled global search.
+Stopping rules, archives and actual exact-evaluation counts differ by method;
+see the runbook. `Time` is the original search-loop timer, not end-to-end elapsed time.
 
-Read the runbook before compiling/running. The paper's component-policy build is:
+## Code organization and validation
 
-```sh
-mkdir -p build
-for scale in 1000 10000 100000 1000000; do
-  mpic++ -std=c++17 -O2 -DUSE_MPI -DTNUM=$scale \
-    -DMAXGEN=50 -DPOPSIZE=8 -DVERBOSE_OUTPUT=0 -DPAPER_COMPONENT_POLICY=1 \
-    CED_schedule/main.cpp CED_schedule/Multimethod.cpp \
-    CED_schedule/MultimethodMeme.cpp CED_schedule/Problems.cpp \
-    -o build/ucp_pea_t${scale}
-done
-mpirun -np 8 build/ucp_pea_t1000
-```
+- `standalone_ced/`: formal UCP-SDTGP entrypoint and the QPHH adapter.
+- `baselines/*/src/`: retained selected numerical implementations.
+- `results/dtgp_parallel_direct_baseline_20261127/src/`: selected DTGP/DTGP-AM source lineage only; no new experiment is implied by this path.
+- `shared/`: single physical copies of byte-identical support definitions.
+- `docs/VALIDATION.md`: cleanup scope, compiler equivalence and runtime checks.
+- `docs/ALGORITHMS.md`: algorithm stages and code navigation.
 
-Use a clean shell without `CED_*` overrides for a canonical fixed-seed check.
-The accepted ten-run scripts explicitly use seeds 20260616–20260625 for the
-paper comparison. `The best solution` is exactly verified. `Time` is search-loop
-time, excluding data loading, initialization/prewarming, final verification and
-MPI startup/shutdown. Equal generation limits do not imply equal evaluation counts.
+Comments and formatting are publication edits. Disabled experimental branches
+and unreferenced files are removed only when the supported configurations retain
+the same executable code. Numerical kernels, arithmetic order, RNG draws,
+initialization, migration, evaluation ledgers and timing boundaries are preserved.
+No historical paper table is relabeled as a run of these selected implementations.
+Legacy result directories retained in the GitHub repository are historical
+archives and are not included in the fresh source-only tar archive.
 
-## Reproduce the comparisons
-
-```sh
-# UCP-PEA and the original nine baselines:
-tools/run_component_vs_nine_metrics_10x.sh
-# MetaDE, preserving the published logs by writing new runs elsewhere:
-METADE_RESULTS_DIR="$PWD/results/metade_new_runs" tools/run_metade_shared_10x.sh
-METADE_RESULTS_DIR="$PWD/results/metade_new_runs" python3 tools/summarize_metade_shared.py
-# Validate/rebuild the archived MetaDE summaries without running optimization:
-python3 tools/summarize_metade_shared.py
-# Regenerate the accepted compact Times New Roman Figs. 2–5:
-python3 tools/plot_paper_figures.py
-```
-
-Set `MPICXX` and `MPIRUN` when MPI is not on PATH. Plotting fails explicitly if
-Times New Roman cannot be found; an installed `.ttf` can be supplied through
-`TIMES_NEW_ROMAN_FONT`. No silent font substitution is used.
-
-## Documentation
-
-- [Paper-to-code index](docs/INDEX.md)
-- [UCP-PEA implementation](docs/UCP_PEA_GUIDE.md)
-- [Ten baseline implementations](docs/BASELINES_GUIDE.md)
-- [Five ablation studies](docs/ABLATIONS_GUIDE.md)
-- [Experiment results and provenance](docs/EXPERIMENT_RESULTS.md)
-- [Dataset formats and generation](docs/DATASETS_GUIDE.md)
-
-MetaDE's upstream GPL-3.0 license is retained in
-[MetaDE_LICENSE](standalone_ced/reproduction_2026/MetaDE_LICENSE).
+These are CED adaptations of the comparison methods, not claims of unchanged
+reproduction of their original problem simulators. Original attribution is
+retained in the source; the upstream MetaDE license is in [docs/MetaDE_LICENSE](docs/MetaDE_LICENSE).

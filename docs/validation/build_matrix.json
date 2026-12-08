@@ -1,0 +1,522 @@
+[
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "66c7596ca583741fb2f0dc55ef6fbacf60c1de8300920e4ef66a90ea347ba0c8",
+    "warnings": 13
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "b9de00530207ab55c649a18063843bbee770a738ca9bc6cb82c32003c37c3048",
+    "warnings": 0
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "b506981d835d6d1818cdf61258d0a48351f1619a6d6d6774b65454728ddddcaa",
+    "warnings": 0
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "f1de10e413b97c9a2e0922f2f6217fee9f5a3e76f389e320cd4b465f21fdc79d",
+    "warnings": 0
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "0a3fb87093d10fc6a3a373cb8c17d71c3d2172b9cbd151d737a64746fa92595e",
+    "warnings": 0
+  },
+  {
+    "method": "HGA",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "5433ee05f2c0b66cb7104018d1aaee24d1e3b06a53e69938d765c6d50fdeb7b2",
+    "warnings": 1
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "23a95296f1c8ec7d585bdf2bca0a64d166cac17fe7b7ded00fd4cf65f5468446",
+    "warnings": 0
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "a0b01e28b7a45737ef893035c0f3768a500968cf587c7ef8719fd20b0a444f93",
+    "warnings": 0
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "e739c4d76dc8b206e83156535e3d38f694f57d585e9500768dd863693cfc3424",
+    "warnings": 15
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "09fc1b39812bf4d236b19b37f9bce483ec6dc573f268fdebd4871df47fbac7ac",
+    "warnings": 15
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "277b1d361e6efb592634b27ff31580ff756e8a6dc9b96491aaabac06977389f5",
+    "warnings": 0
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "26888c878fce8349eeba51b7a97ebc5d8f3c749ed89bac47da8b96ba6c3811e3",
+    "warnings": 3
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "binary_sha256": "fb124a38f1f2726bec201e1bef18fcd9613b1911bbf2448638acace1a2c391c7",
+    "warnings": 3
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "66c7596ca583741fb2f0dc55ef6fbacf60c1de8300920e4ef66a90ea347ba0c8",
+    "warnings": 13
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "8e8ea5e36f94b64621f107c3451a46dbf4e3365ba2180fd9464f0d72f70006a1",
+    "warnings": 13
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "5ae1187fe3d14b501600f7818560381e65092d9fe1a3d665cf987d54f8822f47",
+    "warnings": 13
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "9e2f7d858a7e6820544a6835e3992df6646e26526d9cec2913396fd834dc60c8",
+    "warnings": 13
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "b9de00530207ab55c649a18063843bbee770a738ca9bc6cb82c32003c37c3048",
+    "warnings": 0
+  },
+  {
+    "method": "MadDE",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "ab83058ab1cf9eaa43bb5226ebe13707dbadbf9daa17342cfbbe2a3d7f2d5bee",
+    "warnings": 0
+  },
+  {
+    "method": "MadDE",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "bccc900125a42cc8b49847f2764c81984a91de73ff0e79220235d2c21c588c29",
+    "warnings": 0
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "c54aba8d9ff970aada616e8ccc315209a8bd567510d34f27089de07b8f6f5194",
+    "warnings": 0
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "b506981d835d6d1818cdf61258d0a48351f1619a6d6d6774b65454728ddddcaa",
+    "warnings": 0
+  },
+  {
+    "method": "QPHH",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "7a2d9319a62e00ff69f13b91a1e6cf12ef9e9881d357b234ad57b5c2088d6121",
+    "warnings": 0
+  },
+  {
+    "method": "QPHH",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "60d949b554bcf55e2f8480e7336025b59c7723b115a2071d98a3d51d304c2182",
+    "warnings": 0
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "bb5c7fc518ec96a7bb9376f565a13a3099dbc12707c5bf30814182e51e6bfade",
+    "warnings": 0
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "f1de10e413b97c9a2e0922f2f6217fee9f5a3e76f389e320cd4b465f21fdc79d",
+    "warnings": 0
+  },
+  {
+    "method": "FCA-G",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "a0241502974a56e860df65ed1e5403a66822182c009607eece88f2c4fbe2f628",
+    "warnings": 0
+  },
+  {
+    "method": "FCA-G",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "13a8563215cb712c163e19bceb3b947d6cde85c7a1ca41d8aa11978484a811e1",
+    "warnings": 0
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "088c868a1c9d0da4dd862220342ac3da7ea6ec74416f61e6e3f85f463448fd80",
+    "warnings": 0
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "0a3fb87093d10fc6a3a373cb8c17d71c3d2172b9cbd151d737a64746fa92595e",
+    "warnings": 0
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "843b8425b7e6983302bb3ac667ab458271b90f37109c9d41814a273d58ae9c07",
+    "warnings": 0
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "99e238288c99d67020f65a9c48047a0c8f9b583ceec3dff13357456d4bd53990",
+    "warnings": 0
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "6e3243b5d90baa292c48271f15ed8256f8fb8c034a24edd55eaf07f454cb1c88",
+    "warnings": 0
+  },
+  {
+    "method": "HGA",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "5433ee05f2c0b66cb7104018d1aaee24d1e3b06a53e69938d765c6d50fdeb7b2",
+    "warnings": 1
+  },
+  {
+    "method": "HGA",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "0841ebbdfacecbb88b88d3ce21f4f7ef439be61f27c318482545fba6e4f62610",
+    "warnings": 1
+  },
+  {
+    "method": "HGA",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "b31c4a893c3a2989a84e91ebd1a4bf739e5171e471bbf9a4b6d5f02eb6124a66",
+    "warnings": 1
+  },
+  {
+    "method": "HGA",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "83dc764b25bda0f54aefa4940df3d9e699f2f3ed779199c60ed050826cbeef91",
+    "warnings": 1
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "23a95296f1c8ec7d585bdf2bca0a64d166cac17fe7b7ded00fd4cf65f5468446",
+    "warnings": 0
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "710a16be4bc680ccab6bd0ce0a0993201c37ffb50e442903719c6e0006e22083",
+    "warnings": 0
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "16378d675c9617125d046492955b1dfcb5511911e9c45cb7c79050c9c28bc39e",
+    "warnings": 0
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "ea389c91d1fd48430398c7ea708c555c39b7833197f2d3d2c2029c90fc58957f",
+    "warnings": 0
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "a0b01e28b7a45737ef893035c0f3768a500968cf587c7ef8719fd20b0a444f93",
+    "warnings": 0
+  },
+  {
+    "method": "AMTSA",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "2fdf2bd61c85e20ae73233a7e3f944b3fb38cef45592b87150a2ea8c15d2dacb",
+    "warnings": 0
+  },
+  {
+    "method": "AMTSA",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "2375bca1c22108a50201a5c7e29cbcaa6840f8d776bb16b7708d74f42a0c832d",
+    "warnings": 0
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "80b52a31a22f186edb0ab3a3a4173395ff1a4c820985ea45ef306b965ec2cf8c",
+    "warnings": 0
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "e739c4d76dc8b206e83156535e3d38f694f57d585e9500768dd863693cfc3424",
+    "warnings": 15
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "b64dce1c053b00dd13cba4c321a359afa050079ae3819a05f7781c9a6c034a39",
+    "warnings": 15
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "0e59e77db8558cc2057c96f6fde599e9425cb976feaaeb8a3251498d35815585",
+    "warnings": 15
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "3bbb5865a88d71b59408f001708c433e64361fdd373d60c5c26725b6673d30c9",
+    "warnings": 15
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "09fc1b39812bf4d236b19b37f9bce483ec6dc573f268fdebd4871df47fbac7ac",
+    "warnings": 15
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "c5206834d96cb5fcb30db49e8f7f27765e656e2e2df898a14d2cac59858fc062",
+    "warnings": 15
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "9f1942253fe4fbd8a1da94c019ad541c3af7c513ae26427eb745d82b70998595",
+    "warnings": 15
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "9a374fa96ee5842e0241a6bd6b2f6dea35cd4a42be7638d685dbe614e6374b48",
+    "warnings": 15
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "277b1d361e6efb592634b27ff31580ff756e8a6dc9b96491aaabac06977389f5",
+    "warnings": 0
+  },
+  {
+    "method": "MetaDE",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "b41b71420288e5e13deaa2c57c6c1c8621f19b2ea7c9dea49fd292d3eaa96e55",
+    "warnings": 0
+  },
+  {
+    "method": "MetaDE",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "57a754eb3918324daff8f757f1df66b2f8c396dec22e46d1fc35b97b02f0bed3",
+    "warnings": 0
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "f100dfe9aac20596cbe41f577153930b0ea102817a0893b67c186d64e0058ed1",
+    "warnings": 0
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "26888c878fce8349eeba51b7a97ebc5d8f3c749ed89bac47da8b96ba6c3811e3",
+    "warnings": 3
+  },
+  {
+    "method": "DTGP",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "7dc84a0589b8082a2f2e9a505a59284bc4bcc193255e7c69269c65a9f219764f",
+    "warnings": 3
+  },
+  {
+    "method": "DTGP",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "ac0c7cd84aa0de892ac8a2bccb8f517bd39a1b1f927f4638dd53080c281fd2fc",
+    "warnings": 3
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "06e2383a470e0a1207cffe760203204a309cb3a95489c3abb8abd9f829de3ccb",
+    "warnings": 3
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "fb124a38f1f2726bec201e1bef18fcd9613b1911bbf2448638acace1a2c391c7",
+    "warnings": 3
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "608e8bd33f81fe02a55e2fc0ab1579a997f2373f0fe3436960ce598e0d4cfa28",
+    "warnings": 3
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "44a68fd471998562fdd41d046f0ba5b17b0d65850151e329307b3e02839e141e",
+    "warnings": 3
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "binary_sha256": "c3a4d75bdfa4eef4bd9e4ff23378ddf7b25a66ba0ee2bc7d9b663787103e752f",
+    "warnings": 3
+  }
+]

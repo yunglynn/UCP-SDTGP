@@ -1,5 +1,4 @@
-*.csv text eol=lf
-# Matplotlib SVG path strings intentionally contain trailing spaces.
-*.svg -whitespace
-# Preserve verbatim MPI version output.
-results/**/mpi_version.txt -whitespace
+* text=auto
+*.cpp text eol=lf
+*.h text eol=lf
+*.py text eol=lf

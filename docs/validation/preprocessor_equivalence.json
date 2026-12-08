@@ -1,0 +1,1226 @@
+[
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "standalone_ced/ucp_sdtgp.cpp",
+        "tokens": 761516,
+        "sha256": "d533eded40c89aaa6b2901bb4f222ea0c8cc4f76500b28146d2673b1c13f6e4b"
+      },
+      {
+        "unit": "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "baselines/ucp_sdtgp_formal_20261129/src/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "standalone_ced/ucp_sdtgp.cpp",
+        "tokens": 761516,
+        "sha256": "0e7fc1e11eac5d85fc44ed20772b887f264ad3c1fc8d11534e68ad37a089f024"
+      },
+      {
+        "unit": "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "baselines/ucp_sdtgp_formal_20261129/src/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "standalone_ced/ucp_sdtgp.cpp",
+        "tokens": 761516,
+        "sha256": "50a3ec99f87818404fc29b730aa67d649d18cc8ce4cc02e2d4221109935fbf89"
+      },
+      {
+        "unit": "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "baselines/ucp_sdtgp_formal_20261129/src/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "standalone_ced/ucp_sdtgp.cpp",
+        "tokens": 761516,
+        "sha256": "dc19038a4fa350b9b9c53d3109c86fc8958f762d2851e52c59b46c288fb078f4"
+      },
+      {
+        "unit": "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "baselines/ucp_sdtgp_formal_20261129/src/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/madde_four_items_20261128/src/standalone_ced/madde.cpp",
+        "tokens": 746322,
+        "sha256": "2cb79dd035f35acc69f2e7df47ff3d52028a4f3575c51f520621190bc170aa10"
+      },
+      {
+        "unit": "baselines/madde_four_items_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/madde_four_items_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/madde_four_items_20261128/src/standalone_ced/madde.cpp",
+        "tokens": 746322,
+        "sha256": "3816053578ad1200b55a573762d37ce17aa064d2ca45d9ee67d7f4674606ab4c"
+      },
+      {
+        "unit": "baselines/madde_four_items_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/madde_four_items_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/madde_four_items_20261128/src/standalone_ced/madde.cpp",
+        "tokens": 746322,
+        "sha256": "5718775dbd6673ac9078eef2c9b3d2bf6723b13ee8f90b8f1e11f599468f3f48"
+      },
+      {
+        "unit": "baselines/madde_four_items_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/madde_four_items_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/madde_four_items_20261128/src/standalone_ced/madde.cpp",
+        "tokens": 746322,
+        "sha256": "160fdbd44306723cf65f0baaf7072f88add32b3af28105ed9de43229945f23ce"
+      },
+      {
+        "unit": "baselines/madde_four_items_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/madde_four_items_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "standalone_ced/qphh.cpp",
+        "tokens": 745570,
+        "sha256": "de3e040b14a10d38280b960ad2b59f940bfaa8c62236f651d8d257be1b1f2304"
+      },
+      {
+        "unit": "standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "standalone_ced/qphh.cpp",
+        "tokens": 745570,
+        "sha256": "b23391ab253dd66fea2b2504285f3f38fd0d0db9c039e665ae59ac4c021499c9"
+      },
+      {
+        "unit": "standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "standalone_ced/qphh.cpp",
+        "tokens": 745570,
+        "sha256": "a523778cddb97726a48112c10cd3e40b4d538e23bd87c90393f84e8a8783a2e6"
+      },
+      {
+        "unit": "standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "standalone_ced/qphh.cpp",
+        "tokens": 745570,
+        "sha256": "c6cdf2772b58e7c8399c4a6ebfb0776adf2cea76d5882662a10555f38120dc2e"
+      },
+      {
+        "unit": "standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_g.cpp",
+        "tokens": 751346,
+        "sha256": "e87056fe3514f5eb99c05e25533b2a1d9a651f500ca5e9d50644487d263740f0"
+      },
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_g.cpp",
+        "tokens": 751346,
+        "sha256": "6e1b901b016f50a7c206f5281f9f18a80b365b6639b5fd2f8c7c72d591f1f6e4"
+      },
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_g.cpp",
+        "tokens": 751346,
+        "sha256": "ba6eebf9659df10abf68051914ff9adb5f65b9fd602eca7777012b8b23b29afb"
+      },
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_g.cpp",
+        "tokens": 751346,
+        "sha256": "9fe0ee29f817b4de8035f9cfe005778790d8e7a4702bd99246fa0dd0fd860a71"
+      },
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/fca_g_context_vector_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/standalone_ced/soea.cpp",
+        "tokens": 750127,
+        "sha256": "66ff0f747111b33a7c1f866e63e86bd06786a4d37f808952855ac632e9ce166f"
+      },
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539061,
+        "sha256": "0461636ec084fd22229a7d11a4125ce6a6083eda418b8ab49c80f772e3e02735"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/standalone_ced/soea.cpp",
+        "tokens": 750127,
+        "sha256": "4de24375d160cea679fa0746a3004f88cdbd5324522d8be06a410e3ea3761a9a"
+      },
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539061,
+        "sha256": "0461636ec084fd22229a7d11a4125ce6a6083eda418b8ab49c80f772e3e02735"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/standalone_ced/soea.cpp",
+        "tokens": 750127,
+        "sha256": "6a7b822b62a021e9ecc6035e479ab1967ff8f6d82cf15366033f6df3a7176e7c"
+      },
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539061,
+        "sha256": "0461636ec084fd22229a7d11a4125ce6a6083eda418b8ab49c80f772e3e02735"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/standalone_ced/soea.cpp",
+        "tokens": 750127,
+        "sha256": "d07210d2f942606da2164ec27f7921a479c30cefb008da6a72d15bb590a4b935"
+      },
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/soea_bbrl_restored_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539061,
+        "sha256": "0461636ec084fd22229a7d11a4125ce6a6083eda418b8ab49c80f772e3e02735"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/standalone_ced/hga.cpp",
+        "tokens": 753961,
+        "sha256": "a12d8e88a70614d5d37c257c48624bfa4e8589decf383bd9ec351370a8bb6ca7"
+      },
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618745,
+        "sha256": "e6b36889013709f3c65930009b54e3b9a233838674c52ad89267a24dcdd7f332"
+      },
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/standalone_ced/hga.cpp",
+        "tokens": 753961,
+        "sha256": "82fd2d53787982a4f8ebbbb826c44bb369c7bb1b544080681d85e88ed1afad44"
+      },
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618745,
+        "sha256": "e6b36889013709f3c65930009b54e3b9a233838674c52ad89267a24dcdd7f332"
+      },
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/standalone_ced/hga.cpp",
+        "tokens": 753961,
+        "sha256": "bba96752154afb99d2f61875fabfcecdaf59f7f4572b698c3e85f6142425176b"
+      },
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618745,
+        "sha256": "e6b36889013709f3c65930009b54e3b9a233838674c52ad89267a24dcdd7f332"
+      },
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/standalone_ced/hga.cpp",
+        "tokens": 753961,
+        "sha256": "d88f2258961e3343201ee52eae404d576b3704303051e4000d17a319a913c972"
+      },
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618745,
+        "sha256": "e6b36889013709f3c65930009b54e3b9a233838674c52ad89267a24dcdd7f332"
+      },
+      {
+        "unit": "baselines/hga_local_repair_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/bipop_cde.cpp",
+        "tokens": 752312,
+        "sha256": "fdf51ce99d0b85f8a82693a5664fe67f96adceaf9619a69d5d3077324df0078f"
+      },
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/bipop_cde.cpp",
+        "tokens": 752312,
+        "sha256": "78f0d02c732f9c57a2724b7b772977e3db77f1288315327bb029a34e5f833ab2"
+      },
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/bipop_cde.cpp",
+        "tokens": 752312,
+        "sha256": "b92315f69044014307677285d30df17b2cf7c7a5a85986a7f9b3392b4c5f7e01"
+      },
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/bipop_cde.cpp",
+        "tokens": 752312,
+        "sha256": "3e6f4e1182b16116c23e900f7fb81503a1f6943a9cda6ae79b7537be2681fcc9"
+      },
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/bpcde_no_cma_fourblock_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/amtsa.cpp",
+        "tokens": 747271,
+        "sha256": "66d8b00c0c5adfe6855426094da6f2bae1b4dba00630743f16831f8533f7b5dd"
+      },
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618797,
+        "sha256": "ce1af07d0d0d5dc469fd26a831d5c000f2158941f349df3390d1b43a3efad295"
+      },
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/amtsa.cpp",
+        "tokens": 747271,
+        "sha256": "73fc4a67ec1cbda552fdc4953a1140405e982d70d6cd86cb476a6953ba8c7ba1"
+      },
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618797,
+        "sha256": "ce1af07d0d0d5dc469fd26a831d5c000f2158941f349df3390d1b43a3efad295"
+      },
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/amtsa.cpp",
+        "tokens": 747271,
+        "sha256": "f54d21a1aa8c2c7acbf4a3d6ada8638e1fd8caa5ecf35dc880f7214f2e738013"
+      },
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618797,
+        "sha256": "ce1af07d0d0d5dc469fd26a831d5c000f2158941f349df3390d1b43a3efad295"
+      },
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/amtsa.cpp",
+        "tokens": 747271,
+        "sha256": "92828379e6befd578bf3c3b5be01e16e9f0dc789002cf50f6585278b01758da4"
+      },
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618797,
+        "sha256": "ce1af07d0d0d5dc469fd26a831d5c000f2158941f349df3390d1b43a3efad295"
+      },
+      {
+        "unit": "baselines/amtsa_ced_bottleneck_20261128/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/main_recent_algorithms.cpp",
+        "tokens": 794014,
+        "sha256": "d89017e0a8e93cee8e540c55d1e664ea0d5b6b6fd222661fe29ac2ea0e49a819"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
+        "tokens": 683973,
+        "sha256": "15af25fa3180327e4387cd1431cbbf0470fbe60d43fe4722d431aef3e3c958b0"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/Multimethod.cpp",
+        "tokens": 704712,
+        "sha256": "baf8de2ea31aae8236ac6c5136429bc0f6ed003710abb2f10d45ca3388cb8d39"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/MultimethodMeme.cpp",
+        "tokens": 692721,
+        "sha256": "d1946ed4362c33ac2f1be5b012b4c7bcd8725515dc7500593ef51893315021f0"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539078,
+        "sha256": "f5ff619cb41d338b5034e134ff6b7310adfca33e88c709f34f3b271387edc552"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/main_recent_algorithms.cpp",
+        "tokens": 794014,
+        "sha256": "4018f3f9b7dc9f2b1364719c1653c43dceb65b63363982df488ffca636a6f878"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
+        "tokens": 683973,
+        "sha256": "15af25fa3180327e4387cd1431cbbf0470fbe60d43fe4722d431aef3e3c958b0"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/Multimethod.cpp",
+        "tokens": 704712,
+        "sha256": "054f08fc9f427c08facab9a3e84ab5ce5c75a81d999150679b613572764253a5"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/MultimethodMeme.cpp",
+        "tokens": 692721,
+        "sha256": "7035020170d74d434733263320f3be8b1246fd447a7460a3379b0c76fcc736b1"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539078,
+        "sha256": "f5ff619cb41d338b5034e134ff6b7310adfca33e88c709f34f3b271387edc552"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/main_recent_algorithms.cpp",
+        "tokens": 794014,
+        "sha256": "617c3dcf9335c973a9934e22d83c26371a5cfe6d60dfc4b9c829c4fbca7f03ac"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
+        "tokens": 683973,
+        "sha256": "15af25fa3180327e4387cd1431cbbf0470fbe60d43fe4722d431aef3e3c958b0"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/Multimethod.cpp",
+        "tokens": 704712,
+        "sha256": "f9b53c279a68b1077b25b29ef798a2b5973d307fb36be2cf912f79e4c8f5bd6e"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/MultimethodMeme.cpp",
+        "tokens": 692721,
+        "sha256": "7035020170d74d434733263320f3be8b1246fd447a7460a3379b0c76fcc736b1"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539078,
+        "sha256": "f5ff619cb41d338b5034e134ff6b7310adfca33e88c709f34f3b271387edc552"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/main_recent_algorithms.cpp",
+        "tokens": 793961,
+        "sha256": "21d90341c43facb21a939a98406859426bb9f6a999527ebbfacb6ae49d79722e"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
+        "tokens": 683973,
+        "sha256": "15af25fa3180327e4387cd1431cbbf0470fbe60d43fe4722d431aef3e3c958b0"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/Multimethod.cpp",
+        "tokens": 704712,
+        "sha256": "0883a96a1a4813333b28946dfa97d1e7d8f085e7d0f6e06c519312583510ba36"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/MultimethodMeme.cpp",
+        "tokens": 692721,
+        "sha256": "7035020170d74d434733263320f3be8b1246fd447a7460a3379b0c76fcc736b1"
+      },
+      {
+        "unit": "baselines/nlshade_split_rng_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539078,
+        "sha256": "f5ff619cb41d338b5034e134ff6b7310adfca33e88c709f34f3b271387edc552"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/main_recent_algorithms.cpp",
+        "tokens": 798868,
+        "sha256": "969763b8e46689a79581c9d0ad2e1b8580ea13a0d5a4e522a83d99e678d67e10"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
+        "tokens": 784828,
+        "sha256": "b9434b04f7d3d5f3fa9d42048c24b5de3dc0939d554d832e6987bcf1c009202f"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/Multimethod.cpp",
+        "tokens": 812574,
+        "sha256": "27cb9906b66fdcc1a1804fdfcf643bd9e5d819a04717cc917d35e7177f1c860a"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/MultimethodMeme.cpp",
+        "tokens": 692709,
+        "sha256": "93869973f3373c430880d19355180a66b575ad02570134e3ad37302933e4eb37"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 748301,
+        "sha256": "f3677901c541e7558c05b1063a6f6ad95922f6c4d35ac957e4590cb72d8152d7"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/main_recent_algorithms.cpp",
+        "tokens": 798868,
+        "sha256": "2ec8702fc45f96835183af029f9d433f6d8c65d16321d13ed86a5d866089742e"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
+        "tokens": 784828,
+        "sha256": "b9434b04f7d3d5f3fa9d42048c24b5de3dc0939d554d832e6987bcf1c009202f"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/Multimethod.cpp",
+        "tokens": 812574,
+        "sha256": "3baddd22d61bcaf4e196e8fbfa307c798e01a2e22a575da2bf93c4c82c2c9e48"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/MultimethodMeme.cpp",
+        "tokens": 692709,
+        "sha256": "a659e3ac190298b4854d1373732d9d51fdb2351b918b5cb1bb3705c9ef7b74da"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 748301,
+        "sha256": "f3677901c541e7558c05b1063a6f6ad95922f6c4d35ac957e4590cb72d8152d7"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/main_recent_algorithms.cpp",
+        "tokens": 798868,
+        "sha256": "f8d2e5c67147c1a474aa00d0e309b5bbcce55c0465f3e3f0bfcd895fc9962733"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
+        "tokens": 784828,
+        "sha256": "b9434b04f7d3d5f3fa9d42048c24b5de3dc0939d554d832e6987bcf1c009202f"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/Multimethod.cpp",
+        "tokens": 812574,
+        "sha256": "1a22fd648e9d68eee9efe1afdb08b85b1eda76b9937d0ee1fff9b2fdcd214814"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/MultimethodMeme.cpp",
+        "tokens": 692709,
+        "sha256": "a659e3ac190298b4854d1373732d9d51fdb2351b918b5cb1bb3705c9ef7b74da"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 748301,
+        "sha256": "f3677901c541e7558c05b1063a6f6ad95922f6c4d35ac957e4590cb72d8152d7"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/main_recent_algorithms.cpp",
+        "tokens": 798815,
+        "sha256": "ea73bf0d108be74bc6ba2b07ac1a63e1473484668175645b9b05f86ea9be3345"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
+        "tokens": 784828,
+        "sha256": "b9434b04f7d3d5f3fa9d42048c24b5de3dc0939d554d832e6987bcf1c009202f"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/Multimethod.cpp",
+        "tokens": 812574,
+        "sha256": "4ec88054efdb2c4c18119ffdc6573dd78acb2d0ab175379c798d97d87ed52362"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/MultimethodMeme.cpp",
+        "tokens": 692709,
+        "sha256": "a659e3ac190298b4854d1373732d9d51fdb2351b918b5cb1bb3705c9ef7b74da"
+      },
+      {
+        "unit": "baselines/slpso_ars_restored_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 748301,
+        "sha256": "f3677901c541e7558c05b1063a6f6ad95922f6c4d35ac957e4590cb72d8152d7"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/standalone_ced/metade_paper.cpp",
+        "tokens": 751318,
+        "sha256": "31e355cefb417b75c33e50926e97fab3dbb867d7b06990be11140135e1c89238"
+      },
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/standalone_ced/metade_paper.cpp",
+        "tokens": 751318,
+        "sha256": "6526842d991ff17315984faa33e77b4dc2be65bdcb2d88b6087605193233206f"
+      },
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/standalone_ced/metade_paper.cpp",
+        "tokens": 751318,
+        "sha256": "fbed7c04da1311747d3164d640b2b835920415d00e042b66121fad5b3f020c45"
+      },
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/standalone_ced/metade_paper.cpp",
+        "tokens": 751318,
+        "sha256": "0d3e9198432244b60478d9d3b90f9f6db87213242007bde9f53f246a77848234"
+      },
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "baselines/metade_substreams_400_20261129/src/CED_schedule/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
+        "tokens": 766182,
+        "sha256": "6859b9df4c24d080768f694bd72a35f5d603e00e006fcf67101f7cdac25bb89e"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
+        "tokens": 766182,
+        "sha256": "bbd05956ddb88763a9253b7789bb9c02954292361cea9c5acde60762be290bfb"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
+        "tokens": 766182,
+        "sha256": "562420a97b02c6fa784e17163c9d2d7b0c17cfb55ffeff14c10541d93cb56ca2"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
+        "tokens": 766182,
+        "sha256": "45882b0b269472a5e3a9db9109358ad41fb26fdf881d70b1c4c0dc6f35cd089d"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
+        "tokens": 766182,
+        "sha256": "c602b7acfd5f4c06130aeb6b6ab69c415aca0c8b0366ad7cbc8e96a5e95692e9"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
+        "tokens": 766182,
+        "sha256": "b95624a5d0554247770996eaf3e76ad56dc0fbd4f036b365284786d78c8d747c"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
+        "tokens": 766182,
+        "sha256": "a977bed8b7ea5fb39a557a522082ed57329317f17781f75f3d7479d0aad5f408"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
+        "tokens": 766182,
+        "sha256": "4f8e8a7a6b786a4ec42a08950d231e00ccc1d8e1f77dee38810d60e8e175582b"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ]
+  }
+]

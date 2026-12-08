@@ -1,8 +1,9 @@
 build/
-.local/
 __pycache__/
+*.pyc
 .DS_Store
-data/datamatrix_*
-!data/datamatrix_*.meta
-*.tar.gz
-results/metade_new_runs/
+data/*.gz
+data/datamatrix_1000
+data/datamatrix_10000
+data/datamatrix_100000
+data/datamatrix_1000000_compact
