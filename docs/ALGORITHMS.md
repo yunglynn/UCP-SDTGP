@@ -6,7 +6,7 @@ Publication comments describe stages rather than introducing new mechanisms.
 
 ## UCP-SDTGP
 
-`CED_schedule/main.cpp` contains the complete selected UCP-SDTGP main loop.
+`CED_schedule/UCP-SDTGP/main.cpp` contains the complete selected UCP-SDTGP main loop.
 `search_core.h` defines the dual-tree representation and protected operations;
 `input_ranges.h` supplies min-max terminals; `prepared_tree.h` and
 `rule_coordinate.h` implement equivalent dense/lazy encoding. `policy.h` updates
@@ -84,3 +84,11 @@ Manufacturing and compute keys, stable quantized sequence ordering, workload
 normalization, communication energy and original temporal coupling all remain as
 implemented. A zero final-objective verification error establishes agreement
 with this evaluator, not an independent physical-feasibility certificate.
+
+## Two additional UCP encoding ablations
+
+`CED_schedule/UCP-DTGP/main.cpp` and `CED_schedule/UCP-DCDTGP/main.cpp`
+are real program entries from the hash-verified three-encoding test source.
+They share UCP control, surrogate and exact objective support while retaining
+their original dense scoring/direct-minmax encoders. Both are distinct from
+`comparators/DTGP/main.cpp`, where UCP and surrogate are disabled.

@@ -15,4 +15,8 @@ A source file is shared only if its code **and its included dependencies** agree
 For example, byte-identical adapter bodies with different method-specific model
 headers remain in their method directories. This prevents a directory cleanup
 from accidentally substituting one method's evaluator, class layout or counters
-for another's. UCP-SDTGP's specialized evaluator remains in `CED_schedule/`.
+for another's. The common UCP evaluator is in `ced/ucp/`; the non-sigmoid encoders retain
+their extra read-only accessor interface in `ced/encoding_adapter/`. Shared
+prepared tree evaluation is in `gp/tree/`, feature sampling in `gp/surrogate/`,
+and the direct/scoring encoders in `gp/encoding/`. Each UCP `main.cpp` remains
+visible under its own named directory in `CED_schedule/`.

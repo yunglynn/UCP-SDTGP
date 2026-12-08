@@ -1,0 +1,122 @@
+[
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "warnings": 13,
+    "binary_sha256": "66c7596ca583741fb2f0dc55ef6fbacf60c1de8300920e4ef66a90ea347ba0c8"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "5d03a1ab747b63a727a68b129a8a667284dd157f7daaaf2a3f118851c3441241"
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000,
+    "kind": "baseline",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "bcdebbc38c83c77c2cdcf1585b4700a00d2348a90e740944beffab6353ac9b17"
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 13,
+    "binary_sha256": "66c7596ca583741fb2f0dc55ef6fbacf60c1de8300920e4ef66a90ea347ba0c8"
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 13,
+    "binary_sha256": "8e8ea5e36f94b64621f107c3451a46dbf4e3365ba2180fd9464f0d72f70006a1"
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 13,
+    "binary_sha256": "5ae1187fe3d14b501600f7818560381e65092d9fe1a3d665cf987d54f8822f47"
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 13,
+    "binary_sha256": "9e2f7d858a7e6820544a6835e3992df6646e26526d9cec2913396fd834dc60c8"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "5d03a1ab747b63a727a68b129a8a667284dd157f7daaaf2a3f118851c3441241"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "26012cea5bf3769180758c4e8d1825861e8c84db93b213b6662093f0b1dd1f11"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "dc92c1ab511352ce8dbb90787cf56ee2ddd990d59256cabe0caae2612bfa5914"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "195e274f6f83c6d4317f47065fd26fe39be9ec0bd67a7beee723286762e4e552"
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "bcdebbc38c83c77c2cdcf1585b4700a00d2348a90e740944beffab6353ac9b17"
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 10000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "1ae3dfc519cebb61fd260e6b5e1b491d33243ac044a44f3ea162c8dcaa3ea2fa"
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 100000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "cdac9a71cc7c0702e86439f40f103ad859486407542385c85bd391df83559630"
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000000,
+    "kind": "clean",
+    "status": "compiled",
+    "warnings": 17,
+    "binary_sha256": "b8c60c950e6294dfa1a2c18f1d7a23007dc4b1f15edea1f0ac80cd547818a6cd"
+  }
+]

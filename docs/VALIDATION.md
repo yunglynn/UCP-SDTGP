@@ -1,4 +1,11 @@
-# Validation of the functional source layout
+# Current validation index
+
+The current source has three explicit UCP `main.cpp` entrypoints. The newest
+entry/source checks are described in [UCP_ENTRIES.md](UCP_ENTRIES.md), with evidence
+in `docs/validation/ucp_entries/`. Original comparison checks are retained below;
+their old navigation paths are superseded by `manifest.json` and source_layout.json.
+
+# Prior functional-layout validation
 
 This revision corrects the publication directory structure. It does not change
 the selected algorithms, their model, numerical expressions, RNG streams,

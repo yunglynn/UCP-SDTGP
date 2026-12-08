@@ -66,3 +66,12 @@ explicit. Do not infer that the present source selection reproduces every old ta
 Report sample SD (ddof=1). Existing paired scripts use two-sided exact Wilcoxon
 signed-rank inference, not a sign test. Code-cleanup checks do not modify or
 replace historical experimental results.
+
+## Explicit UCP encoding ablation targets
+
+The package also includes UCP-DTGP and UCP-DCDTGP as separate named main.cpp
+programs, using their original tested ENCODING_MODE=2 and =1 respectively.
+They retain UCP/surrogate/archive/MPI/seeding and original search timing from
+the three-encoding experiment. They are encoding ablations, not additional
+non-UCP baseline algorithms. Do not select them by adding a macro to the formal
+UCP-SDTGP entry; use their explicit --method target and manifest flags.

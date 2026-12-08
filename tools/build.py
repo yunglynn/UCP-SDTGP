@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build only the selected thirteen implementations with their frozen flags."""
+"""Build the selected comparison methods and explicit UCP encoding variants."""
 from pathlib import Path
 import argparse,json,os,shutil,subprocess
 ROOT=Path(__file__).resolve().parents[1]

@@ -561,7 +561,7 @@
       ]
     },
     {
-      "file": "CED_schedule/Problems.h",
+      "file": "common/ced/ucp/Problems.h",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/CED_schedule/Problems.h",
         "baselines/ucp_sdtgp_formal_20261129/src/Problems.h"
@@ -571,7 +571,7 @@
       ]
     },
     {
-      "file": "CED_schedule/Problems.cpp",
+      "file": "common/ced/ucp/Problems.cpp",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/Problems.cpp"
       ],
@@ -602,7 +602,7 @@
       ]
     },
     {
-      "file": "CED_schedule/masks.h",
+      "file": "common/gp/surrogate/masks.h",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/masks.h"
       ],
@@ -622,7 +622,7 @@
       ]
     },
     {
-      "file": "CED_schedule/prepared_tree.h",
+      "file": "common/gp/tree/prepared_tree.h",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/prepared_tree.h"
       ],
@@ -631,7 +631,7 @@
       ]
     },
     {
-      "file": "CED_schedule/rule_coordinate.h",
+      "file": "common/gp/tree/rule_coordinate.h",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/rule_coordinate.h"
       ],
@@ -640,7 +640,7 @@
       ]
     },
     {
-      "file": "CED_schedule/main.cpp",
+      "file": "CED_schedule/UCP-SDTGP/main.cpp",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/run.cpp"
       ],
@@ -649,7 +649,7 @@
       ]
     },
     {
-      "file": "CED_schedule/search_core.h",
+      "file": "CED_schedule/UCP-SDTGP/search_core.h",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/search_core.h"
       ],
@@ -658,7 +658,7 @@
       ]
     },
     {
-      "file": "CED_schedule/ced_problem.cpp",
+      "file": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.cpp"
       ],
@@ -667,7 +667,7 @@
       ]
     },
     {
-      "file": "CED_schedule/ced_problem.h",
+      "file": "CED_schedule/UCP-SDTGP/ced_problem.h",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.h"
       ],
@@ -676,7 +676,7 @@
       ]
     },
     {
-      "file": "CED_schedule/mpi_support.h",
+      "file": "common/mpi/gp_support.h",
       "original_paths": [
         "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/mpi_support.h"
       ],
@@ -783,5 +783,43 @@
         "QPHH"
       ]
     }
-  ]
+  ],
+  "ucp_encoding_variants": {
+    "source_hashes": {
+      "src/Problems.cpp": "367f4fd156f7801ac5803bcd76f33b5fdef767ee3cd7ceedf606f5fb3329135c",
+      "src/input_ranges.h": "deda2758d1e2b4973d7f98ca5b602c8c79485b051b76261f14fc5c30943ac407",
+      "src/policy.h": "c3ca5380ebc5652728f364995164a69900fbf6f477551d6eacebc020b51b6bc2",
+      "src/masks.h": "5ca2b02bf750de4017b72af56dc4660a661adf224a569970c34cda61d03903be",
+      "src/direct_encoding.h": "17d1c3f9c7bdd2036bd4a126a427072b7f08f1904499314ee4825c4da91e2243",
+      "src/run.cpp": "38753beafc9e512b7c15144cd8a7d21a597c8bdd2861c1724bde48f6cbe3da55",
+      "src/am_reference.h": "c9ec7202db577bc9254a4a438241a1ac549b0f42baa823cf77e5c0638cd092c4",
+      "src/search_core.h": "fb67061576ea35623d392c771b3112a8f39cb1818115fda742451778e9a772ae",
+      "src/prepared_tree.h": "1dee042309250598ed5fc5f1fd451105f30705eef6a542eccf30d97e2dc80270",
+      "src/Problems.h": "c1f9fc04406f7bffcc59e645db54e76f02a25acde3b6caf4fb1aa86478b68ebb",
+      "src/rule_coordinate.h": "6a304bbdbdc9f4b27a954013bfd46c00d3c4a22bda394446dedca9d513faa5fb",
+      "src/resource_encoding.h": "b3b2d1f29963fb5e27876d50142cbdabaa8a422cc9b4627bb09674c96d647633",
+      "src/CED_schedule/Problems.h": "c1f9fc04406f7bffcc59e645db54e76f02a25acde3b6caf4fb1aa86478b68ebb",
+      "src/standalone_ced/ced_problem.h": "34e5f542139655e20773ca3a4d64254732bfb5fb8173a4beec434c8d385062f1",
+      "src/standalone_ced/mpi_support.h": "c9a13a8f3605671e2154a982699d6b490e54718df6c1dca5359219c16a102607",
+      "src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
+      "src/standalone_ced/ced_problem.cpp": "bb2fada51d45d97bad8fd08cc5b1e4b67024a6ec7c1a3cdeca97df13e87145ed"
+    },
+    "entries": {
+      "UCP-SDTGP": "CED_schedule/UCP-SDTGP/main.cpp",
+      "UCP-DTGP": "CED_schedule/UCP-DTGP/main.cpp",
+      "UCP-DCDTGP": "CED_schedule/UCP-DCDTGP/main.cpp"
+    },
+    "relocations": {
+      "CED_schedule/main.cpp": "CED_schedule/UCP-SDTGP/main.cpp",
+      "CED_schedule/search_core.h": "CED_schedule/UCP-SDTGP/search_core.h",
+      "CED_schedule/ced_problem.cpp": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+      "CED_schedule/ced_problem.h": "CED_schedule/UCP-SDTGP/ced_problem.h",
+      "CED_schedule/Problems.cpp": "common/ced/ucp/Problems.cpp",
+      "CED_schedule/Problems.h": "common/ced/ucp/Problems.h",
+      "CED_schedule/masks.h": "common/gp/surrogate/masks.h",
+      "CED_schedule/prepared_tree.h": "common/gp/tree/prepared_tree.h",
+      "CED_schedule/rule_coordinate.h": "common/gp/tree/rule_coordinate.h",
+      "CED_schedule/mpi_support.h": "common/mpi/gp_support.h"
+    }
+  }
 }

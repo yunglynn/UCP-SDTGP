@@ -5,7 +5,7 @@
 /* CED loader, exact decoder/objective, detailed metrics, and lightweight hybrid
  * surrogate. Proxy screening never replaces the final exact audit. */
 #include "Problems.h"
-#include "masks.h"
+#include "../../gp/surrogate/masks.h"
 #include <cstdio>
 #include <mpi.h>
 static std::vector<Mask100> masks;

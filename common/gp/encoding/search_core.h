@@ -1,15 +1,10 @@
-// Dual-tree representation, protected arithmetic, subtree operators and
-// rule-to-scheduling-coordinate construction. Publication cleanup only; executable
-// semantics are checked against the frozen source.
-
-// Implement allocation for this module; retain its input/output contract, iteration
-// order and state updates.
+// Common dual-tree search support for the two tested encoding ablations.
 static inline double allocation(double u) {
   return DECODER == 2 ? (u <= 0.5 ? 2 * u : 2 * u - 1) : u;
 }
-#include "../common/ced/benchmark_config.h"
-#include "ced_problem.h"
-#include "mpi_support.h"
+#include "../../ced/benchmark_config.h"
+#include "../../ced/encoding_adapter/ced_problem.h"
+#include "../../mpi/gp_support.h"
 #include <algorithm>
 #include <array>
 #include <cmath>
@@ -30,15 +25,12 @@ constexpr int kVmTerminals = 11;
 constexpr int kTaskTerminals = 7;
 using Tree = std::array<unsigned char, kNodes>;
 
-// Preserve finite protected tree arithmetic and the original saturation bounds.
 double protected_value(double value) {
   if (!std::isfinite(value))
     return 0.0;
   return std::max(-1e6, std::min(1e6, value));
 }
 
-// Recursively evaluate the tree in the original left/right order with protected
-// arithmetic.
 double eval_tree(const Tree &tree, int node, const double *terminal,
                  int terminal_count) {
   if (node >= kNodes || tree[node] == kInactive)
@@ -65,16 +57,12 @@ double eval_tree(const Tree &tree, int node, const double *terminal,
 }
 
 template <typename Rng>
-// Implement weighted_pick for this module; retain its input/output contract, iteration
-// order and state updates.
 int weighted_pick(const std::vector<double> &weights, Rng &rng) {
   std::discrete_distribution<int> distribution(weights.begin(), weights.end());
   return distribution(rng);
 }
 
 template <typename Rng>
-// Implement build_subtree for this module; retain its input/output contract, iteration
-// order and state updates.
 void build_subtree(Tree &tree, int node, int depth, int target_depth,
                    int terminal_count, const std::vector<double> &weights,
                    double sampling_ratio, Rng &rng, bool grow) {
@@ -99,8 +87,6 @@ void build_subtree(Tree &tree, int node, int depth, int target_depth,
                 sampling_ratio, rng, grow);
 }
 
-// Implement clear_subtree for this module; retain its input/output contract, iteration
-// order and state updates.
 void clear_subtree(Tree &tree, int node) {
   if (node >= kNodes)
     return;
@@ -110,8 +96,6 @@ void clear_subtree(Tree &tree, int node) {
 }
 
 template <typename Rng>
-// Implement crossover for this module; retain its input/output contract, iteration
-// order and state updates.
 void crossover(Tree &first, const Tree &second, Rng &rng,
                bool alternate_source = false) {
   std::vector<int> first_nodes, second_nodes;
@@ -138,9 +122,8 @@ void crossover(Tree &first, const Tree &second, Rng &rng,
   }
 }
 
-#include "../common/gp/input_ranges.h"
-// Construct all scheduling key blocks from the original tree terminals and
-// sigmoid/resource mappings.
+#include "../input_ranges.h"
+#if ENCODING_MODE == 0
 void build_solution(const Tree &vm, const Tree &task, sc::CedProblem &problem,
                     std::vector<double> &solution, int generation) {
   const int tasks = problem.task_count();
@@ -192,14 +175,25 @@ void build_solution(const Tree &vm, const Tree &task, sc::CedProblem &problem,
         logistic(eval_tree(vm, 0, vm_terminal, kVmTerminals));
   }
 }
+#endif
 
 } // namespace
 
-#include "../common/gp/policy.h"
-#include "rule_coordinate.h"
-#include "prepared_tree.h"
-// Use the original constant-cost reward; do not replace it with wall-clock
-// measurements.
+#include "../policy.h"
+#include "../tree/rule_coordinate.h"
+#include "../tree/prepared_tree.h"
+#if ENCODING_MODE != 0
+#include "direct_encoding.h"
+#include "resource_encoding.h"
+void build_solution(const Tree &vm, const Tree &task, sc::CedProblem &p,
+                    std::vector<double> &x, int g) {
+#if ENCODING_MODE == 1
+  build_direct_minmax(vm, task, p, x, g);
+#else
+  build_resource_scored(vm, task, p, x, g);
+#endif
+}
+#endif
 inline double configuration_reward(double p, double c, double) {
   return true_reward(p, c, 1.);
 }
@@ -211,12 +205,10 @@ struct Rule {
   int retention_action = -1;
   double prediction = std::numeric_limits<double>::quiet_NaN();
 };
-// Validate that each active internal tree node has its required descendants.
 bool complete(const Tree &t, int n = 0) {
   return n < kNodes && t[n] != kInactive &&
          (t[n] >= kFunctions || (complete(t, 2 * n + 1) && complete(t, 2 * n + 2)));
 }
-// Keep subtree crossover only when the resulting tree representation is complete.
 void safe_cross(Tree &t, const Tree &d, std::mt19937_64 &r,
                 bool alternate_source = false) {
   Tree trial = t;
@@ -224,8 +216,6 @@ void safe_cross(Tree &t, const Tree &d, std::mt19937_64 &r,
   if (complete(trial))
     t = trial;
 }
-// Implement policy_subtree for this module; retain its input/output contract, iteration
-// order and state updates.
 void policy_subtree(Tree &t, int n, int depth, int limit, int terminals, Policy &p,
                     std::vector<int> &used, std::mt19937_64 &r, Policy &operators,
                     std::vector<int> &op_used) {
@@ -246,8 +236,6 @@ void policy_subtree(Tree &t, int n, int depth, int limit, int terminals, Policy 
   policy_subtree(t, 2 * n + 2, depth + 1, limit, terminals, p, used, r, operators,
                  op_used);
 }
-// Choose an active subtree root and regenerate it with the original terminal/function
-// policies.
 void policy_mutate(Tree &t, int terminals, Policy &p, std::vector<int> &used,
                    std::mt19937_64 &r, Policy &operators, std::vector<int> &op_used) {
   std::vector<int> active;

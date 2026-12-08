@@ -4,7 +4,7 @@
 
 #ifndef STANDALONE_CED_MPI_SUPPORT_H
 #define STANDALONE_CED_MPI_SUPPORT_H
-#include "Problems.h"
+#include "../ced/ucp/Problems.h"
 #ifdef USE_MPI
 #include <mpi.h>
 #endif

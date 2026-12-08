@@ -5,9 +5,9 @@
     "UCP-SDTGP": {
       "fingerprint": "aec21711bafed15565423896f713d1b1f8fd4cf10ffb1c5450530b78ce7bbea8",
       "units": [
-        "CED_schedule/main.cpp",
-        "CED_schedule/ced_problem.cpp",
-        "CED_schedule/Problems.cpp"
+        "CED_schedule/UCP-SDTGP/main.cpp",
+        "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "common/ced/ucp/Problems.cpp"
       ],
       "flags": [
         "-std=c++17",
@@ -327,6 +327,111 @@
       ],
       "include": [],
       "environment": {}
+    },
+    "UCP-DCDTGP": {
+      "fingerprint": "f979d2b30807a7e06cceb0e1fceb979be2ac2a6dde132afe7cd7b9d6388122a4",
+      "units": [
+        "CED_schedule/UCP-DCDTGP/main.cpp",
+        "common/ced/encoding_adapter/ced_problem.cpp",
+        "common/ced/ucp/Problems.cpp"
+      ],
+      "flags": [
+        "-std=c++17",
+        "-O2",
+        "-DUSE_MPI",
+        "-DDECODER=2",
+        "-DMAXGEN=50",
+        "-DPOPSIZE=8",
+        "-DBASE_SEED=20260616",
+        "-DMPI_INDEPENDENT_SEED=0",
+        "-DGLOBAL_SEARCH_ENABLED=0",
+        "-DMEME_SEARCH_MODE=0",
+        "-DCONTROL_POLICY=1",
+        "-DPROXY_MODE=2",
+        "-DAM_ENABLED=0",
+        "-DTREE_ARCHIVE_CAPACITY=8",
+        "-DPROXY_ERROR_STATS_FIXED=1",
+        "-DPROXY_CHOOSE_CROSS_SIDE=9",
+        "-DDTGP_RULE_ONLY_ACTIVE",
+        "-DDTGP_FUSED_ELITE",
+        "-DDTGP_SPARSE_TERMINALS",
+        "-DDTGP_REUSE_EXPANDED",
+        "-DDTGP_BATCH_TREE",
+        "-DENABLE_SUPPORT=1",
+        "-DDTGP_RANK_PROFILE",
+        "-DDTGP_FAST_EXPAND",
+        "-DDTGP_MEMO_LINK",
+        "-DDTGP_SINGLE_NODE",
+        "-DENCODING_MODE=1"
+      ],
+      "include": [],
+      "environment": {},
+      "group": "encoding_ablation",
+      "encoding_mode": 1
+    },
+    "UCP-DTGP": {
+      "fingerprint": "f979d2b30807a7e06cceb0e1fceb979be2ac2a6dde132afe7cd7b9d6388122a4",
+      "units": [
+        "CED_schedule/UCP-DTGP/main.cpp",
+        "common/ced/encoding_adapter/ced_problem.cpp",
+        "common/ced/ucp/Problems.cpp"
+      ],
+      "flags": [
+        "-std=c++17",
+        "-O2",
+        "-DUSE_MPI",
+        "-DDECODER=2",
+        "-DMAXGEN=50",
+        "-DPOPSIZE=8",
+        "-DBASE_SEED=20260616",
+        "-DMPI_INDEPENDENT_SEED=0",
+        "-DGLOBAL_SEARCH_ENABLED=0",
+        "-DMEME_SEARCH_MODE=0",
+        "-DCONTROL_POLICY=1",
+        "-DPROXY_MODE=2",
+        "-DAM_ENABLED=0",
+        "-DTREE_ARCHIVE_CAPACITY=8",
+        "-DPROXY_ERROR_STATS_FIXED=1",
+        "-DPROXY_CHOOSE_CROSS_SIDE=9",
+        "-DDTGP_RULE_ONLY_ACTIVE",
+        "-DDTGP_FUSED_ELITE",
+        "-DDTGP_SPARSE_TERMINALS",
+        "-DDTGP_REUSE_EXPANDED",
+        "-DDTGP_BATCH_TREE",
+        "-DENABLE_SUPPORT=1",
+        "-DDTGP_RANK_PROFILE",
+        "-DDTGP_FAST_EXPAND",
+        "-DDTGP_MEMO_LINK",
+        "-DDTGP_SINGLE_NODE",
+        "-DENCODING_MODE=2"
+      ],
+      "include": [],
+      "environment": {},
+      "group": "encoding_ablation",
+      "encoding_mode": 2
     }
+  },
+  "method_groups": {
+    "primary": [
+      "UCP-SDTGP"
+    ],
+    "comparison": [
+      "MadDE",
+      "QPHH",
+      "FCA-G",
+      "SoEA-BBRL",
+      "HGA",
+      "BP-CDE",
+      "AMTSA",
+      "NL-SHADE",
+      "SLPSO-ARS",
+      "MetaDE",
+      "DTGP",
+      "DTGP-AM"
+    ],
+    "encoding_ablation": [
+      "UCP-DTGP",
+      "UCP-DCDTGP"
+    ]
   }
 }

@@ -1,0 +1,266 @@
+[
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 761516,
+        "sha256": "d533eded40c89aaa6b2901bb4f222ea0c8cc4f76500b28146d2673b1c13f6e4b"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 761516,
+        "sha256": "0e7fc1e11eac5d85fc44ed20772b887f264ad3c1fc8d11534e68ad37a089f024"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 761516,
+        "sha256": "50a3ec99f87818404fc29b730aa67d649d18cc8ce4cc02e2d4221109935fbf89"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 761516,
+        "sha256": "dc19038a4fa350b9b9c53d3109c86fc8958f762d2851e52c59b46c288fb078f4"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "295e97f42de9f5bfd5f62af179978e219027ad32b46620d709f0201188f04683"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "f264d0d848066291e74fb1079a9176bd7addc1bf1cb9fa0b69b6f1b0afa6389e"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "b7e8daa96c9e84ccee8d761597f4aa638fde62618db53ff907aa905c0fe980a7"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "e9a68b2e1e282c1eea0599db8bb3139e9693a91055c55a2ec77e3bdff1006274"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "8b6c00a2668a85f98bd319d01225050aaeeba916611e10d56bc48850e09542ec"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 10000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "6d6fbefa01958329c000d8cb5e4216b3f04b058b9d940f19a59ac43dde65846b"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 100000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "dd4ce9bc966aa64c52d7073840a68f021a0f4895fe69a315a1a585f6317f3949"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000000,
+    "status": "identical_executable_tokens",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "30241278defb9049751081d1f9ceaf42195a2183d4fb03587752fc8af16bdeb9"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ]
+  }
+]

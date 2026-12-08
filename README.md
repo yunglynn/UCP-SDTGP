@@ -1,8 +1,26 @@
 # UCP-SDTGP
 
-C++ source for **UCP-SDTGP and twelve comparison algorithms** for million-scale
+C++ source for **UCP-SDTGP, twelve comparison algorithms, and two UCP encoding ablations** for million-scale
 cloud-edge-device collaborative task scheduling. The selected numerical
 implementations, RNG streams, evaluation counts and search timing are preserved.
+
+## Find the three UCP main functions
+
+| Build target | Actual C++ main function |
+|---|---|
+| UCP-SDTGP | [CED_schedule/UCP-SDTGP/main.cpp](CED_schedule/UCP-SDTGP/main.cpp) |
+| UCP-DTGP | [CED_schedule/UCP-DTGP/main.cpp](CED_schedule/UCP-DTGP/main.cpp) |
+| UCP-DCDTGP | [CED_schedule/UCP-DCDTGP/main.cpp](CED_schedule/UCP-DCDTGP/main.cpp) |
+
+```sh
+python3 tools/build.py --method UCP-SDTGP --scale 1000
+python3 tools/build.py --method UCP-DTGP --scale 1000
+python3 tools/build.py --method UCP-DCDTGP --scale 1000
+```
+
+All three paths contain ordinary source code with a literal `int main(...)`.
+The two added variants are encoding ablations and do not replace the twelve
+comparison methods. Plain DTGP in `comparators/` is a separate non-UCP method.
 
 ## Source organization
 
@@ -11,15 +29,10 @@ symbolic links, hash-named source directories, dated baseline folders or source
 files hidden under result directories.
 
 ```text
-CED_schedule/             Complete UCP-SDTGP implementation
-  main.cpp               Island search, control policy calls and tree exchange
-  search_core.h          Dual-tree representation and genetic operators
-  prepared_tree.h        Prepared evaluation and constant-tree shortcuts
-  rule_coordinate.h      Lazy coordinate construction
-  masks.h                Aligned surrogate feature sampling
-  ced_problem.cpp/.h     Problem loading and evaluator adapter
-  Problems.cpp/.h        Selected exact evaluator and TGG surrogate
-  mpi_support.h          GP-specific MPI support
+CED_schedule/             Three explicit UCP program directories
+  UCP-SDTGP/main.cpp      Formal sigmoid/fast3 program
+  UCP-DTGP/main.cpp       UCP-guided resource-scoring program
+  UCP-DCDTGP/main.cpp     UCP-guided direct min-max coding program
 comparators/             Twelve comparison methods in eleven implementation modules
   DTGP/                  Shared DTGP and DTGP-AM implementation
   MadDE/  QPHH/  FCA-G/  SoEA-BBRL/  HGA/  BP-CDE/  AMTSA/
@@ -76,7 +89,7 @@ python3 tools/run.py --method DTGP-AM --scale 1000
 python3 tools/verify_cleanup.py
 ```
 
-Methods: UCP-SDTGP, DTGP, DTGP-AM, MadDE, QPHH, FCA-G, SoEA-BBRL, HGA,
+Methods: UCP-SDTGP, UCP-DTGP, UCP-DCDTGP, DTGP, DTGP-AM, MadDE, QPHH, FCA-G, SoEA-BBRL, HGA,
 BP-CDE, AMTSA, NL-SHADE, SLPSO-ARS, MetaDE. `NL-SHADE` selects the retained
 NL-SHADE-LBC adaptation. Scales: 1000, 10000, 100000, 1000000.
 

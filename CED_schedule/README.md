@@ -1,17 +1,29 @@
-# UCP-SDTGP source
+# Three UCP program entrypoints
 
-`main.cpp` contains the complete selected UCP-SDTGP search entry and main loop.
-The neighboring files contain the actual implementation, not symbolic links.
+Each entry below is an ordinary C++ file with its own literal
+`int main(int argc, char** argv)` definition and full search loop.
 
-1. `search_core.h`: protected tree arithmetic, terminals, tree construction and variation.
-2. `prepared_tree.h`, `rule_coordinate.h`: dense/prepared/lazy rule evaluation.
-3. `masks.h`: deterministic, aligned four-block surrogate feature masks.
-4. `Problems.cpp`, `Problems.h`: exact CED decoding/objective and the selected TGG proxy.
-5. `ced_problem.cpp`, `ced_problem.h`: instance ownership, loading and evaluation calls.
-6. `mpi_support.h`: MPI session and the GP-specific helpers.
-7. `../common/gp/`: feature normalization ranges, policy updates and DTGP-AM support.
-8. `../common/ced/benchmark_config.h`: common scale/resource configuration.
+| Version | Source entry | Encoding |
+|---|---|---|
+| UCP-SDTGP | [UCP-SDTGP/main.cpp](UCP-SDTGP/main.cpp) | Sigmoid direct encoding; selected formal fast3 implementation |
+| UCP-DTGP | [UCP-DTGP/main.cpp](UCP-DTGP/main.cpp) | Selected high-score resource scoring and min-max operation sequencing under UCP |
+| UCP-DCDTGP | [UCP-DCDTGP/main.cpp](UCP-DCDTGP/main.cpp) | Raw GP outputs, per-block min-max normalization; constant blocks zero |
 
-Build from the repository root: `python3 tools/build.py --method UCP-SDTGP --scale 1000`.
-The manifest supplies all original fast3 configuration switches; do not replace
-that command with an incomplete manual list of flags.
+From the repository root:
+
+```sh
+python3 tools/build.py --method UCP-SDTGP --scale 1000
+python3 tools/build.py --method UCP-DTGP --scale 1000
+python3 tools/build.py --method UCP-DCDTGP --scale 1000
+```
+
+Run each with the same method name through `tools/run.py`. Both encoding variants
+retain UCP, the TGG surrogate, archive eight, MPI8, the original random streams,
+50-generation search and periodic tree exchange. They are additional encoding
+ablation targets, separate from the twelve comparison algorithms.
+
+`comparators/DTGP/main.cpp` is the non-UCP comparator; it is not UCP-DTGP.
+The common numerical model and true-verified TGG support are in `../common/ced/ucp/`;
+shared tree evaluation, feature masks and encoding support are classified under
+`../common/gp/`. The two non-sigmoid encoders use the tested read-only problem
+adapter in `../common/ced/encoding_adapter/`.

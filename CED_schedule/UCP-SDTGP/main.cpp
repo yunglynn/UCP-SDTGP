@@ -4,7 +4,7 @@
 
 // Communication inside the loop includes periodic elite synchronization and ring migration.
 #include "search_core.h"
-#include "../common/gp/am_reference.h"
+#include "../../common/gp/am_reference.h"
 #include <optional>
 double CED_PreviewTreeProxy(int, int, int, const std::function<double(int)> &);
 double CED_LastTreePrediction();

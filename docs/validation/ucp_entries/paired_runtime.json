@@ -1,0 +1,137 @@
+[
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_8_ranks",
+    "runs": [
+      {
+        "kind": "baseline",
+        "objective": 28.546960798298194,
+        "exit_code": 0,
+        "started_unix": 1796709661.859479,
+        "ended_unix": 1796709662.643747,
+        "command": [
+          "<workspace>/.local/mpich/bin/mpirun",
+          "-outfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-SDTGP/baseline/rank-%r.stdout.log",
+          "-errfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-SDTGP/baseline/rank-%r.stderr.log",
+          "-np",
+          "8",
+          "<workspace>/output/ucp_entries_20261208/validation/baseline/UCP-SDTGP_t1000"
+        ],
+        "log_directory": "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-SDTGP/baseline"
+      },
+      {
+        "kind": "clean",
+        "objective": 28.546960798298194,
+        "exit_code": 0,
+        "started_unix": 1796709662.64389,
+        "ended_unix": 1796709662.9199932,
+        "command": [
+          "<workspace>/.local/mpich/bin/mpirun",
+          "-outfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-SDTGP/clean/rank-%r.stdout.log",
+          "-errfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-SDTGP/clean/rank-%r.stderr.log",
+          "-np",
+          "8",
+          "<workspace>/output/ucp_entries_20261208/validation/clean/UCP-SDTGP_t1000"
+        ],
+        "log_directory": "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-SDTGP/clean"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_8_ranks",
+    "runs": [
+      {
+        "kind": "baseline",
+        "objective": 71.50847192611492,
+        "exit_code": 0,
+        "started_unix": 1796709662.921291,
+        "ended_unix": 1796709663.381191,
+        "command": [
+          "<workspace>/.local/mpich/bin/mpirun",
+          "-outfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DCDTGP/baseline/rank-%r.stdout.log",
+          "-errfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DCDTGP/baseline/rank-%r.stderr.log",
+          "-np",
+          "8",
+          "<workspace>/output/ucp_entries_20261208/validation/baseline/UCP-DCDTGP_t1000"
+        ],
+        "log_directory": "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DCDTGP/baseline"
+      },
+      {
+        "kind": "clean",
+        "objective": 71.50847192611492,
+        "exit_code": 0,
+        "started_unix": 1796709663.3813288,
+        "ended_unix": 1796709663.6074219,
+        "command": [
+          "<workspace>/.local/mpich/bin/mpirun",
+          "-outfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DCDTGP/clean/rank-%r.stdout.log",
+          "-errfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DCDTGP/clean/rank-%r.stderr.log",
+          "-np",
+          "8",
+          "<workspace>/output/ucp_entries_20261208/validation/clean/UCP-DCDTGP_t1000"
+        ],
+        "log_directory": "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DCDTGP/clean"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_8_ranks",
+    "runs": [
+      {
+        "kind": "baseline",
+        "objective": 31.16981107959419,
+        "exit_code": 0,
+        "started_unix": 1796709663.60891,
+        "ended_unix": 1796709664.201868,
+        "command": [
+          "<workspace>/.local/mpich/bin/mpirun",
+          "-outfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DTGP/baseline/rank-%r.stdout.log",
+          "-errfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DTGP/baseline/rank-%r.stderr.log",
+          "-np",
+          "8",
+          "<workspace>/output/ucp_entries_20261208/validation/baseline/UCP-DTGP_t1000"
+        ],
+        "log_directory": "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DTGP/baseline"
+      },
+      {
+        "kind": "clean",
+        "objective": 31.16981107959419,
+        "exit_code": 0,
+        "started_unix": 1796709664.201992,
+        "ended_unix": 1796709664.589538,
+        "command": [
+          "<workspace>/.local/mpich/bin/mpirun",
+          "-outfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DTGP/clean/rank-%r.stdout.log",
+          "-errfile-pattern",
+          "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DTGP/clean/rank-%r.stderr.log",
+          "-np",
+          "8",
+          "<workspace>/output/ucp_entries_20261208/validation/clean/UCP-DTGP_t1000"
+        ],
+        "log_directory": "<workspace>/output/ucp_entries_20261208/validation/logs_20261208_140101/UCP-DTGP/clean"
+      }
+    ]
+  }
+]

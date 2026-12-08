@@ -20,5 +20,5 @@ def main():
         for method in methods:
             for scale in (1000,10000,100000,1000000):
                 subprocess.run([sys.executable,str(ROOT/'tools/build.py'),'--method',method,'--scale',str(scale)],check=True)
-        print('All 52 configurations built.')
+        print('All',len(methods)*4,'supported configurations built.')
 if __name__=='__main__':main()
