@@ -65,7 +65,7 @@ Algorithm = AMTSA (CED bottleneck adaptation, not task-volume splitting, NP=8)
 Generation = 50
 Search exact evaluations = 408
 The best solution = 152.14652011957401
-Time = 0.036674333037808537 s
+Time = 0.034714457928203046 s
 Raw energy = 651556.94001712173
 Makespan = 5427516.5501355091
 Mean manufacturing-operation queue wait = 2695.1103528000017

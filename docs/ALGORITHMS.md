@@ -6,7 +6,7 @@ Publication comments describe stages rather than introducing new mechanisms.
 
 ## UCP-SDTGP
 
-`standalone_ced/ucp_sdtgp.cpp` includes the selected formal `run.cpp`.
+`CED_schedule/main.cpp` contains the complete selected UCP-SDTGP main loop.
 `search_core.h` defines the dual-tree representation and protected operations;
 `input_ranges.h` supplies min-max terminals; `prepared_tree.h` and
 `rule_coordinate.h` implement equivalent dense/lazy encoding. `policy.h` updates
@@ -19,7 +19,7 @@ enabled; no decoded-solution cache or additional model is introduced.
 
 ## DTGP and DTGP-AM
 
-Both use `results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp`.
+Both use `comparators/DTGP/main.cpp`.
 `dispatch.h` scores eligible resources and operations, selects higher-scoring
 resources, and normalizes sequencing scores within each solution. The original
 CED decoder interprets those ordering tokens. AM changes mutation tree-scope
@@ -63,14 +63,14 @@ These selected drivers keep their original support classes and initial/final
 procedures. NL-SHADE retains `NLLocalArchive.h`, `NLReferenceRules.h`, separated
 search RNG streams, full-range donor indices and actual evaluation progress.
 SLPSO retains its selected restored budget reservation, radius decay and
-already-selected uniform initialization. `test_initial.h` is numerically active:
+already-selected uniform initialization. `initialization.h` (formerly `test_initial.h`) is numerically active:
 its name does not make it disposable test code. Social learning remains inactive
 in the selected singleton-island layout. Legacy support still referenced by the
 driver is retained rather than removed on the basis of its name.
 
 ## MetaDE
 
-The selected `metade_paper.cpp` retains six-dimensional outer parameter DE,
+The selected `comparators/MetaDE/main.cpp` retains six-dimensional outer parameter DE,
 paired current/challenger executor evaluation, domain-separated executor RNGs,
 its original reference archive, acceptance rules and migration. It is a fixed-CED
 400-call adaptation, not unchanged native nested MetaDE. The shared-archive

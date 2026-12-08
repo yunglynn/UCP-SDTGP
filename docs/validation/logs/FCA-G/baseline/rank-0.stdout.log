@@ -62,7 +62,7 @@ Algorithm = FCA-G (standalone CED mapping, NP=8)
 Generation = 49
 Search exact evaluations = 400
 The best solution = 137.31337037855181
-Time = 0.033650416997261345 s
+Time = 0.025479416945017874 s
 Raw energy = 564732.73789397464
 Makespan = 4901760.7314059203
 Mean manufacturing-operation queue wait = 2759.3853264000004

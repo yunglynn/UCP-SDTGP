@@ -10,37 +10,37 @@
         "kind": "baseline",
         "objective": 28.546960798298194,
         "exit_code": 0,
-        "started_unix": 1796700973.392537,
-        "ended_unix": 1796700973.4873228,
+        "started_unix": 1796706326.483152,
+        "ended_unix": 1796706326.6497622,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113613/UCP-SDTGP/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/UCP-SDTGP/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113613/UCP-SDTGP/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/UCP-SDTGP/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/UCP-SDTGP_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/UCP-SDTGP_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113613/UCP-SDTGP/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/UCP-SDTGP/baseline"
       },
       {
         "kind": "clean",
         "objective": 28.546960798298194,
         "exit_code": 0,
-        "started_unix": 1796700973.4874508,
-        "ended_unix": 1796700973.787898,
+        "started_unix": 1796706326.649885,
+        "ended_unix": 1796706327.513543,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113613/UCP-SDTGP/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/UCP-SDTGP/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113613/UCP-SDTGP/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/UCP-SDTGP/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/UCP-SDTGP_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/UCP-SDTGP_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113613/UCP-SDTGP/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/UCP-SDTGP/clean"
       }
     ]
   },
@@ -55,37 +55,37 @@
         "kind": "baseline",
         "objective": 144.70828424905943,
         "exit_code": 0,
-        "started_unix": 1796700988.400095,
-        "ended_unix": 1796700988.47911,
+        "started_unix": 1796706327.514873,
+        "ended_unix": 1796706327.598786,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MadDE/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MadDE/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MadDE/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MadDE/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/MadDE_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/MadDE_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MadDE/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MadDE/baseline"
       },
       {
         "kind": "clean",
         "objective": 144.70828424905943,
         "exit_code": 0,
-        "started_unix": 1796700988.479239,
-        "ended_unix": 1796700988.747505,
+        "started_unix": 1796706327.598909,
+        "ended_unix": 1796706328.070088,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MadDE/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MadDE/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MadDE/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MadDE/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/MadDE_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/MadDE_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MadDE/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MadDE/clean"
       }
     ]
   },
@@ -100,37 +100,37 @@
         "kind": "baseline",
         "objective": 149.708,
         "exit_code": 0,
-        "started_unix": 1796700988.7480729,
-        "ended_unix": 1796700989.1883159,
+        "started_unix": 1796706328.0705438,
+        "ended_unix": 1796706328.126892,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/QPHH/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/QPHH/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/QPHH/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/QPHH/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/QPHH_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/QPHH_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/QPHH/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/QPHH/baseline"
       },
       {
         "kind": "clean",
         "objective": 149.708,
         "exit_code": 0,
-        "started_unix": 1796700989.1884642,
-        "ended_unix": 1796700989.414197,
+        "started_unix": 1796706328.127018,
+        "ended_unix": 1796706328.568624,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/QPHH/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/QPHH/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/QPHH/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/QPHH/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/QPHH_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/QPHH_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/QPHH/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/QPHH/clean"
       }
     ]
   },
@@ -145,37 +145,37 @@
         "kind": "baseline",
         "objective": 137.3133703785518,
         "exit_code": 0,
-        "started_unix": 1796700989.4147441,
-        "ended_unix": 1796700989.8684878,
+        "started_unix": 1796706328.569504,
+        "ended_unix": 1796706328.634339,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/FCA-G/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/FCA-G/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/FCA-G/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/FCA-G/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/FCA-G_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/FCA-G_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/FCA-G/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/FCA-G/baseline"
       },
       {
         "kind": "clean",
         "objective": 137.3133703785518,
         "exit_code": 0,
-        "started_unix": 1796700989.868624,
-        "ended_unix": 1796700990.10862,
+        "started_unix": 1796706328.634464,
+        "ended_unix": 1796706329.077853,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/FCA-G/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/FCA-G/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/FCA-G/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/FCA-G/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/FCA-G_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/FCA-G_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/FCA-G/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/FCA-G/clean"
       }
     ]
   },
@@ -190,37 +190,37 @@
         "kind": "baseline",
         "objective": 148.13114545642495,
         "exit_code": 0,
-        "started_unix": 1796700990.109129,
-        "ended_unix": 1796700990.553885,
+        "started_unix": 1796706329.078403,
+        "ended_unix": 1796706329.155425,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SoEA-BBRL/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SoEA-BBRL/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SoEA-BBRL/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SoEA-BBRL/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/SoEA-BBRL_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/SoEA-BBRL_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SoEA-BBRL/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SoEA-BBRL/baseline"
       },
       {
         "kind": "clean",
         "objective": 148.13114545642495,
         "exit_code": 0,
-        "started_unix": 1796700990.554006,
-        "ended_unix": 1796700990.801909,
+        "started_unix": 1796706329.155547,
+        "ended_unix": 1796706329.6155179,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SoEA-BBRL/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SoEA-BBRL/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SoEA-BBRL/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SoEA-BBRL/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/SoEA-BBRL_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/SoEA-BBRL_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SoEA-BBRL/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SoEA-BBRL/clean"
       }
     ]
   },
@@ -235,37 +235,37 @@
         "kind": "baseline",
         "objective": 146.23718123509727,
         "exit_code": 0,
-        "started_unix": 1796700990.802416,
-        "ended_unix": 1796700991.3048692,
+        "started_unix": 1796706329.616055,
+        "ended_unix": 1796706329.722044,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/HGA/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/HGA/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/HGA/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/HGA/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/HGA_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/HGA_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/HGA/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/HGA/baseline"
       },
       {
         "kind": "clean",
         "objective": 146.23718123509727,
         "exit_code": 0,
-        "started_unix": 1796700991.304994,
-        "ended_unix": 1796700991.608555,
+        "started_unix": 1796706329.722164,
+        "ended_unix": 1796706330.2374258,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/HGA/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/HGA/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/HGA/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/HGA/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/HGA_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/HGA_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/HGA/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/HGA/clean"
       }
     ]
   },
@@ -280,37 +280,37 @@
         "kind": "baseline",
         "objective": 147.19150407454808,
         "exit_code": 0,
-        "started_unix": 1796700991.60913,
-        "ended_unix": 1796700992.148639,
+        "started_unix": 1796706330.238004,
+        "ended_unix": 1796706330.302436,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/BP-CDE/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/BP-CDE/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/BP-CDE/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/BP-CDE/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/BP-CDE_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/BP-CDE_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/BP-CDE/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/BP-CDE/baseline"
       },
       {
         "kind": "clean",
         "objective": 147.19150407454808,
         "exit_code": 0,
-        "started_unix": 1796700992.1487901,
-        "ended_unix": 1796700992.386188,
+        "started_unix": 1796706330.302568,
+        "ended_unix": 1796706330.73528,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/BP-CDE/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/BP-CDE/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/BP-CDE/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/BP-CDE/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/BP-CDE_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/BP-CDE_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/BP-CDE/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/BP-CDE/clean"
       }
     ]
   },
@@ -325,37 +325,37 @@
         "kind": "baseline",
         "objective": 152.146520119574,
         "exit_code": 0,
-        "started_unix": 1796700992.3868911,
-        "ended_unix": 1796700992.8454132,
+        "started_unix": 1796706330.735926,
+        "ended_unix": 1796706330.8086421,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/AMTSA/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/AMTSA/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/AMTSA/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/AMTSA/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/AMTSA_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/AMTSA_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/AMTSA/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/AMTSA/baseline"
       },
       {
         "kind": "clean",
         "objective": 152.146520119574,
         "exit_code": 0,
-        "started_unix": 1796700992.845546,
-        "ended_unix": 1796700993.0834858,
+        "started_unix": 1796706330.808762,
+        "ended_unix": 1796706331.3478558,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/AMTSA/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/AMTSA/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/AMTSA/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/AMTSA/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/AMTSA_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/AMTSA_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/AMTSA/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/AMTSA/clean"
       }
     ]
   },
@@ -370,37 +370,37 @@
         "kind": "baseline",
         "objective": 148.418710469628,
         "exit_code": 0,
-        "started_unix": 1796700993.0841038,
-        "ended_unix": 1796700993.566721,
+        "started_unix": 1796706331.348472,
+        "ended_unix": 1796706331.4519181,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/NL-SHADE/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/NL-SHADE/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/NL-SHADE/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/NL-SHADE/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/NL-SHADE_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/NL-SHADE_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/NL-SHADE/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/NL-SHADE/baseline"
       },
       {
         "kind": "clean",
         "objective": 148.418710469628,
         "exit_code": 0,
-        "started_unix": 1796700993.566858,
-        "ended_unix": 1796700993.855681,
+        "started_unix": 1796706331.452041,
+        "ended_unix": 1796706331.939446,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/NL-SHADE/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/NL-SHADE/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/NL-SHADE/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/NL-SHADE/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/NL-SHADE_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/NL-SHADE_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/NL-SHADE/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/NL-SHADE/clean"
       }
     ]
   },
@@ -415,37 +415,37 @@
         "kind": "baseline",
         "objective": 148.2449236372403,
         "exit_code": 0,
-        "started_unix": 1796700993.856291,
-        "ended_unix": 1796700994.420676,
+        "started_unix": 1796706331.940048,
+        "ended_unix": 1796706332.018781,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SLPSO-ARS/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SLPSO-ARS/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SLPSO-ARS/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SLPSO-ARS/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/SLPSO-ARS_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/SLPSO-ARS_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SLPSO-ARS/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SLPSO-ARS/baseline"
       },
       {
         "kind": "clean",
         "objective": 148.2449236372403,
         "exit_code": 0,
-        "started_unix": 1796700994.4207969,
-        "ended_unix": 1796700994.689941,
+        "started_unix": 1796706332.0188951,
+        "ended_unix": 1796706332.4848619,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SLPSO-ARS/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SLPSO-ARS/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SLPSO-ARS/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SLPSO-ARS/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/SLPSO-ARS_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/SLPSO-ARS_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/SLPSO-ARS/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/SLPSO-ARS/clean"
       }
     ]
   },
@@ -460,37 +460,37 @@
         "kind": "baseline",
         "objective": 149.70669400101542,
         "exit_code": 0,
-        "started_unix": 1796700994.6905322,
-        "ended_unix": 1796700995.1570282,
+        "started_unix": 1796706332.485458,
+        "ended_unix": 1796706332.550116,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MetaDE/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MetaDE/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MetaDE/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MetaDE/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/MetaDE_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/MetaDE_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MetaDE/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MetaDE/baseline"
       },
       {
         "kind": "clean",
         "objective": 149.70669400101542,
         "exit_code": 0,
-        "started_unix": 1796700995.157172,
-        "ended_unix": 1796700995.404225,
+        "started_unix": 1796706332.5502348,
+        "ended_unix": 1796706332.993991,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MetaDE/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MetaDE/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MetaDE/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MetaDE/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/MetaDE_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/MetaDE_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/MetaDE/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/MetaDE/clean"
       }
     ]
   },
@@ -505,37 +505,37 @@
         "kind": "baseline",
         "objective": 30.806411251402384,
         "exit_code": 0,
-        "started_unix": 1796700995.4049332,
-        "ended_unix": 1796700996.036486,
+        "started_unix": 1796706332.994632,
+        "ended_unix": 1796706333.244301,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/DTGP_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/DTGP_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP/baseline"
       },
       {
         "kind": "clean",
         "objective": 30.806411251402384,
         "exit_code": 0,
-        "started_unix": 1796700996.036625,
-        "ended_unix": 1796700996.47981,
+        "started_unix": 1796706333.24444,
+        "ended_unix": 1796706333.884187,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/DTGP_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/DTGP_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP/clean"
       }
     ]
   },
@@ -550,37 +550,37 @@
         "kind": "baseline",
         "objective": 34.75151005754445,
         "exit_code": 0,
-        "started_unix": 1796700996.481261,
-        "ended_unix": 1796700997.0226262,
+        "started_unix": 1796706333.885511,
+        "ended_unix": 1796706334.03889,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP-AM/baseline/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP-AM/baseline/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP-AM/baseline/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP-AM/baseline/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/baseline/DTGP-AM_t1000"
+          "<workspace>/output/release_work_20261208/validation/clean/DTGP-AM_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP-AM/baseline"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP-AM/baseline"
       },
       {
         "kind": "clean",
         "objective": 34.75151005754445,
         "exit_code": 0,
-        "started_unix": 1796700997.022768,
-        "ended_unix": 1796700997.373615,
+        "started_unix": 1796706334.039022,
+        "ended_unix": 1796706334.625257,
         "command": [
-          "<original-workspace>/.local/mpich/bin/mpirun",
+          "<workspace>/.local/mpich/bin/mpirun",
           "-outfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP-AM/clean/rank-%r.stdout.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP-AM/clean/rank-%r.stdout.log",
           "-errfile-pattern",
-          "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP-AM/clean/rank-%r.stderr.log",
+          "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP-AM/clean/rank-%r.stderr.log",
           "-np",
           "8",
-          "<original-workspace>/output/release_work_20261208/validation/clean/DTGP-AM_t1000"
+          "<workspace>/output/structure_fix_20261208/validation/clean/DTGP-AM_t1000"
         ],
-        "log_directory": "<original-workspace>/output/release_work_20261208/validation/logs_20261208_113628/DTGP-AM/clean"
+        "log_directory": "<workspace>/output/structure_fix_20261208/validation/logs_20261208_130526/DTGP-AM/clean"
       }
     ]
   }

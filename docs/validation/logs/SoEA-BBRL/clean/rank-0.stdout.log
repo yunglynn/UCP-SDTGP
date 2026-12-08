@@ -58,7 +58,7 @@ Algorithm = SoEA-BBRL (standalone CED mapping, NP=8)
 Generation = 50
 Search exact evaluations = 400
 The best solution = 148.13114545642495
-Time = 0.04084520903415978 s
+Time = 0.039549291948787868 s
 Raw energy = 629333.76066212379
 Makespan = 5285006.9190848768
 Mean manufacturing-operation queue wait = 2779.8109616000052

@@ -13,7 +13,7 @@ Algorithm = QPHH (standalone CED mapping, NP=8)
 Generation = 8
 Search exact evaluations = 400
 The best solution = 149.708
-Time = 0.0217469 s
+Time = 0.0203215 s
 Raw energy = 635047
 Makespan = 5.3414e+06
 Mean manufacturing-operation queue wait = 2759.39

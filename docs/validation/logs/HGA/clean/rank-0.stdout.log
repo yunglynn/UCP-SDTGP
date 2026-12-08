@@ -67,7 +67,7 @@ Algorithm = HGA (standalone CED mapping, NP=8)
 Generation = 50
 Search exact evaluations = 400
 The best solution = 146.23718123509727
-Time = 0.071862499928101897 s
+Time = 0.069208833971060812 s
 Raw energy = 614087.86954369978
 Makespan = 5218480.5594277782
 Mean manufacturing-operation queue wait = 2976.9991655999984

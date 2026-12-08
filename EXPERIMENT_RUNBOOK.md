@@ -30,9 +30,9 @@ runbook. Its publication cleanup does not change experimental configuration.
 Use only `manifest.json` and the included sources. Do not select an implementation
 by file modification time, an old binary or a historical table value. Current
 selected code can differ from earlier paper campaigns. In particular, HGA,
-NL-SHADE, SLPSO-ARS and MetaDE have explicit later selections. The console's
+NL-SHADE, SLPSO-ARS and MetaDE have explicit later selections. The separate console's
 additional unified-initialization overrides are not applied by this release;
-SLPSO's already selected uniform initialization remains part of its frozen source.
+SLPSO's already selected uniform initialization remains part of its source.
 
 ## Build
 

@@ -56,7 +56,7 @@ Algorithm = MadDE (standalone, NP=8)
 Generation = 50
 Search exact evaluations = 400
 The best solution = 144.70828424905943
-Time = 0.034207999939098954 s
+Time = 0.043351166998036206 s
 Raw energy = 595425.05218769202
 Makespan = 5165701.0161322132
 Mean manufacturing-operation queue wait = 2868.9858183999972

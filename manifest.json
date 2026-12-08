@@ -1,27 +1,14 @@
 {
-  "schema": 1,
+  "schema": 2,
   "project": "UCP-SDTGP",
   "methods": {
     "UCP-SDTGP": {
-      "source": "baselines/ucp_sdtgp_formal_20261129/src",
       "fingerprint": "aec21711bafed15565423896f713d1b1f8fd4cf10ffb1c5450530b78ce7bbea8",
-      "source_hashes": {
-        "Problems.cpp": "367f4fd156f7801ac5803bcd76f33b5fdef767ee3cd7ceedf606f5fb3329135c",
-        "input_ranges.h": "deda2758d1e2b4973d7f98ca5b602c8c79485b051b76261f14fc5c30943ac407",
-        "policy.h": "c3ca5380ebc5652728f364995164a69900fbf6f477551d6eacebc020b51b6bc2",
-        "masks.h": "5ca2b02bf750de4017b72af56dc4660a661adf224a569970c34cda61d03903be",
-        "run.cpp": "e9ba269e5be2f26c225cd600e54c3d39e6f94946e37a73c631b36418b29f67a4",
-        "am_reference.h": "c9ec7202db577bc9254a4a438241a1ac549b0f42baa823cf77e5c0638cd092c4",
-        "search_core.h": "f7b57ad8b97b9b64a919bc547df5908d147608dae7f278ac8160fdb9b5a73ba6",
-        "prepared_tree.h": "1dee042309250598ed5fc5f1fd451105f30705eef6a542eccf30d97e2dc80270",
-        "Problems.h": "c1f9fc04406f7bffcc59e645db54e76f02a25acde3b6caf4fb1aa86478b68ebb",
-        "rule_coordinate.h": "6a304bbdbdc9f4b27a954013bfd46c00d3c4a22bda394446dedca9d513faa5fb",
-        "CED_schedule/Problems.h": "c1f9fc04406f7bffcc59e645db54e76f02a25acde3b6caf4fb1aa86478b68ebb",
-        "standalone_ced/ced_problem.h": "e35939c4eead715b3af9b29b0e895071caf35b4dec98bfdc047b68e0427e1433",
-        "standalone_ced/mpi_support.h": "c9a13a8f3605671e2154a982699d6b490e54718df6c1dca5359219c16a102607",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/ced_problem.cpp": "bb2fada51d45d97bad8fd08cc5b1e4b67024a6ec7c1a3cdeca97df13e87145ed"
-      },
+      "units": [
+        "CED_schedule/main.cpp",
+        "CED_schedule/ced_problem.cpp",
+        "CED_schedule/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -50,28 +37,16 @@
         "-DDTGP_MEMO_LINK",
         "-DDTGP_SINGLE_NODE"
       ],
-      "units": [
-        "standalone_ced/ucp_sdtgp.cpp",
-        "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.cpp",
-        "baselines/ucp_sdtgp_formal_20261129/src/Problems.cpp"
-      ],
-      "include": [
-        "baselines/ucp_sdtgp_formal_20261129/src"
-      ],
+      "include": [],
       "environment": {}
     },
     "MadDE": {
-      "source": "baselines/madde_four_items_20261128/src",
       "fingerprint": "dd6ac10657ae11a298dcc80ba9137dcd2b23148c83023a2fa142e4c241e53b35",
-      "source_hashes": {
-        "CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-        "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-        "standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-        "standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/madde.cpp": "698ea4b430fc81e6ee7324e4c57db1251f33bb088e680c243f82c98dbb8ab9c6",
-        "standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7"
-      },
+      "units": [
+        "comparators/MadDE/main.cpp",
+        "common/ced/ced_problem.cpp",
+        "common/ced/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -84,29 +59,17 @@
         "-DVERBOSE_OUTPUT=0",
         "-DCONVERGENCE_TRACE=1",
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400"
-      ],
-      "units": [
-        "baselines/madde_four_items_20261128/src/standalone_ced/madde.cpp",
-        "baselines/madde_four_items_20261128/src/standalone_ced/ced_problem.cpp",
-        "baselines/madde_four_items_20261128/src/CED_schedule/Problems.cpp"
       ],
       "include": [],
       "environment": {}
     },
     "QPHH": {
-      "source": ".",
       "fingerprint": "3be334b9594b90651e537ff030f8f08ed2067928800f1cde955033ce67bef0c6",
-      "source_hashes": {
-        "standalone_ced/qphh.cpp": "4fac3b851f3e6e44c8de20e8f88468fdbf20cf69c36350ce56b8171bae0bd37a",
-        "standalone_ced/qphh_sequence.h": "04618fe998b8513142aec5fdfbffb7caea03c59a5ca730e9ebf6e4b4f46f817b",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7",
-        "standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-        "standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-        "CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-        "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-        "CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53"
-      },
+      "units": [
+        "comparators/QPHH/main.cpp",
+        "common/ced/ced_problem.cpp",
+        "common/ced/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -119,30 +82,17 @@
         "-DVERBOSE_OUTPUT=0",
         "-DCONVERGENCE_TRACE=1",
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400"
-      ],
-      "units": [
-        "standalone_ced/qphh.cpp",
-        "standalone_ced/ced_problem.cpp",
-        "CED_schedule/Problems.cpp"
       ],
       "include": [],
       "environment": {}
     },
     "FCA-G": {
-      "source": "baselines/fca_g_context_vector_20261129/src",
       "fingerprint": "61804368ae80c12e447ed050fc6b1e6ed1b343f2053c4521bd646f16d44edac1",
-      "source_hashes": {
-        "CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-        "CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53",
-        "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-        "standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-        "standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-        "standalone_ced/fca_vector_pipeline.h": "d1134a6ace6296366b126eff7189450f793aa5ea941a271fa24d17e043214200",
-        "standalone_ced/fca_g.cpp": "5077e9f95f30f9e7137395cb424a9c4ad2230eab1d5b04a1780a028ab06f0af5",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/fca_context.h": "10b76c58416441312364d4ac124a9d4cdf10bd4cfd09c16a0c88f23e7472d08f",
-        "standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7"
-      },
+      "units": [
+        "comparators/FCA-G/main.cpp",
+        "common/ced/ced_problem.cpp",
+        "common/ced/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -155,27 +105,17 @@
         "-DVERBOSE_OUTPUT=0",
         "-DCONVERGENCE_TRACE=1",
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400"
-      ],
-      "units": [
-        "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_g.cpp",
-        "baselines/fca_g_context_vector_20261129/src/standalone_ced/ced_problem.cpp",
-        "baselines/fca_g_context_vector_20261129/src/CED_schedule/Problems.cpp"
       ],
       "include": [],
       "environment": {}
     },
     "SoEA-BBRL": {
-      "source": "baselines/soea_bbrl_restored_20261128/src",
       "fingerprint": "e2f7d7d1179d81759656bf4c8f3531515a0ad49d80626724a0c86058230039f1",
-      "source_hashes": {
-        "CED_schedule/Problems.cpp": "ed34bf04f0efc0867f4b01a359163b9955fc80f7d72836b73ab1159d4ffd930a",
-        "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-        "standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-        "standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/soea.cpp": "92ca64d95803250aa515ceebd64fb0746075177b95a89cd522b0ce76fdb9d37a",
-        "standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7"
-      },
+      "units": [
+        "comparators/SoEA-BBRL/main.cpp",
+        "common/ced/ced_problem.cpp",
+        "comparators/SoEA-BBRL/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -188,30 +128,17 @@
         "-DVERBOSE_OUTPUT=0",
         "-DCONVERGENCE_TRACE=1",
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400"
-      ],
-      "units": [
-        "baselines/soea_bbrl_restored_20261128/src/standalone_ced/soea.cpp",
-        "baselines/soea_bbrl_restored_20261128/src/standalone_ced/ced_problem.cpp",
-        "baselines/soea_bbrl_restored_20261128/src/CED_schedule/Problems.cpp"
       ],
       "include": [],
       "environment": {}
     },
     "HGA": {
-      "source": "baselines/hga_local_repair_20261129/src",
       "fingerprint": "63ebec6ba9baf72933c735d0d56d34064698f2137a3299975e686420cfe30bf8",
-      "source_hashes": {
-        "CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-        "CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53",
-        "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-        "standalone_ced/ced_problem.h": "dd23f763547a100f0a1efa3df29868e87487a4e841bed8693728af0c554ce7d2",
-        "standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/hga.cpp": "5e2035d8da290f4e21f8c0c82f9f783d02f1c995f9315e0d34166dd7bfdc5182",
-        "standalone_ced/hga_queues.h": "27e16cd6e6ddf53b2a2b32adf33d2366412b7adb71f61f81bf5ff9ea4c1a2967",
-        "standalone_ced/hga_ced_queue_view.h": "303817ec45de90ba42e4102a99c2f1668b030e493e74463e8eaa0fb0bdc9e30f",
-        "standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7"
-      },
+      "units": [
+        "comparators/HGA/main.cpp",
+        "comparators/HGA/ced_problem.cpp",
+        "common/ced/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -224,29 +151,17 @@
         "-DVERBOSE_OUTPUT=0",
         "-DCONVERGENCE_TRACE=1",
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400"
-      ],
-      "units": [
-        "baselines/hga_local_repair_20261129/src/standalone_ced/hga.cpp",
-        "baselines/hga_local_repair_20261129/src/standalone_ced/ced_problem.cpp",
-        "baselines/hga_local_repair_20261129/src/CED_schedule/Problems.cpp"
       ],
       "include": [],
       "environment": {}
     },
     "BP-CDE": {
-      "source": "baselines/bpcde_no_cma_fourblock_20261128/src",
       "fingerprint": "ea58c8f79e1bfdc027db03a3a9b6c1f1addbd66369e5d37a8d8afb1ab134c8a0",
-      "source_hashes": {
-        "CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-        "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-        "standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-        "standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-        "standalone_ced/bipop_cde.cpp": "d8024939a26b5dcc00500fc3d0876a8d5ba3b6c789b6a7ba42713a8ebf343086",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7",
-        "standalone_ced/bpcde_mechanisms.h": "5b8847fffb0833d221c4352f2a357c79d059321ddedd5782400cc6173a9fa43d",
-        "standalone_ced/strict_search_budget.h": "0d76d497340c56e5729be26b30fc4b46e4559fa050557a9f99857151ab44710d"
-      },
+      "units": [
+        "comparators/BP-CDE/main.cpp",
+        "common/ced/ced_problem.cpp",
+        "common/ced/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -260,28 +175,16 @@
         "-DCONVERGENCE_TRACE=1",
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400"
       ],
-      "units": [
-        "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/bipop_cde.cpp",
-        "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/ced_problem.cpp",
-        "baselines/bpcde_no_cma_fourblock_20261128/src/CED_schedule/Problems.cpp"
-      ],
       "include": [],
       "environment": {}
     },
     "AMTSA": {
-      "source": "baselines/amtsa_ced_bottleneck_20261128/src",
       "fingerprint": "a330650ad407c40995e1006478c84d6670ce96c5158241a816f39f3ac1d84c8a",
-      "source_hashes": {
-        "CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-        "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-        "standalone_ced/ced_problem.h": "da5e00404422d04811c263d2e9f7ef7257cd392b39da42c46c4a9b647fbf951f",
-        "standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/amtsa_operators.h": "7c3ec17803490795d68126fad5a419aa4b4f79a1e23702c73ad2f75dedec3943",
-        "standalone_ced/search_budget.h": "60b19c078de9e6bafaaab8f56c6bcd90ee6796348cece8e43898bb11e15b3c1f",
-        "standalone_ced/ced_problem.cpp": "e3bda3bacd32838a19771ea02e492fdb22cb0fee64bfe348c5abb8a2461b23d0",
-        "standalone_ced/amtsa.cpp": "3407c0be674ce7e60216969191d0653c08e4de448e5d42785990185cde796c7d"
-      },
+      "units": [
+        "comparators/AMTSA/main.cpp",
+        "comparators/AMTSA/ced_problem.cpp",
+        "common/ced/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -296,39 +199,18 @@
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
         "-DAMTSA_EXACT_COUNTER=1"
       ],
-      "units": [
-        "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/amtsa.cpp",
-        "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/ced_problem.cpp",
-        "baselines/amtsa_ced_bottleneck_20261128/src/CED_schedule/Problems.cpp"
-      ],
       "include": [],
       "environment": {}
     },
     "NL-SHADE": {
-      "source": "baselines/nlshade_split_rng_20261129/src",
       "fingerprint": "214ee62c35ec121969147b756ade912fb0a829bef3262d01c3785f02e1242da0",
-      "source_hashes": {
-        "CED_schedule/NLReferenceRules.h": "62aceffbde8f1f496d9dafd335fa0af9e1a15d639da078af1c9250a293c7c9f0",
-        "CED_schedule/Problems.cpp": "3aee6328c4fb765803c5d5ac8b6eeaceefebd49fdc87319d96cbac461c637c56",
-        "CED_schedule/main_recent_algorithms.cpp": "a6b99c12f7230597fa35dde5a196d0dbcbbc6780ec73da0081fbf6ffbe457897",
-        "CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53",
-        "CED_schedule/Population.h": "a1ae02ca8a09a16e7185b2614226954d19f2fa1ae21838493bff256b88d1d199",
-        "CED_schedule/NLLocalArchive.h": "18a380c68b855fe70d4cef7928f13b6bebc156505984a9f058f05e601d79683a",
-        "CED_schedule/MultimethodMeme.cpp": "8cfa79628464e0016a0484f2283d87a93c8f37ace707a5d87816551a3d5dd309",
-        "CED_schedule/ProblemGuidance.h": "875e9da6597fabed2a9befb2e511baa0c7ff351582455e545c20042bee163ce2",
-        "CED_schedule/Machines_3000.txt": "a8e5b418cad1c95c411f5e21ca78865391f227f2958fde7afba526f894920622",
-        "CED_schedule/RecentSchedulingAlgorithms.cpp": "7b41fb4b3da949f762ea8f736af66a3407d009d26f5f1380c144b8365a0830a2",
-        "CED_schedule/ADE_HyperUCB_MPI_Technical_Report.txt": "cf2489b482cf313c0ac052b10135c8ab302a02214fd4584e99bec7b452f61b43",
-        "CED_schedule/Multimethod.cpp": "c2a33891463c16c6bc399eb3051d101c9f807142f3a301c2dfb703b3886895c1",
-        "CED_schedule/Multimethod.h": "48af6ab83de9c63586a5dae3981fc23efc812261a055ad4c8b5b379ecf09618d",
-        "CED_schedule/Power_Consumption.txt": "3d29dfa30ef523a1cdb7604911b8d732b7f55e09dfb0c9817ccb48a89ebdf400",
-        "CED_schedule/RecentSchedulingAlgorithms.h": "7f6c1b79c13d92b374233a6c252e9bdc0891707a8fa9f3cab3ded7a3dd154d6b",
-        "CED_schedule/Problems.h": "1f46fe941c91771b6eae67285e23476b14f8dbd309085fb7f47839d96eebac31",
-        "CED_schedule/MultimethodAde.cpp": "2a8b9fcae1090af7401a9517385b061ee920a57cf89799178ff4799bbcc964fb",
-        "CED_schedule/main_single_fixed_ring.cpp": "93acb9e58c3328c2cb0e2a33eecde3d3a334add39a0fc619bfdb7ec9035c02dc",
-        "CED_schedule/Tasks_in_3000.txt": "cd239d0740bcba51964414a5aeae03510d3ce7c9d649bf60edc678e9c5103261",
-        "CED_schedule/main.cpp": "77fa78ef3170fa796f2e92f1c8517d307156e2abfe7779925414b4ecb502794c"
-      },
+      "units": [
+        "comparators/NL-SHADE/main.cpp",
+        "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+        "comparators/NL-SHADE/Multimethod.cpp",
+        "comparators/NL-SHADE/MultimethodMeme.cpp",
+        "comparators/NL-SHADE/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -341,13 +223,6 @@
         "-DVERBOSE_OUTPUT=0",
         "-DCONVERGENCE_TRACE=1",
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400"
-      ],
-      "units": [
-        "baselines/nlshade_split_rng_20261129/src/CED_schedule/main_recent_algorithms.cpp",
-        "baselines/nlshade_split_rng_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
-        "baselines/nlshade_split_rng_20261129/src/CED_schedule/Multimethod.cpp",
-        "baselines/nlshade_split_rng_20261129/src/CED_schedule/MultimethodMeme.cpp",
-        "baselines/nlshade_split_rng_20261129/src/CED_schedule/Problems.cpp"
       ],
       "include": [],
       "environment": {
@@ -356,25 +231,14 @@
       }
     },
     "SLPSO-ARS": {
-      "source": "baselines/slpso_ars_restored_20261129/src",
       "fingerprint": "487ae3f3956f559a13c899d06e7b0005ac724ace10b1f66d872c75828697e442",
-      "source_hashes": {
-        "test_initial.h": "49c36881d77d6bd7611010384ce34380e8fde33f3e507606f19673feac856c07",
-        "CED_schedule/Problems.cpp": "b9b97ac7ee5ae7448bb12b4c8d65f55447a537fb30082197e7f5ab4ad61e0b8c",
-        "CED_schedule/main_recent_algorithms.cpp": "774d94e399e66dd9acf0352bc7d2d742f22837b2d2d3d6a7ff60e493ccd29f1e",
-        "CED_schedule/Config.h": "94084624e9a4ad20630a9884ee671593cd27997c2a4c9edab26cbd1ab95d278e",
-        "CED_schedule/Population.h": "a1ae02ca8a09a16e7185b2614226954d19f2fa1ae21838493bff256b88d1d199",
-        "CED_schedule/MultimethodMeme.cpp": "8cfa79628464e0016a0484f2283d87a93c8f37ace707a5d87816551a3d5dd309",
-        "CED_schedule/ProblemGuidance.h": "875e9da6597fabed2a9befb2e511baa0c7ff351582455e545c20042bee163ce2",
-        "CED_schedule/RecentSchedulingAlgorithms.cpp": "8611fda57c1dcb8711ddf4490b452163a416304c9f1003db66b5e1040ae121db",
-        "CED_schedule/Multimethod.cpp": "8e7b243033268d39f2703724031ad3951fab84a620aa4b4d5ede4d6cb7b38649",
-        "CED_schedule/Multimethod.h": "48af6ab83de9c63586a5dae3981fc23efc812261a055ad4c8b5b379ecf09618d",
-        "CED_schedule/RecentSchedulingAlgorithms.h": "50ae034c74c7ac8d83c5a1f007f239a5cae65fb4a4dbbf63b1d48856a9e7fba5",
-        "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-        "CED_schedule/MultimethodAde.cpp": "2a8b9fcae1090af7401a9517385b061ee920a57cf89799178ff4799bbcc964fb",
-        "CED_schedule/main_single_fixed_ring.cpp": "93acb9e58c3328c2cb0e2a33eecde3d3a334add39a0fc619bfdb7ec9035c02dc",
-        "CED_schedule/main.cpp": "77fa78ef3170fa796f2e92f1c8517d307156e2abfe7779925414b4ecb502794c"
-      },
+      "units": [
+        "comparators/SLPSO-ARS/main.cpp",
+        "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+        "comparators/SLPSO-ARS/Multimethod.cpp",
+        "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+        "comparators/SLPSO-ARS/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -387,30 +251,17 @@
         "-DVERBOSE_OUTPUT=0",
         "-DCONVERGENCE_TRACE=1",
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400"
-      ],
-      "units": [
-        "baselines/slpso_ars_restored_20261129/src/CED_schedule/main_recent_algorithms.cpp",
-        "baselines/slpso_ars_restored_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp",
-        "baselines/slpso_ars_restored_20261129/src/CED_schedule/Multimethod.cpp",
-        "baselines/slpso_ars_restored_20261129/src/CED_schedule/MultimethodMeme.cpp",
-        "baselines/slpso_ars_restored_20261129/src/CED_schedule/Problems.cpp"
       ],
       "include": [],
       "environment": {}
     },
     "MetaDE": {
-      "source": "baselines/metade_substreams_400_20261129/src",
       "fingerprint": "aa0cafe0f1aa8d5b24eb4a97678a56ebac1e71fb0e806223168ac653fd1f73de",
-      "source_hashes": {
-        "CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-        "CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53",
-        "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-        "standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-        "standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/metade_paper.cpp": "8ce07e7203432a653f5e0ca63d4f97c1966a2fe75acaedbf1da97dcaf092790f",
-        "standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7"
-      },
+      "units": [
+        "comparators/MetaDE/main.cpp",
+        "common/ced/ced_problem.cpp",
+        "common/ced/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -424,32 +275,16 @@
         "-DCONVERGENCE_TRACE=1",
         "-DSEARCH_EXACT_EVALUATION_BUDGET=400"
       ],
-      "units": [
-        "baselines/metade_substreams_400_20261129/src/standalone_ced/metade_paper.cpp",
-        "baselines/metade_substreams_400_20261129/src/standalone_ced/ced_problem.cpp",
-        "baselines/metade_substreams_400_20261129/src/CED_schedule/Problems.cpp"
-      ],
       "include": [],
       "environment": {}
     },
     "DTGP": {
-      "source": "results/dtgp_parallel_direct_baseline_20261127/src",
       "fingerprint": "5b65bca66230b31e7a570392a81e6b8d4047ba298a03292ce2de3517c05a4c93",
-      "source_hashes": {
-        "input_ranges.h": "deda2758d1e2b4973d7f98ca5b602c8c79485b051b76261f14fc5c30943ac407",
-        "policy.h": "c3ca5380ebc5652728f364995164a69900fbf6f477551d6eacebc020b51b6bc2",
-        "run_islands.cpp": "a378ab8d501837ad8e706e92f45321f1e7b805354ebb318d784db859fb93e3ae",
-        "am_reference.h": "c9ec7202db577bc9254a4a438241a1ac549b0f42baa823cf77e5c0638cd092c4",
-        "search_core.h": "a74bf7455824af32d69e2ca3627894700de8d07c70faff07a4091e75e70e99e5",
-        "dispatch.h": "222a9083e33c1d4e163db1425c369d146f9224fc69cf6e35df4019863c95c866",
-        "prepared_tree.h": "85023628bd41a64a58663d896c63aab8e68c11e6d568e9ffa84c8b7c87a8ff34",
-        "CED_schedule/Problems.cpp": "dd81ba6efe464f4adb5d7b9944f0bc44128c05be9b61b781e2d15a038b0fbcc6",
-        "CED_schedule/Problems.h": "f04aa0643ec6285c550fa1c5d9d7ee1793f07e99774b3a5c00074097e2177c5e",
-        "standalone_ced/ced_problem.h": "25d08c126da4dc1a33b93903b436b6ccb6b340865320fee31715d2c11b8ab1c7",
-        "standalone_ced/mpi_support.h": "c9a13a8f3605671e2154a982699d6b490e54718df6c1dca5359219c16a102607",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/ced_problem.cpp": "37653763bf9efd908ca489564275fc22515be5f651593caa9acc4c9a07dd3eba"
-      },
+      "units": [
+        "comparators/DTGP/main.cpp",
+        "comparators/DTGP/ced_problem.cpp",
+        "comparators/DTGP/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -465,34 +300,16 @@
         "-DTREE_ARCHIVE_CAPACITY=8",
         "-DAM_ENABLED=0"
       ],
-      "units": [
-        "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
-        "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
-        "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp"
-      ],
-      "include": [
-        "results/dtgp_parallel_direct_baseline_20261127/src"
-      ],
+      "include": [],
       "environment": {}
     },
     "DTGP-AM": {
-      "source": "results/dtgp_parallel_direct_baseline_20261127/src",
       "fingerprint": "5b65bca66230b31e7a570392a81e6b8d4047ba298a03292ce2de3517c05a4c93",
-      "source_hashes": {
-        "input_ranges.h": "deda2758d1e2b4973d7f98ca5b602c8c79485b051b76261f14fc5c30943ac407",
-        "policy.h": "c3ca5380ebc5652728f364995164a69900fbf6f477551d6eacebc020b51b6bc2",
-        "run_islands.cpp": "a378ab8d501837ad8e706e92f45321f1e7b805354ebb318d784db859fb93e3ae",
-        "am_reference.h": "c9ec7202db577bc9254a4a438241a1ac549b0f42baa823cf77e5c0638cd092c4",
-        "search_core.h": "a74bf7455824af32d69e2ca3627894700de8d07c70faff07a4091e75e70e99e5",
-        "dispatch.h": "222a9083e33c1d4e163db1425c369d146f9224fc69cf6e35df4019863c95c866",
-        "prepared_tree.h": "85023628bd41a64a58663d896c63aab8e68c11e6d568e9ffa84c8b7c87a8ff34",
-        "CED_schedule/Problems.cpp": "dd81ba6efe464f4adb5d7b9944f0bc44128c05be9b61b781e2d15a038b0fbcc6",
-        "CED_schedule/Problems.h": "f04aa0643ec6285c550fa1c5d9d7ee1793f07e99774b3a5c00074097e2177c5e",
-        "standalone_ced/ced_problem.h": "25d08c126da4dc1a33b93903b436b6ccb6b340865320fee31715d2c11b8ab1c7",
-        "standalone_ced/mpi_support.h": "c9a13a8f3605671e2154a982699d6b490e54718df6c1dca5359219c16a102607",
-        "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-        "standalone_ced/ced_problem.cpp": "37653763bf9efd908ca489564275fc22515be5f651593caa9acc4c9a07dd3eba"
-      },
+      "units": [
+        "comparators/DTGP/main.cpp",
+        "comparators/DTGP/ced_problem.cpp",
+        "comparators/DTGP/Problems.cpp"
+      ],
       "flags": [
         "-std=c++17",
         "-O2",
@@ -508,146 +325,8 @@
         "-DTREE_ARCHIVE_CAPACITY=8",
         "-DAM_ENABLED=1"
       ],
-      "units": [
-        "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp",
-        "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp",
-        "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp"
-      ],
-      "include": [
-        "results/dtgp_parallel_direct_baseline_20261127/src"
-      ],
+      "include": [],
       "environment": {}
     }
-  },
-  "original_hashes": {
-    "baselines/ucp_sdtgp_formal_20261129/src/input_ranges.h": "deda2758d1e2b4973d7f98ca5b602c8c79485b051b76261f14fc5c30943ac407",
-    "baselines/ucp_sdtgp_formal_20261129/src/policy.h": "c3ca5380ebc5652728f364995164a69900fbf6f477551d6eacebc020b51b6bc2",
-    "baselines/ucp_sdtgp_formal_20261129/src/masks.h": "5ca2b02bf750de4017b72af56dc4660a661adf224a569970c34cda61d03903be",
-    "baselines/ucp_sdtgp_formal_20261129/src/am_reference.h": "c9ec7202db577bc9254a4a438241a1ac549b0f42baa823cf77e5c0638cd092c4",
-    "baselines/ucp_sdtgp_formal_20261129/src/search_core.h": "f7b57ad8b97b9b64a919bc547df5908d147608dae7f278ac8160fdb9b5a73ba6",
-    "baselines/ucp_sdtgp_formal_20261129/src/prepared_tree.h": "1dee042309250598ed5fc5f1fd451105f30705eef6a542eccf30d97e2dc80270",
-    "baselines/ucp_sdtgp_formal_20261129/src/Problems.h": "c1f9fc04406f7bffcc59e645db54e76f02a25acde3b6caf4fb1aa86478b68ebb",
-    "baselines/ucp_sdtgp_formal_20261129/src/rule_coordinate.h": "6a304bbdbdc9f4b27a954013bfd46c00d3c4a22bda394446dedca9d513faa5fb",
-    "baselines/ucp_sdtgp_formal_20261129/src/CED_schedule/Problems.h": "c1f9fc04406f7bffcc59e645db54e76f02a25acde3b6caf4fb1aa86478b68ebb",
-    "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.h": "e35939c4eead715b3af9b29b0e895071caf35b4dec98bfdc047b68e0427e1433",
-    "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/mpi_support.h": "c9a13a8f3605671e2154a982699d6b490e54718df6c1dca5359219c16a102607",
-    "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "baselines/ucp_sdtgp_formal_20261129/src/Problems.cpp": "367f4fd156f7801ac5803bcd76f33b5fdef767ee3cd7ceedf606f5fb3329135c",
-    "baselines/ucp_sdtgp_formal_20261129/src/run.cpp": "e9ba269e5be2f26c225cd600e54c3d39e6f94946e37a73c631b36418b29f67a4",
-    "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.cpp": "bb2fada51d45d97bad8fd08cc5b1e4b67024a6ec7c1a3cdeca97df13e87145ed",
-    "standalone_ced/ucp_sdtgp.cpp": "026efda8c6c289c3311b676a8b41fdf25c18a266c94a1c025889cff7c7c73315",
-    "baselines/madde_four_items_20261128/src/CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-    "baselines/madde_four_items_20261128/src/standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-    "baselines/madde_four_items_20261128/src/standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-    "baselines/madde_four_items_20261128/src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "baselines/madde_four_items_20261128/src/CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-    "baselines/madde_four_items_20261128/src/standalone_ced/madde.cpp": "698ea4b430fc81e6ee7324e4c57db1251f33bb088e680c243f82c98dbb8ab9c6",
-    "baselines/madde_four_items_20261128/src/standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7",
-    "standalone_ced/qphh.cpp": "4fac3b851f3e6e44c8de20e8f88468fdbf20cf69c36350ce56b8171bae0bd37a",
-    "standalone_ced/qphh_sequence.h": "04618fe998b8513142aec5fdfbffb7caea03c59a5ca730e9ebf6e4b4f46f817b",
-    "standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7",
-    "standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-    "standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-    "CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-    "CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-    "CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53",
-    "baselines/fca_g_context_vector_20261129/src/CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53",
-    "baselines/fca_g_context_vector_20261129/src/CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-    "baselines/fca_g_context_vector_20261129/src/standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-    "baselines/fca_g_context_vector_20261129/src/standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-    "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_vector_pipeline.h": "d1134a6ace6296366b126eff7189450f793aa5ea941a271fa24d17e043214200",
-    "baselines/fca_g_context_vector_20261129/src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_context.h": "10b76c58416441312364d4ac124a9d4cdf10bd4cfd09c16a0c88f23e7472d08f",
-    "baselines/fca_g_context_vector_20261129/src/CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-    "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_g.cpp": "5077e9f95f30f9e7137395cb424a9c4ad2230eab1d5b04a1780a028ab06f0af5",
-    "baselines/fca_g_context_vector_20261129/src/standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7",
-    "baselines/soea_bbrl_restored_20261128/src/CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-    "baselines/soea_bbrl_restored_20261128/src/standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-    "baselines/soea_bbrl_restored_20261128/src/standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-    "baselines/soea_bbrl_restored_20261128/src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "baselines/soea_bbrl_restored_20261128/src/CED_schedule/Problems.cpp": "ed34bf04f0efc0867f4b01a359163b9955fc80f7d72836b73ab1159d4ffd930a",
-    "baselines/soea_bbrl_restored_20261128/src/standalone_ced/soea.cpp": "92ca64d95803250aa515ceebd64fb0746075177b95a89cd522b0ce76fdb9d37a",
-    "baselines/soea_bbrl_restored_20261128/src/standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7",
-    "baselines/hga_local_repair_20261129/src/CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53",
-    "baselines/hga_local_repair_20261129/src/CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-    "baselines/hga_local_repair_20261129/src/standalone_ced/ced_problem.h": "dd23f763547a100f0a1efa3df29868e87487a4e841bed8693728af0c554ce7d2",
-    "baselines/hga_local_repair_20261129/src/standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-    "baselines/hga_local_repair_20261129/src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "baselines/hga_local_repair_20261129/src/standalone_ced/hga_queues.h": "27e16cd6e6ddf53b2a2b32adf33d2366412b7adb71f61f81bf5ff9ea4c1a2967",
-    "baselines/hga_local_repair_20261129/src/standalone_ced/hga_ced_queue_view.h": "303817ec45de90ba42e4102a99c2f1668b030e493e74463e8eaa0fb0bdc9e30f",
-    "baselines/hga_local_repair_20261129/src/CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-    "baselines/hga_local_repair_20261129/src/standalone_ced/hga.cpp": "5e2035d8da290f4e21f8c0c82f9f783d02f1c995f9315e0d34166dd7bfdc5182",
-    "baselines/hga_local_repair_20261129/src/standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7",
-    "baselines/bpcde_no_cma_fourblock_20261128/src/CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-    "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-    "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-    "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/bpcde_mechanisms.h": "5b8847fffb0833d221c4352f2a357c79d059321ddedd5782400cc6173a9fa43d",
-    "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/strict_search_budget.h": "0d76d497340c56e5729be26b30fc4b46e4559fa050557a9f99857151ab44710d",
-    "baselines/bpcde_no_cma_fourblock_20261128/src/CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-    "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/bipop_cde.cpp": "d8024939a26b5dcc00500fc3d0876a8d5ba3b6c789b6a7ba42713a8ebf343086",
-    "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7",
-    "baselines/amtsa_ced_bottleneck_20261128/src/CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-    "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/ced_problem.h": "da5e00404422d04811c263d2e9f7ef7257cd392b39da42c46c4a9b647fbf951f",
-    "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-    "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/amtsa_operators.h": "7c3ec17803490795d68126fad5a419aa4b4f79a1e23702c73ad2f75dedec3943",
-    "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/search_budget.h": "60b19c078de9e6bafaaab8f56c6bcd90ee6796348cece8e43898bb11e15b3c1f",
-    "baselines/amtsa_ced_bottleneck_20261128/src/CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-    "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/ced_problem.cpp": "e3bda3bacd32838a19771ea02e492fdb22cb0fee64bfe348c5abb8a2461b23d0",
-    "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/amtsa.cpp": "3407c0be674ce7e60216969191d0653c08e4de448e5d42785990185cde796c7d",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/NLReferenceRules.h": "62aceffbde8f1f496d9dafd335fa0af9e1a15d639da078af1c9250a293c7c9f0",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/Population.h": "a1ae02ca8a09a16e7185b2614226954d19f2fa1ae21838493bff256b88d1d199",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/NLLocalArchive.h": "18a380c68b855fe70d4cef7928f13b6bebc156505984a9f058f05e601d79683a",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/ProblemGuidance.h": "875e9da6597fabed2a9befb2e511baa0c7ff351582455e545c20042bee163ce2",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/Multimethod.h": "48af6ab83de9c63586a5dae3981fc23efc812261a055ad4c8b5b379ecf09618d",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/RecentSchedulingAlgorithms.h": "7f6c1b79c13d92b374233a6c252e9bdc0891707a8fa9f3cab3ded7a3dd154d6b",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/Problems.h": "1f46fe941c91771b6eae67285e23476b14f8dbd309085fb7f47839d96eebac31",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/Problems.cpp": "3aee6328c4fb765803c5d5ac8b6eeaceefebd49fdc87319d96cbac461c637c56",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/main_recent_algorithms.cpp": "a6b99c12f7230597fa35dde5a196d0dbcbbc6780ec73da0081fbf6ffbe457897",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/MultimethodMeme.cpp": "8cfa79628464e0016a0484f2283d87a93c8f37ace707a5d87816551a3d5dd309",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp": "7b41fb4b3da949f762ea8f736af66a3407d009d26f5f1380c144b8365a0830a2",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/Multimethod.cpp": "c2a33891463c16c6bc399eb3051d101c9f807142f3a301c2dfb703b3886895c1",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/MultimethodAde.cpp": "2a8b9fcae1090af7401a9517385b061ee920a57cf89799178ff4799bbcc964fb",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/main_single_fixed_ring.cpp": "93acb9e58c3328c2cb0e2a33eecde3d3a334add39a0fc619bfdb7ec9035c02dc",
-    "baselines/nlshade_split_rng_20261129/src/CED_schedule/main.cpp": "77fa78ef3170fa796f2e92f1c8517d307156e2abfe7779925414b4ecb502794c",
-    "baselines/slpso_ars_restored_20261129/src/test_initial.h": "49c36881d77d6bd7611010384ce34380e8fde33f3e507606f19673feac856c07",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/Config.h": "94084624e9a4ad20630a9884ee671593cd27997c2a4c9edab26cbd1ab95d278e",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/Population.h": "a1ae02ca8a09a16e7185b2614226954d19f2fa1ae21838493bff256b88d1d199",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/ProblemGuidance.h": "875e9da6597fabed2a9befb2e511baa0c7ff351582455e545c20042bee163ce2",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/Multimethod.h": "48af6ab83de9c63586a5dae3981fc23efc812261a055ad4c8b5b379ecf09618d",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/RecentSchedulingAlgorithms.h": "50ae034c74c7ac8d83c5a1f007f239a5cae65fb4a4dbbf63b1d48856a9e7fba5",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/Problems.cpp": "b9b97ac7ee5ae7448bb12b4c8d65f55447a537fb30082197e7f5ab4ad61e0b8c",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/main_recent_algorithms.cpp": "774d94e399e66dd9acf0352bc7d2d742f22837b2d2d3d6a7ff60e493ccd29f1e",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/MultimethodMeme.cpp": "8cfa79628464e0016a0484f2283d87a93c8f37ace707a5d87816551a3d5dd309",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp": "8611fda57c1dcb8711ddf4490b452163a416304c9f1003db66b5e1040ae121db",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/Multimethod.cpp": "8e7b243033268d39f2703724031ad3951fab84a620aa4b4d5ede4d6cb7b38649",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/MultimethodAde.cpp": "2a8b9fcae1090af7401a9517385b061ee920a57cf89799178ff4799bbcc964fb",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/main_single_fixed_ring.cpp": "93acb9e58c3328c2cb0e2a33eecde3d3a334add39a0fc619bfdb7ec9035c02dc",
-    "baselines/slpso_ars_restored_20261129/src/CED_schedule/main.cpp": "77fa78ef3170fa796f2e92f1c8517d307156e2abfe7779925414b4ecb502794c",
-    "baselines/metade_substreams_400_20261129/src/CED_schedule/Config.h": "ceee8972e7f567693cff0d93b9058df8d8d1ccf5d72d44870f681d7fd8ebfa53",
-    "baselines/metade_substreams_400_20261129/src/CED_schedule/Problems.h": "b03185e38015f681fbcade73ac5ac010874f6178df4aefb94619c4da24637a39",
-    "baselines/metade_substreams_400_20261129/src/standalone_ced/ced_problem.h": "2b5107e63a5fb01866a953d2de4f0aec95c0ffe62060b45be5ddd561402a07f6",
-    "baselines/metade_substreams_400_20261129/src/standalone_ced/mpi_support.h": "a366108700f0e0877d8c571b9e55019d6e00d0664e8e3253b1d543f649da8c3f",
-    "baselines/metade_substreams_400_20261129/src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "baselines/metade_substreams_400_20261129/src/CED_schedule/Problems.cpp": "105dd2f80e71d9dbce8a75121145bd727f890dd2b07a5070b81c3878ea5987ea",
-    "baselines/metade_substreams_400_20261129/src/standalone_ced/metade_paper.cpp": "8ce07e7203432a653f5e0ca63d4f97c1966a2fe75acaedbf1da97dcaf092790f",
-    "baselines/metade_substreams_400_20261129/src/standalone_ced/ced_problem.cpp": "006b48472c197b54eff6b74506e15edb5f36862de056909a9e4587163dfefcd7",
-    "results/dtgp_parallel_direct_baseline_20261127/src/input_ranges.h": "deda2758d1e2b4973d7f98ca5b602c8c79485b051b76261f14fc5c30943ac407",
-    "results/dtgp_parallel_direct_baseline_20261127/src/policy.h": "c3ca5380ebc5652728f364995164a69900fbf6f477551d6eacebc020b51b6bc2",
-    "results/dtgp_parallel_direct_baseline_20261127/src/am_reference.h": "c9ec7202db577bc9254a4a438241a1ac549b0f42baa823cf77e5c0638cd092c4",
-    "results/dtgp_parallel_direct_baseline_20261127/src/search_core.h": "a74bf7455824af32d69e2ca3627894700de8d07c70faff07a4091e75e70e99e5",
-    "results/dtgp_parallel_direct_baseline_20261127/src/dispatch.h": "222a9083e33c1d4e163db1425c369d146f9224fc69cf6e35df4019863c95c866",
-    "results/dtgp_parallel_direct_baseline_20261127/src/prepared_tree.h": "85023628bd41a64a58663d896c63aab8e68c11e6d568e9ffa84c8b7c87a8ff34",
-    "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.h": "f04aa0643ec6285c550fa1c5d9d7ee1793f07e99774b3a5c00074097e2177c5e",
-    "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.h": "25d08c126da4dc1a33b93903b436b6ccb6b340865320fee31715d2c11b8ab1c7",
-    "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/mpi_support.h": "c9a13a8f3605671e2154a982699d6b490e54718df6c1dca5359219c16a102607",
-    "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/benchmark_config.h": "28d2e386df9127e24eee47bf8995b354b51f06898fc039acacad36d3d68acf05",
-    "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp": "a378ab8d501837ad8e706e92f45321f1e7b805354ebb318d784db859fb93e3ae",
-    "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp": "dd81ba6efe464f4adb5d7b9944f0bc44128c05be9b61b781e2d15a038b0fbcc6",
-    "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp": "37653763bf9efd908ca489564275fc22515be5f651593caa9acc4c9a07dd3eba"
   }
 }

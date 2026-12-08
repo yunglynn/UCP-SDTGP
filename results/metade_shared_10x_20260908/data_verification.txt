@@ -1,4 +1,0 @@
-datamatrix_1000: OK
-datamatrix_10000: OK
-datamatrix_100000: OK
-datamatrix_1000000_compact: OK

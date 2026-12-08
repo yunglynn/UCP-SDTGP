@@ -1,0 +1,787 @@
+{
+  "note": "Relocation and include-context-aware deduplication only; no numerical statement changes.",
+  "files": [
+    {
+      "file": "common/ced/Problems.cpp",
+      "original_paths": [
+        "CED_schedule/Problems.cpp",
+        "baselines/amtsa_ced_bottleneck_20261128/src/CED_schedule/Problems.cpp",
+        "baselines/bpcde_no_cma_fourblock_20261128/src/CED_schedule/Problems.cpp",
+        "baselines/fca_g_context_vector_20261129/src/CED_schedule/Problems.cpp",
+        "baselines/hga_local_repair_20261129/src/CED_schedule/Problems.cpp",
+        "baselines/madde_four_items_20261128/src/CED_schedule/Problems.cpp",
+        "baselines/metade_substreams_400_20261129/src/CED_schedule/Problems.cpp"
+      ],
+      "methods": [
+        "AMTSA",
+        "BP-CDE",
+        "FCA-G",
+        "HGA",
+        "MadDE",
+        "MetaDE",
+        "QPHH"
+      ]
+    },
+    {
+      "file": "common/ced/Problems.h",
+      "original_paths": [
+        "CED_schedule/Problems.h",
+        "baselines/amtsa_ced_bottleneck_20261128/src/CED_schedule/Problems.h",
+        "baselines/bpcde_no_cma_fourblock_20261128/src/CED_schedule/Problems.h",
+        "baselines/fca_g_context_vector_20261129/src/CED_schedule/Problems.h",
+        "baselines/hga_local_repair_20261129/src/CED_schedule/Problems.h",
+        "baselines/madde_four_items_20261128/src/CED_schedule/Problems.h",
+        "baselines/metade_substreams_400_20261129/src/CED_schedule/Problems.h",
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/Problems.h",
+        "baselines/soea_bbrl_restored_20261128/src/CED_schedule/Problems.h"
+      ],
+      "methods": [
+        "AMTSA",
+        "BP-CDE",
+        "FCA-G",
+        "HGA",
+        "MadDE",
+        "MetaDE",
+        "QPHH",
+        "SLPSO-ARS",
+        "SoEA-BBRL"
+      ]
+    },
+    {
+      "file": "comparators/AMTSA/main.cpp",
+      "original_paths": [
+        "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/amtsa.cpp"
+      ],
+      "methods": [
+        "AMTSA"
+      ]
+    },
+    {
+      "file": "comparators/AMTSA/amtsa_operators.h",
+      "original_paths": [
+        "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/amtsa_operators.h"
+      ],
+      "methods": [
+        "AMTSA"
+      ]
+    },
+    {
+      "file": "common/ced/benchmark_config.h",
+      "original_paths": [
+        "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/benchmark_config.h",
+        "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/benchmark_config.h",
+        "baselines/fca_g_context_vector_20261129/src/standalone_ced/benchmark_config.h",
+        "baselines/hga_local_repair_20261129/src/standalone_ced/benchmark_config.h",
+        "baselines/madde_four_items_20261128/src/standalone_ced/benchmark_config.h",
+        "baselines/metade_substreams_400_20261129/src/standalone_ced/benchmark_config.h",
+        "baselines/soea_bbrl_restored_20261128/src/standalone_ced/benchmark_config.h",
+        "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/benchmark_config.h",
+        "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/benchmark_config.h",
+        "standalone_ced/benchmark_config.h"
+      ],
+      "methods": [
+        "AMTSA",
+        "BP-CDE",
+        "DTGP",
+        "FCA-G",
+        "HGA",
+        "MadDE",
+        "MetaDE",
+        "QPHH",
+        "SoEA-BBRL",
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "comparators/AMTSA/ced_problem.cpp",
+      "original_paths": [
+        "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/ced_problem.cpp"
+      ],
+      "methods": [
+        "AMTSA"
+      ]
+    },
+    {
+      "file": "comparators/AMTSA/ced_problem.h",
+      "original_paths": [
+        "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/ced_problem.h"
+      ],
+      "methods": [
+        "AMTSA"
+      ]
+    },
+    {
+      "file": "common/mpi/mpi_support.h",
+      "original_paths": [
+        "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/mpi_support.h",
+        "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/mpi_support.h",
+        "baselines/fca_g_context_vector_20261129/src/standalone_ced/mpi_support.h",
+        "baselines/hga_local_repair_20261129/src/standalone_ced/mpi_support.h",
+        "baselines/madde_four_items_20261128/src/standalone_ced/mpi_support.h",
+        "baselines/metade_substreams_400_20261129/src/standalone_ced/mpi_support.h",
+        "baselines/soea_bbrl_restored_20261128/src/standalone_ced/mpi_support.h",
+        "standalone_ced/mpi_support.h"
+      ],
+      "methods": [
+        "AMTSA",
+        "BP-CDE",
+        "FCA-G",
+        "HGA",
+        "MadDE",
+        "MetaDE",
+        "QPHH",
+        "SoEA-BBRL"
+      ]
+    },
+    {
+      "file": "comparators/AMTSA/search_budget.h",
+      "original_paths": [
+        "baselines/amtsa_ced_bottleneck_20261128/src/standalone_ced/search_budget.h"
+      ],
+      "methods": [
+        "AMTSA"
+      ]
+    },
+    {
+      "file": "comparators/BP-CDE/main.cpp",
+      "original_paths": [
+        "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/bipop_cde.cpp"
+      ],
+      "methods": [
+        "BP-CDE"
+      ]
+    },
+    {
+      "file": "comparators/BP-CDE/bpcde_mechanisms.h",
+      "original_paths": [
+        "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/bpcde_mechanisms.h"
+      ],
+      "methods": [
+        "BP-CDE"
+      ]
+    },
+    {
+      "file": "common/ced/ced_problem.cpp",
+      "original_paths": [
+        "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/ced_problem.cpp",
+        "baselines/fca_g_context_vector_20261129/src/standalone_ced/ced_problem.cpp",
+        "baselines/madde_four_items_20261128/src/standalone_ced/ced_problem.cpp",
+        "baselines/metade_substreams_400_20261129/src/standalone_ced/ced_problem.cpp",
+        "baselines/soea_bbrl_restored_20261128/src/standalone_ced/ced_problem.cpp",
+        "standalone_ced/ced_problem.cpp"
+      ],
+      "methods": [
+        "BP-CDE",
+        "FCA-G",
+        "MadDE",
+        "MetaDE",
+        "QPHH",
+        "SoEA-BBRL"
+      ]
+    },
+    {
+      "file": "common/ced/ced_problem.h",
+      "original_paths": [
+        "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/ced_problem.h",
+        "baselines/fca_g_context_vector_20261129/src/standalone_ced/ced_problem.h",
+        "baselines/madde_four_items_20261128/src/standalone_ced/ced_problem.h",
+        "baselines/metade_substreams_400_20261129/src/standalone_ced/ced_problem.h",
+        "baselines/soea_bbrl_restored_20261128/src/standalone_ced/ced_problem.h",
+        "standalone_ced/ced_problem.h"
+      ],
+      "methods": [
+        "BP-CDE",
+        "FCA-G",
+        "MadDE",
+        "MetaDE",
+        "QPHH",
+        "SoEA-BBRL"
+      ]
+    },
+    {
+      "file": "comparators/BP-CDE/strict_search_budget.h",
+      "original_paths": [
+        "baselines/bpcde_no_cma_fourblock_20261128/src/standalone_ced/strict_search_budget.h"
+      ],
+      "methods": [
+        "BP-CDE"
+      ]
+    },
+    {
+      "file": "comparators/FCA-G/fca_context.h",
+      "original_paths": [
+        "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_context.h"
+      ],
+      "methods": [
+        "FCA-G"
+      ]
+    },
+    {
+      "file": "comparators/FCA-G/main.cpp",
+      "original_paths": [
+        "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_g.cpp"
+      ],
+      "methods": [
+        "FCA-G"
+      ]
+    },
+    {
+      "file": "comparators/FCA-G/fca_vector_pipeline.h",
+      "original_paths": [
+        "baselines/fca_g_context_vector_20261129/src/standalone_ced/fca_vector_pipeline.h"
+      ],
+      "methods": [
+        "FCA-G"
+      ]
+    },
+    {
+      "file": "comparators/HGA/ced_problem.cpp",
+      "original_paths": [
+        "baselines/hga_local_repair_20261129/src/standalone_ced/ced_problem.cpp"
+      ],
+      "methods": [
+        "HGA"
+      ]
+    },
+    {
+      "file": "comparators/HGA/ced_problem.h",
+      "original_paths": [
+        "baselines/hga_local_repair_20261129/src/standalone_ced/ced_problem.h"
+      ],
+      "methods": [
+        "HGA"
+      ]
+    },
+    {
+      "file": "comparators/HGA/main.cpp",
+      "original_paths": [
+        "baselines/hga_local_repair_20261129/src/standalone_ced/hga.cpp"
+      ],
+      "methods": [
+        "HGA"
+      ]
+    },
+    {
+      "file": "comparators/HGA/hga_ced_queue_view.h",
+      "original_paths": [
+        "baselines/hga_local_repair_20261129/src/standalone_ced/hga_ced_queue_view.h"
+      ],
+      "methods": [
+        "HGA"
+      ]
+    },
+    {
+      "file": "comparators/HGA/hga_queues.h",
+      "original_paths": [
+        "baselines/hga_local_repair_20261129/src/standalone_ced/hga_queues.h"
+      ],
+      "methods": [
+        "HGA"
+      ]
+    },
+    {
+      "file": "comparators/MadDE/main.cpp",
+      "original_paths": [
+        "baselines/madde_four_items_20261128/src/standalone_ced/madde.cpp"
+      ],
+      "methods": [
+        "MadDE"
+      ]
+    },
+    {
+      "file": "comparators/MetaDE/main.cpp",
+      "original_paths": [
+        "baselines/metade_substreams_400_20261129/src/standalone_ced/metade_paper.cpp"
+      ],
+      "methods": [
+        "MetaDE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/Config.h",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/Config.h"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/Multimethod.cpp",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/Multimethod.cpp"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/Multimethod.h",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/Multimethod.h"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/MultimethodAde.cpp",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/MultimethodAde.cpp"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/MultimethodMeme.cpp",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/MultimethodMeme.cpp"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/NLLocalArchive.h",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/NLLocalArchive.h"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/NLReferenceRules.h",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/NLReferenceRules.h"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "common/evolution/Population.h",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/Population.h",
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/Population.h"
+      ],
+      "methods": [
+        "NL-SHADE",
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/ProblemGuidance.h",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/ProblemGuidance.h"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/Problems.cpp",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/Problems.cpp"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/Problems.h",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/Problems.h"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/RecentSchedulingAlgorithms.h",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/RecentSchedulingAlgorithms.h"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/legacy_driver.cpp",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/main.cpp"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/NL-SHADE/main.cpp",
+      "original_paths": [
+        "baselines/nlshade_split_rng_20261129/src/CED_schedule/main_recent_algorithms.cpp"
+      ],
+      "methods": [
+        "NL-SHADE"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/Config.h",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/Config.h"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/Multimethod.cpp",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/Multimethod.cpp"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/Multimethod.h",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/Multimethod.h"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/MultimethodAde.cpp",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/MultimethodAde.cpp"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/MultimethodMeme.cpp"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/ProblemGuidance.h",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/ProblemGuidance.h"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/Problems.cpp",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/Problems.cpp"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/RecentSchedulingAlgorithms.cpp"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.h",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/RecentSchedulingAlgorithms.h"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/legacy_driver.cpp",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/main.cpp"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/main.cpp",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/CED_schedule/main_recent_algorithms.cpp"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SLPSO-ARS/initialization.h",
+      "original_paths": [
+        "baselines/slpso_ars_restored_20261129/src/test_initial.h"
+      ],
+      "methods": [
+        "SLPSO-ARS"
+      ]
+    },
+    {
+      "file": "comparators/SoEA-BBRL/Problems.cpp",
+      "original_paths": [
+        "baselines/soea_bbrl_restored_20261128/src/CED_schedule/Problems.cpp"
+      ],
+      "methods": [
+        "SoEA-BBRL"
+      ]
+    },
+    {
+      "file": "comparators/SoEA-BBRL/main.cpp",
+      "original_paths": [
+        "baselines/soea_bbrl_restored_20261128/src/standalone_ced/soea.cpp"
+      ],
+      "methods": [
+        "SoEA-BBRL"
+      ]
+    },
+    {
+      "file": "CED_schedule/Problems.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/CED_schedule/Problems.h",
+        "baselines/ucp_sdtgp_formal_20261129/src/Problems.h"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "CED_schedule/Problems.cpp",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/Problems.cpp"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "common/gp/am_reference.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/am_reference.h",
+        "results/dtgp_parallel_direct_baseline_20261127/src/am_reference.h"
+      ],
+      "methods": [
+        "DTGP",
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "common/gp/input_ranges.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/input_ranges.h",
+        "results/dtgp_parallel_direct_baseline_20261127/src/input_ranges.h"
+      ],
+      "methods": [
+        "DTGP",
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "CED_schedule/masks.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/masks.h"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "common/gp/policy.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/policy.h",
+        "results/dtgp_parallel_direct_baseline_20261127/src/policy.h"
+      ],
+      "methods": [
+        "DTGP",
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "CED_schedule/prepared_tree.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/prepared_tree.h"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "CED_schedule/rule_coordinate.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/rule_coordinate.h"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "CED_schedule/main.cpp",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/run.cpp"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "CED_schedule/search_core.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/search_core.h"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "CED_schedule/ced_problem.cpp",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.cpp"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "CED_schedule/ced_problem.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/ced_problem.h"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "CED_schedule/mpi_support.h",
+      "original_paths": [
+        "baselines/ucp_sdtgp_formal_20261129/src/standalone_ced/mpi_support.h"
+      ],
+      "methods": [
+        "UCP-SDTGP"
+      ]
+    },
+    {
+      "file": "comparators/DTGP/Problems.cpp",
+      "original_paths": [
+        "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.cpp"
+      ],
+      "methods": [
+        "DTGP"
+      ]
+    },
+    {
+      "file": "comparators/DTGP/Problems.h",
+      "original_paths": [
+        "results/dtgp_parallel_direct_baseline_20261127/src/CED_schedule/Problems.h"
+      ],
+      "methods": [
+        "DTGP"
+      ]
+    },
+    {
+      "file": "comparators/DTGP/dispatch.h",
+      "original_paths": [
+        "results/dtgp_parallel_direct_baseline_20261127/src/dispatch.h"
+      ],
+      "methods": [
+        "DTGP"
+      ]
+    },
+    {
+      "file": "comparators/DTGP/prepared_tree.h",
+      "original_paths": [
+        "results/dtgp_parallel_direct_baseline_20261127/src/prepared_tree.h"
+      ],
+      "methods": [
+        "DTGP"
+      ]
+    },
+    {
+      "file": "comparators/DTGP/main.cpp",
+      "original_paths": [
+        "results/dtgp_parallel_direct_baseline_20261127/src/run_islands.cpp"
+      ],
+      "methods": [
+        "DTGP"
+      ]
+    },
+    {
+      "file": "comparators/DTGP/search_core.h",
+      "original_paths": [
+        "results/dtgp_parallel_direct_baseline_20261127/src/search_core.h"
+      ],
+      "methods": [
+        "DTGP"
+      ]
+    },
+    {
+      "file": "comparators/DTGP/ced_problem.cpp",
+      "original_paths": [
+        "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.cpp"
+      ],
+      "methods": [
+        "DTGP"
+      ]
+    },
+    {
+      "file": "comparators/DTGP/ced_problem.h",
+      "original_paths": [
+        "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/ced_problem.h"
+      ],
+      "methods": [
+        "DTGP"
+      ]
+    },
+    {
+      "file": "comparators/DTGP/mpi_support.h",
+      "original_paths": [
+        "results/dtgp_parallel_direct_baseline_20261127/src/standalone_ced/mpi_support.h"
+      ],
+      "methods": [
+        "DTGP"
+      ]
+    },
+    {
+      "file": "comparators/QPHH/main.cpp",
+      "original_paths": [
+        "standalone_ced/qphh.cpp"
+      ],
+      "methods": [
+        "QPHH"
+      ]
+    },
+    {
+      "file": "comparators/QPHH/qphh_sequence.h",
+      "original_paths": [
+        "standalone_ced/qphh_sequence.h"
+      ],
+      "methods": [
+        "QPHH"
+      ]
+    }
+  ]
+}

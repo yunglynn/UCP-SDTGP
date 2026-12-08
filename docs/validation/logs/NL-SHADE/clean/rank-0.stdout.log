@@ -60,7 +60,7 @@ Objective mode = exact
 Generation = 50
 Search exact evaluations = 400
 The best solution = 148.418710469628
-Time = 0.056863417034037411 s
+Time = 0.058062583091668785 s
 Proxy actions: reduce=0, conservative=0, true evaluations=0
 Raw energy = 644487.21403004089
 Makespan = 5293241.931220958
