@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run an explicitly chosen selected implementation using exactly eight MPI ranks."""
 from pathlib import Path
-import argparse,os,shutil,subprocess
+import argparse,json,os,shutil,subprocess
 from build import ROOT,manifest
 
 def main():
@@ -14,6 +14,17 @@ def main():
     args=parser.parse_args()
     binary=(args.binary or ROOT/'build'/f'{args.method}_t{args.scale}').resolve()
     if not binary.is_file():raise SystemExit('Build the selected method first with tools/build.py.')
+    # Prevent accidentally running a different method or compile-time task scale.
+    metadata=binary.with_name(binary.name+'.build.json')
+    if not metadata.is_file():
+        raise SystemExit('Missing build metadata; build this binary with tools/build.py --output.')
+    record=json.loads(metadata.read_text())
+    if record.get('method')!=args.method or record.get('scale')!=args.scale:
+        raise SystemExit('Binary method/scale does not match the requested run; rebuild the selected target.')
+    matrix='datamatrix_1000000_compact' if args.scale==1000000 else f'datamatrix_{args.scale}'
+    for filename in (matrix,'Power_Consumption.txt'):
+        if not (ROOT/'data'/filename).is_file():
+            raise SystemExit(f'Missing data/{filename}; run zsh tools/download_datasets.sh first.')
     launcher=os.environ.get('MPIRUN') or shutil.which('mpirun')
     if not launcher:raise SystemExit('MPI launcher not found; set MPIRUN.')
     # Do not inherit stale algorithm/seed overrides from another experiment.

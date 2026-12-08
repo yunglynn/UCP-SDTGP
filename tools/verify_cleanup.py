@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify ordinary packaged source files and optionally rebuild all 52 configurations."""
+"""Verify ordinary packaged source files and optionally rebuild all 60 configurations."""
 from pathlib import Path
 import argparse,hashlib,json,subprocess,sys
 ROOT=Path(__file__).resolve().parents[1]

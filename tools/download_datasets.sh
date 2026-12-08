@@ -12,6 +12,11 @@ assets=(datamatrix_1000.gz datamatrix_10000.gz datamatrix_100000.gz
 # 保留下载文件，便于断点后重新校验；curl -C - 从已有字节继续下载。
 mkdir -p "$data_dir"
 for asset in $assets; do
+  expected=$(awk -v name="$asset" '$2 == name {print $1}' "$data_dir/ASSET_SHA256SUMS")
+  if [[ -f "$data_dir/$asset" && "$(shasum -a 256 "$data_dir/$asset" | awk '{print $1}')" == "$expected" ]]; then
+    print -r -- "Verified existing $asset"
+    continue
+  fi
   print -r -- "Downloading $asset"
   curl -fL -C - "$release_url/$asset" -o "$data_dir/$asset"
 done
@@ -23,6 +28,11 @@ shasum -a 256 -c ASSET_SHA256SUMS
 # 解压到求解器默认的相对路径；gzip 文件继续保留，便于重复部署。
 for asset in $assets; do
   output=${asset%.gz}
+  expected=$(awk -v name="$output" '$2 == name {print $1}' SHA256SUMS)
+  if [[ -f "$output" && "$(shasum -a 256 "$output" | awk '{print $1}')" == "$expected" ]]; then
+    print -r -- "Verified existing $output"
+    continue
+  fi
   print -r -- "Extracting $asset -> $output"
   gzip -dc "$asset" > "$output.tmp"
   mv "$output.tmp" "$output"

@@ -381,7 +381,7 @@
   },
   "data/ASSET_SHA256SUMS": {
     "type": "file",
-    "sha256": "b2fc7ba28d4e605dfeddd056c2ec7debeb719d088438e7f51b24684b18c508b9"
+    "sha256": "76db3527e5190dc8c51dd3f190d3fc8ca791473db9a05e269763dccd906e222c"
   },
   "data/Power_Consumption.txt": {
     "type": "file",
@@ -1049,7 +1049,7 @@
   },
   "tools/download_datasets.sh": {
     "type": "file",
-    "sha256": "082338c277efb12f5aefeadf6e4154be44f7fd8109bef934a41aaebdced9c296"
+    "sha256": "ea495f65e7d28f123afadae9cef6a41e8bea8b717a0dcb596f85412da8b77543"
   },
   "tools/main_industrial_benchmark_compact.cpp": {
     "type": "file",
@@ -1061,10 +1061,10 @@
   },
   "tools/run.py": {
     "type": "file",
-    "sha256": "893cced06bed02c60bc0523cad5342020b16186e10eeda6961d505b85de47463"
+    "sha256": "999b3b4ce03565bbd40790d764097958289e32c2427eab1bfa37b3307bb37bdd"
   },
   "tools/verify_cleanup.py": {
     "type": "file",
-    "sha256": "41d07c4c9754a65606c9d25962ae2477d76f5cc0effb3ca825215eb999aa0751"
+    "sha256": "9636ebbeec764db9a6df8a6ef70593a4dc3d4c57c8bac6089e5500289e442b29"
   }
 }
