@@ -57,7 +57,7 @@ being incorrectly merged solely because their filenames match.
 
 ## Requirements and data
 
-C++17, MPI (`mpic++`, `mpirun`), Python 3.9+, and zsh/curl for dataset download.
+C++17, MPI (`mpic++`, `mpirun`), Python 3.9+, and zsh/curl/gzip/shasum/awk for dataset download.
 
 ```sh
 git clone https://github.com/yunglynn/UCP-SDTGP.git
@@ -98,6 +98,11 @@ base seed 20260616, original rank seed formulas and method-specific generation/
 evaluation limits. For an explicit historical matched-seed replication, use
 `tools/run.py --seed 20260616` through `--seed 20260625`; defaults do not change.
 `Time` is the original search-loop timer, not end-to-end elapsed time.
+
+## Latest comprehensive audit
+
+[All 15 entrypoints, exact commands and four-scale audit](docs/GITHUB_15_AUDIT.md).
+60 configurations compile; 59/60 runtime pairs pass, with UCP-DTGP million-task runtime pending after signal-9 interruptions. The audit separates numerical evidence from measured runtime variability.
 
 ## Documentation
 

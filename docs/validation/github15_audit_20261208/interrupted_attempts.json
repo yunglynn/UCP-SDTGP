@@ -1,0 +1,18 @@
+[
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000000,
+    "kind": "github",
+    "exit_code": 9,
+    "validation_status": "interrupted_not_passed",
+    "logs": "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000000,
+    "kind": "original",
+    "exit_code": 9,
+    "validation_status": "interrupted_not_passed",
+    "logs": "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original"
+  }
+]

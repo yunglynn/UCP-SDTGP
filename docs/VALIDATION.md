@@ -1,3 +1,7 @@
+# Latest comprehensive audit
+
+See [GITHUB_15_AUDIT.md](GITHUB_15_AUDIT.md) for all 15 targets and 60 configurations, with independent original/published runtime pairs.
+
 # Current validation index
 
 The current source has three explicit UCP `main.cpp` entrypoints. The newest

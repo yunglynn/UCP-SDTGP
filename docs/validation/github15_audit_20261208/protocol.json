@@ -1,0 +1,41 @@
+{
+  "protocol": "selected standalone-source equivalence, not console-specific overrides",
+  "optimization": "O2",
+  "mpi_processes": 8,
+  "seed": 20260616,
+  "mpi_seed_mode": "original / MPI_INDEPENDENT_SEED=0",
+  "generation_cap": 50,
+  "search_stopping_rule": "original method-specific generation/evaluation rule",
+  "global_search": 0,
+  "scales": [
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "execution": "one MPI job at a time; original then published for each method/scale",
+  "transport_environment": {
+    "FI_PROVIDER": "sockets",
+    "FI_SOCKETS_IFACE": "en0",
+    "HYDRA_IFACE": "en0"
+  },
+  "recording_launcher_arguments": [
+    "-outfile-pattern",
+    "<rank_log_directory>/rank-%r.stdout.log",
+    "-errfile-pattern",
+    "<rank_log_directory>/rank-%r.stderr.log"
+  ],
+  "excluded_clock_only_prefixes": [
+    "Time =",
+    "PHASE_MAX",
+    "RANK_PROFILE",
+    "RANK_TIME",
+    "RANK_PHASE"
+  ],
+  "source_normalization": [
+    "assert diagnostic source file/line",
+    "C++ phase-6 adjacent ordinary string literals"
+  ],
+  "sleep_prevention": "caffeinate -i bound to validation driver process",
+  "solver_source_modifications": "none"
+}

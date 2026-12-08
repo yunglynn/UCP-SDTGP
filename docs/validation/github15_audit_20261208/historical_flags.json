@@ -1,0 +1,113 @@
+[
+  {
+    "method": "MadDE",
+    "recorded_command_source": "results/madde_four_items_20261128/ten_seed_four_scales/manifest.json",
+    "recorded_flags": [
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8"
+    ],
+    "status": "effective_tokens_or_exact_optimized_IR_match_selected_build_flags"
+  },
+  {
+    "method": "FCA-G",
+    "recorded_command_source": "results/fca_g_context_three_scales_10seed_20261129/manifest.json",
+    "recorded_flags": [
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8"
+    ],
+    "status": "effective_tokens_or_exact_optimized_IR_match_selected_build_flags"
+  },
+  {
+    "method": "SoEA-BBRL",
+    "recorded_command_source": "results/soea_restored_10seed_four_scales_20261128/commands.json",
+    "recorded_flags": [
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DVERBOSE_OUTPUT=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMPI_INDEPENDENT_SEED=0"
+    ],
+    "status": "effective_tokens_or_exact_optimized_IR_match_selected_build_flags"
+  },
+  {
+    "method": "HGA",
+    "recorded_command_source": "results/hga_local_repair_four_scales_10seed_20261129/commands.json",
+    "recorded_flags": [
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DVERBOSE_OUTPUT=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMPI_INDEPENDENT_SEED=0"
+    ],
+    "status": "effective_tokens_or_exact_optimized_IR_match_selected_build_flags"
+  },
+  {
+    "method": "BP-CDE",
+    "recorded_command_source": "results/bpcde_selected_10seed_four_scales_20261128/commands.json",
+    "recorded_flags": [
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DVERBOSE_OUTPUT=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMPI_INDEPENDENT_SEED=0"
+    ],
+    "status": "effective_tokens_or_exact_optimized_IR_match_selected_build_flags"
+  },
+  {
+    "method": "MetaDE",
+    "recorded_command_source": "results/metade_substreams400_million_pilot_20261129/manifest.json",
+    "recorded_flags": [
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0"
+    ],
+    "status": "effective_tokens_or_exact_optimized_IR_match_selected_build_flags"
+  },
+  {
+    "method": "SLPSO-ARS",
+    "recorded_command_source": "baselines/slpso_ars_restored_20261129/pilot_evidence/SLPSO-ARS_build.json",
+    "recorded_flags": [
+      "-std=c++17",
+      "-DUSE_MPI",
+      "-DPOPSIZE=8",
+      "-DVERBOSE_OUTPUT=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DMAXGEN=50",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-O2"
+    ],
+    "status": "effective_tokens_or_exact_optimized_IR_match_selected_build_flags"
+  }
+]

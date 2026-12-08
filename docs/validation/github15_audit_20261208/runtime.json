@@ -1,0 +1,2657 @@
+[
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "28.546960798298194",
+        "elapsed_wall_seconds": 1.1365699768066406,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-SDTGP_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/UCP-SDTGP/original",
+        "log_interval_start_unix": 1796710242.195924,
+        "log_interval_end_unix": 1796710243.3315194,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "66c7596ca583741fb2f0dc55ef6fbacf60c1de8300920e4ef66a90ea347ba0c8"
+      },
+      {
+        "kind": "github",
+        "objective": "28.546960798298194",
+        "elapsed_wall_seconds": 0.30539798736572266,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-SDTGP",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/UCP-SDTGP/github",
+        "log_interval_start_unix": 1796710243.3326342,
+        "log_interval_end_unix": 1796710243.6373203,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "66c7596ca583741fb2f0dc55ef6fbacf60c1de8300920e4ef66a90ea347ba0c8"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "144.70828424905943",
+        "elapsed_wall_seconds": 0.5298337936401367,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/MadDE_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/MadDE/original",
+        "log_interval_start_unix": 1796710245.2481427,
+        "log_interval_end_unix": 1796710245.7778003,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b9de00530207ab55c649a18063843bbee770a738ca9bc6cb82c32003c37c3048"
+      },
+      {
+        "kind": "github",
+        "objective": "144.70828424905943",
+        "elapsed_wall_seconds": 0.3782839775085449,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "MadDE",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/MadDE/github",
+        "log_interval_start_unix": 1796710245.7781096,
+        "log_interval_end_unix": 1796710246.156183,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b9de00530207ab55c649a18063843bbee770a738ca9bc6cb82c32003c37c3048"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "149.708",
+        "elapsed_wall_seconds": 0.4319288730621338,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/QPHH_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/QPHH/original",
+        "log_interval_start_unix": 1796710247.7766616,
+        "log_interval_end_unix": 1796710248.2084212,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b506981d835d6d1818cdf61258d0a48351f1619a6d6d6774b65454728ddddcaa"
+      },
+      {
+        "kind": "github",
+        "objective": "149.708",
+        "elapsed_wall_seconds": 0.2652771472930908,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "QPHH",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/QPHH/github",
+        "log_interval_start_unix": 1796710248.20873,
+        "log_interval_end_unix": 1796710248.473843,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b506981d835d6d1818cdf61258d0a48351f1619a6d6d6774b65454728ddddcaa"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "137.31337037855181",
+        "elapsed_wall_seconds": 0.6427130699157715,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/FCA-G_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/FCA-G/original",
+        "log_interval_start_unix": 1796710250.1072009,
+        "log_interval_end_unix": 1796710250.749573,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "f1de10e413b97c9a2e0922f2f6217fee9f5a3e76f389e320cd4b465f21fdc79d"
+      },
+      {
+        "kind": "github",
+        "objective": "137.31337037855181",
+        "elapsed_wall_seconds": 0.31154322624206543,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "FCA-G",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/FCA-G/github",
+        "log_interval_start_unix": 1796710250.7500448,
+        "log_interval_end_unix": 1796710251.0612228,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "f1de10e413b97c9a2e0922f2f6217fee9f5a3e76f389e320cd4b465f21fdc79d"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "148.13114545642495",
+        "elapsed_wall_seconds": 0.5057799816131592,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/SoEA-BBRL_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/SoEA-BBRL/original",
+        "log_interval_start_unix": 1796710252.77187,
+        "log_interval_end_unix": 1796710253.2774384,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "0a3fb87093d10fc6a3a373cb8c17d71c3d2172b9cbd151d737a64746fa92595e"
+      },
+      {
+        "kind": "github",
+        "objective": "148.13114545642495",
+        "elapsed_wall_seconds": 0.33870983123779297,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "SoEA-BBRL",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/SoEA-BBRL/github",
+        "log_interval_start_unix": 1796710253.2777965,
+        "log_interval_end_unix": 1796710253.6163282,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "0a3fb87093d10fc6a3a373cb8c17d71c3d2172b9cbd151d737a64746fa92595e"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "146.23718123509727",
+        "elapsed_wall_seconds": 0.48511791229248047,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/HGA_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/HGA/original",
+        "log_interval_start_unix": 1796710255.5637343,
+        "log_interval_end_unix": 1796710256.0486555,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "5433ee05f2c0b66cb7104018d1aaee24d1e3b06a53e69938d765c6d50fdeb7b2"
+      },
+      {
+        "kind": "github",
+        "objective": "146.23718123509727",
+        "elapsed_wall_seconds": 0.3474159240722656,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "HGA",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/HGA/github",
+        "log_interval_start_unix": 1796710256.0489898,
+        "log_interval_end_unix": 1796710256.3962011,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "5433ee05f2c0b66cb7104018d1aaee24d1e3b06a53e69938d765c6d50fdeb7b2"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "147.19150407454808",
+        "elapsed_wall_seconds": 0.45146918296813965,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/BP-CDE_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/BP-CDE/original",
+        "log_interval_start_unix": 1796710266.155016,
+        "log_interval_end_unix": 1796710266.6062949,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "23a95296f1c8ec7d585bdf2bca0a64d166cac17fe7b7ded00fd4cf65f5468446"
+      },
+      {
+        "kind": "github",
+        "objective": "147.19150407454808",
+        "elapsed_wall_seconds": 0.289931058883667,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "BP-CDE",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/BP-CDE/github",
+        "log_interval_start_unix": 1796710266.6066234,
+        "log_interval_end_unix": 1796710266.896318,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "23a95296f1c8ec7d585bdf2bca0a64d166cac17fe7b7ded00fd4cf65f5468446"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "152.14652011957401",
+        "elapsed_wall_seconds": 0.4744071960449219,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/AMTSA_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/AMTSA/original",
+        "log_interval_start_unix": 1796710274.559206,
+        "log_interval_end_unix": 1796710275.033439,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "a0b01e28b7a45737ef893035c0f3768a500968cf587c7ef8719fd20b0a444f93"
+      },
+      {
+        "kind": "github",
+        "objective": "152.14652011957401",
+        "elapsed_wall_seconds": 0.2853262424468994,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "AMTSA",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/AMTSA/github",
+        "log_interval_start_unix": 1796710275.0337398,
+        "log_interval_end_unix": 1796710275.318869,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "a0b01e28b7a45737ef893035c0f3768a500968cf587c7ef8719fd20b0a444f93"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "148.418710469628",
+        "elapsed_wall_seconds": 0.4878239631652832,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/NL-SHADE_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/NL-SHADE/original",
+        "log_interval_start_unix": 1796710295.0225356,
+        "log_interval_end_unix": 1796710295.51,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "e739c4d76dc8b206e83156535e3d38f694f57d585e9500768dd863693cfc3424"
+      },
+      {
+        "kind": "github",
+        "objective": "148.418710469628",
+        "elapsed_wall_seconds": 0.35127711296081543,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "NL-SHADE",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/NL-SHADE/github",
+        "log_interval_start_unix": 1796710295.5104976,
+        "log_interval_end_unix": 1796710295.8614056,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "e739c4d76dc8b206e83156535e3d38f694f57d585e9500768dd863693cfc3424"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "148.2449236372403",
+        "elapsed_wall_seconds": 0.4493372440338135,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/SLPSO-ARS_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/SLPSO-ARS/original",
+        "log_interval_start_unix": 1796710313.818843,
+        "log_interval_end_unix": 1796710314.268017,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "09fc1b39812bf4d236b19b37f9bce483ec6dc573f268fdebd4871df47fbac7ac"
+      },
+      {
+        "kind": "github",
+        "objective": "148.2449236372403",
+        "elapsed_wall_seconds": 0.2720167636871338,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "SLPSO-ARS",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/SLPSO-ARS/github",
+        "log_interval_start_unix": 1796710314.268305,
+        "log_interval_end_unix": 1796710314.5401278,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "09fc1b39812bf4d236b19b37f9bce483ec6dc573f268fdebd4871df47fbac7ac"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "149.70669400101542",
+        "elapsed_wall_seconds": 0.4894249439239502,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/MetaDE_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/MetaDE/original",
+        "log_interval_start_unix": 1796710320.1458154,
+        "log_interval_end_unix": 1796710320.634989,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "277b1d361e6efb592634b27ff31580ff756e8a6dc9b96491aaabac06977389f5"
+      },
+      {
+        "kind": "github",
+        "objective": "149.70669400101542",
+        "elapsed_wall_seconds": 0.31111884117126465,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "MetaDE",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/MetaDE/github",
+        "log_interval_start_unix": 1796710320.6353812,
+        "log_interval_end_unix": 1796710320.9462414,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "277b1d361e6efb592634b27ff31580ff756e8a6dc9b96491aaabac06977389f5"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "30.806411251402384",
+        "elapsed_wall_seconds": 0.8542041778564453,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/DTGP_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/DTGP/original",
+        "log_interval_start_unix": 1796710331.430731,
+        "log_interval_end_unix": 1796710332.2843106,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "26888c878fce8349eeba51b7a97ebc5d8f3c749ed89bac47da8b96ba6c3811e3"
+      },
+      {
+        "kind": "github",
+        "objective": "30.806411251402384",
+        "elapsed_wall_seconds": 0.6007211208343506,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "DTGP",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/DTGP/github",
+        "log_interval_start_unix": 1796710332.2851021,
+        "log_interval_end_unix": 1796710332.8853054,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "26888c878fce8349eeba51b7a97ebc5d8f3c749ed89bac47da8b96ba6c3811e3"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "34.751510057544451",
+        "elapsed_wall_seconds": 0.5728838443756104,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/DTGP-AM_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/DTGP-AM/original",
+        "log_interval_start_unix": 1796710341.0118089,
+        "log_interval_end_unix": 1796710341.5842044,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "fb124a38f1f2726bec201e1bef18fcd9613b1911bbf2448638acace1a2c391c7"
+      },
+      {
+        "kind": "github",
+        "objective": "34.751510057544451",
+        "elapsed_wall_seconds": 0.4125082492828369,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "DTGP-AM",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/DTGP-AM/github",
+        "log_interval_start_unix": 1796710341.5848334,
+        "log_interval_end_unix": 1796710341.996849,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "fb124a38f1f2726bec201e1bef18fcd9613b1911bbf2448638acace1a2c391c7"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "71.508471926114922",
+        "elapsed_wall_seconds": 0.4528489112854004,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-DCDTGP_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/UCP-DCDTGP/original",
+        "log_interval_start_unix": 1796710352.338296,
+        "log_interval_end_unix": 1796710352.790381,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "bcdebbc38c83c77c2cdcf1585b4700a00d2348a90e740944beffab6353ac9b17"
+      },
+      {
+        "kind": "github",
+        "objective": "71.508471926114922",
+        "elapsed_wall_seconds": 0.28681302070617676,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-DCDTGP",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/UCP-DCDTGP/github",
+        "log_interval_start_unix": 1796710352.791273,
+        "log_interval_end_unix": 1796710353.0771909,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "bcdebbc38c83c77c2cdcf1585b4700a00d2348a90e740944beffab6353ac9b17"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "31.16981107959419",
+        "elapsed_wall_seconds": 0.6014392375946045,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-DTGP_t1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/UCP-DTGP/original",
+        "log_interval_start_unix": 1796710363.246516,
+        "log_interval_end_unix": 1796710363.8472455,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "5d03a1ab747b63a727a68b129a8a667284dd157f7daaaf2a3f118851c3441241"
+      },
+      {
+        "kind": "github",
+        "objective": "31.16981107959419",
+        "elapsed_wall_seconds": 0.44422411918640137,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-DTGP",
+          "--scale",
+          "1000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_20261208_141040/UCP-DTGP/github",
+        "log_interval_start_unix": 1796710363.848078,
+        "log_interval_end_unix": 1796710364.2915342,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "5d03a1ab747b63a727a68b129a8a667284dd157f7daaaf2a3f118851c3441241"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "37.757819654066324",
+        "elapsed_wall_seconds": 0.9300379753112793,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-SDTGP_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-SDTGP/10000/original",
+        "log_interval_start_unix": 1796710371.8210046,
+        "log_interval_end_unix": 1796710372.7500286,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "8e8ea5e36f94b64621f107c3451a46dbf4e3365ba2180fd9464f0d72f70006a1"
+      },
+      {
+        "kind": "github",
+        "objective": "37.757819654066324",
+        "elapsed_wall_seconds": 0.7690310478210449,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-SDTGP",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-SDTGP/10000/github",
+        "log_interval_start_unix": 1796710372.7511795,
+        "log_interval_end_unix": 1796710373.519365,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "8e8ea5e36f94b64621f107c3451a46dbf4e3365ba2180fd9464f0d72f70006a1"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "38.870422783838357",
+        "elapsed_wall_seconds": 12.815163135528564,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-SDTGP_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-SDTGP/100000/original",
+        "log_interval_start_unix": 1796710375.5813115,
+        "log_interval_end_unix": 1796710388.3955946,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "5ae1187fe3d14b501600f7818560381e65092d9fe1a3d665cf987d54f8822f47"
+      },
+      {
+        "kind": "github",
+        "objective": "38.870422783838357",
+        "elapsed_wall_seconds": 13.94437289237976,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-SDTGP",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-SDTGP/100000/github",
+        "log_interval_start_unix": 1796710388.3965971,
+        "log_interval_end_unix": 1796710402.340218,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "5ae1187fe3d14b501600f7818560381e65092d9fe1a3d665cf987d54f8822f47"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "40.665786276829778",
+        "elapsed_wall_seconds": 85.41029500961304,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-SDTGP_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-SDTGP/1000000/original",
+        "log_interval_start_unix": 1796710405.036054,
+        "log_interval_end_unix": 1796710490.4437907,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "9e2f7d858a7e6820544a6835e3992df6646e26526d9cec2913396fd834dc60c8"
+      },
+      {
+        "kind": "github",
+        "objective": "40.665786276829778",
+        "elapsed_wall_seconds": 86.45103716850281,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-SDTGP",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-SDTGP/1000000/github",
+        "log_interval_start_unix": 1796710490.446501,
+        "log_interval_end_unix": 1796710576.8952498,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "9e2f7d858a7e6820544a6835e3992df6646e26526d9cec2913396fd834dc60c8"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "147.49628818457498",
+        "elapsed_wall_seconds": 1.1981539726257324,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/MadDE_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MadDE/10000/original",
+        "log_interval_start_unix": 1796710578.6921597,
+        "log_interval_end_unix": 1796710579.8901293,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "ab83058ab1cf9eaa43bb5226ebe13707dbadbf9daa17342cfbbe2a3d7f2d5bee"
+      },
+      {
+        "kind": "github",
+        "objective": "147.49628818457498",
+        "elapsed_wall_seconds": 0.7111780643463135,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "MadDE",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MadDE/10000/github",
+        "log_interval_start_unix": 1796710579.8904688,
+        "log_interval_end_unix": 1796710580.6014159,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "ab83058ab1cf9eaa43bb5226ebe13707dbadbf9daa17342cfbbe2a3d7f2d5bee"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "155.77284643719705",
+        "elapsed_wall_seconds": 15.371801137924194,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/MadDE_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MadDE/100000/original",
+        "log_interval_start_unix": 1796710582.1939847,
+        "log_interval_end_unix": 1796710597.5653324,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "bccc900125a42cc8b49847f2764c81984a91de73ff0e79220235d2c21c588c29"
+      },
+      {
+        "kind": "github",
+        "objective": "155.77284643719705",
+        "elapsed_wall_seconds": 15.617048025131226,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "MadDE",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MadDE/100000/github",
+        "log_interval_start_unix": 1796710597.565938,
+        "log_interval_end_unix": 1796710613.1825666,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "bccc900125a42cc8b49847f2764c81984a91de73ff0e79220235d2c21c588c29"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "168.80244843932303",
+        "elapsed_wall_seconds": 156.81296062469482,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/MadDE_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MadDE/1000000/original",
+        "log_interval_start_unix": 1796710615.1064696,
+        "log_interval_end_unix": 1796710771.9189012,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "c54aba8d9ff970aada616e8ccc315209a8bd567510d34f27089de07b8f6f5194"
+      },
+      {
+        "kind": "github",
+        "objective": "168.80244843932303",
+        "elapsed_wall_seconds": 160.26697707176208,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "MadDE",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MadDE/1000000/github",
+        "log_interval_start_unix": 1796710771.9195876,
+        "log_interval_end_unix": 1796710932.186084,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "c54aba8d9ff970aada616e8ccc315209a8bd567510d34f27089de07b8f6f5194"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "155.313",
+        "elapsed_wall_seconds": 1.0422258377075195,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/QPHH_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/QPHH/10000/original",
+        "log_interval_start_unix": 1796710934.2999597,
+        "log_interval_end_unix": 1796710935.3418722,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "7a2d9319a62e00ff69f13b91a1e6cf12ef9e9881d357b234ad57b5c2088d6121"
+      },
+      {
+        "kind": "github",
+        "objective": "155.313",
+        "elapsed_wall_seconds": 0.7744278907775879,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "QPHH",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/QPHH/10000/github",
+        "log_interval_start_unix": 1796710935.3423336,
+        "log_interval_end_unix": 1796710936.116595,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "7a2d9319a62e00ff69f13b91a1e6cf12ef9e9881d357b234ad57b5c2088d6121"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "159.901",
+        "elapsed_wall_seconds": 15.837621927261353,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/QPHH_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/QPHH/100000/original",
+        "log_interval_start_unix": 1796710937.6282394,
+        "log_interval_end_unix": 1796710953.4653807,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "60d949b554bcf55e2f8480e7336025b59c7723b115a2071d98a3d51d304c2182"
+      },
+      {
+        "kind": "github",
+        "objective": "159.901",
+        "elapsed_wall_seconds": 15.366869926452637,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "QPHH",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/QPHH/100000/github",
+        "log_interval_start_unix": 1796710953.4660225,
+        "log_interval_end_unix": 1796710968.8324368,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "60d949b554bcf55e2f8480e7336025b59c7723b115a2071d98a3d51d304c2182"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "174.223",
+        "elapsed_wall_seconds": 45.586580991744995,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/QPHH_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/QPHH/1000000/original",
+        "log_interval_start_unix": 1796710970.678069,
+        "log_interval_end_unix": 1796711016.2639604,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "bb5c7fc518ec96a7bb9376f565a13a3099dbc12707c5bf30814182e51e6bfade"
+      },
+      {
+        "kind": "github",
+        "objective": "174.223",
+        "elapsed_wall_seconds": 46.9021737575531,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "QPHH",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/QPHH/1000000/github",
+        "log_interval_start_unix": 1796711016.2648096,
+        "log_interval_end_unix": 1796711063.1663163,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "bb5c7fc518ec96a7bb9376f565a13a3099dbc12707c5bf30814182e51e6bfade"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "145.30820186719461",
+        "elapsed_wall_seconds": 0.7952108383178711,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/FCA-G_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/FCA-G/10000/original",
+        "log_interval_start_unix": 1796711065.3246894,
+        "log_interval_end_unix": 1796711066.1194372,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "a0241502974a56e860df65ed1e5403a66822182c009607eece88f2c4fbe2f628"
+      },
+      {
+        "kind": "github",
+        "objective": "145.30820186719461",
+        "elapsed_wall_seconds": 0.8107430934906006,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "FCA-G",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/FCA-G/10000/github",
+        "log_interval_start_unix": 1796711066.1200547,
+        "log_interval_end_unix": 1796711066.930077,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "a0241502974a56e860df65ed1e5403a66822182c009607eece88f2c4fbe2f628"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "153.30702341575244",
+        "elapsed_wall_seconds": 15.138616800308228,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/FCA-G_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/FCA-G/100000/original",
+        "log_interval_start_unix": 1796711068.9156742,
+        "log_interval_end_unix": 1796711084.0535316,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "13a8563215cb712c163e19bceb3b947d6cde85c7a1ca41d8aa11978484a811e1"
+      },
+      {
+        "kind": "github",
+        "objective": "153.30702341575244",
+        "elapsed_wall_seconds": 14.764437913894653,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "FCA-G",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/FCA-G/100000/github",
+        "log_interval_start_unix": 1796711084.0544581,
+        "log_interval_end_unix": 1796711098.8181894,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "13a8563215cb712c163e19bceb3b947d6cde85c7a1ca41d8aa11978484a811e1"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "168.52052014880215",
+        "elapsed_wall_seconds": 48.79726004600525,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/FCA-G_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/FCA-G/1000000/original",
+        "log_interval_start_unix": 1796711100.5362468,
+        "log_interval_end_unix": 1796711149.3315005,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "088c868a1c9d0da4dd862220342ac3da7ea6ec74416f61e6e3f85f463448fd80"
+      },
+      {
+        "kind": "github",
+        "objective": "168.52052014880215",
+        "elapsed_wall_seconds": 44.0123348236084,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "FCA-G",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/FCA-G/1000000/github",
+        "log_interval_start_unix": 1796711149.3336635,
+        "log_interval_end_unix": 1796711193.3444223,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "088c868a1c9d0da4dd862220342ac3da7ea6ec74416f61e6e3f85f463448fd80"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "154.39769470322048",
+        "elapsed_wall_seconds": 0.9362649917602539,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/SoEA-BBRL_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SoEA-BBRL/10000/original",
+        "log_interval_start_unix": 1796711195.3477793,
+        "log_interval_end_unix": 1796711196.2838056,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "843b8425b7e6983302bb3ac667ab458271b90f37109c9d41814a273d58ae9c07"
+      },
+      {
+        "kind": "github",
+        "objective": "154.39769470322048",
+        "elapsed_wall_seconds": 0.8102381229400635,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "SoEA-BBRL",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SoEA-BBRL/10000/github",
+        "log_interval_start_unix": 1796711196.2842128,
+        "log_interval_end_unix": 1796711197.0941725,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "843b8425b7e6983302bb3ac667ab458271b90f37109c9d41814a273d58ae9c07"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "156.10208572096246",
+        "elapsed_wall_seconds": 17.73416805267334,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/SoEA-BBRL_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SoEA-BBRL/100000/original",
+        "log_interval_start_unix": 1796711198.9101737,
+        "log_interval_end_unix": 1796711216.6438406,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "99e238288c99d67020f65a9c48047a0c8f9b583ceec3dff13357456d4bd53990"
+      },
+      {
+        "kind": "github",
+        "objective": "156.10208572096246",
+        "elapsed_wall_seconds": 16.912397146224976,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "SoEA-BBRL",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SoEA-BBRL/100000/github",
+        "log_interval_start_unix": 1796711216.644507,
+        "log_interval_end_unix": 1796711233.5565023,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "99e238288c99d67020f65a9c48047a0c8f9b583ceec3dff13357456d4bd53990"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "173.29900018423271",
+        "elapsed_wall_seconds": 54.74315404891968,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/SoEA-BBRL_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SoEA-BBRL/1000000/original",
+        "log_interval_start_unix": 1796711235.2782767,
+        "log_interval_end_unix": 1796711290.0207741,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "6e3243b5d90baa292c48271f15ed8256f8fb8c034a24edd55eaf07f454cb1c88"
+      },
+      {
+        "kind": "github",
+        "objective": "173.29900018423271",
+        "elapsed_wall_seconds": 60.1716628074646,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "SoEA-BBRL",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SoEA-BBRL/1000000/github",
+        "log_interval_start_unix": 1796711290.0215867,
+        "log_interval_end_unix": 1796711350.1924903,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "6e3243b5d90baa292c48271f15ed8256f8fb8c034a24edd55eaf07f454cb1c88"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "152.91360072287793",
+        "elapsed_wall_seconds": 1.564720869064331,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/HGA_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/HGA/10000/original",
+        "log_interval_start_unix": 1796711352.5297365,
+        "log_interval_end_unix": 1796711354.0941782,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "0841ebbdfacecbb88b88d3ce21f4f7ef439be61f27c318482545fba6e4f62610"
+      },
+      {
+        "kind": "github",
+        "objective": "152.91360072287793",
+        "elapsed_wall_seconds": 1.1479220390319824,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "HGA",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/HGA/10000/github",
+        "log_interval_start_unix": 1796711354.0946155,
+        "log_interval_end_unix": 1796711355.2422366,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "0841ebbdfacecbb88b88d3ce21f4f7ef439be61f27c318482545fba6e4f62610"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "155.63933417164893",
+        "elapsed_wall_seconds": 22.471265077590942,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/HGA_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/HGA/100000/original",
+        "log_interval_start_unix": 1796711357.3246174,
+        "log_interval_end_unix": 1796711379.795407,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b31c4a893c3a2989a84e91ebd1a4bf739e5171e471bbf9a4b6d5f02eb6124a66"
+      },
+      {
+        "kind": "github",
+        "objective": "155.63933417164893",
+        "elapsed_wall_seconds": 21.781320095062256,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "HGA",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/HGA/100000/github",
+        "log_interval_start_unix": 1796711379.7960286,
+        "log_interval_end_unix": 1796711401.5769727,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b31c4a893c3a2989a84e91ebd1a4bf739e5171e471bbf9a4b6d5f02eb6124a66"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "172.29500320798888",
+        "elapsed_wall_seconds": 259.8951828479767,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/HGA_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/HGA/1000000/original",
+        "log_interval_start_unix": 1796711403.7702715,
+        "log_interval_end_unix": 1796711663.6648624,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "83dc764b25bda0f54aefa4940df3d9e699f2f3ed779199c60ed050826cbeef91"
+      },
+      {
+        "kind": "github",
+        "objective": "172.29500320798888",
+        "elapsed_wall_seconds": 238.27028012275696,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "HGA",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/HGA/1000000/github",
+        "log_interval_start_unix": 1796711663.6656137,
+        "log_interval_end_unix": 1796711901.9351618,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "83dc764b25bda0f54aefa4940df3d9e699f2f3ed779199c60ed050826cbeef91"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "149.019715044343",
+        "elapsed_wall_seconds": 1.167816162109375,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/BP-CDE_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/BP-CDE/10000/original",
+        "log_interval_start_unix": 1796711904.197703,
+        "log_interval_end_unix": 1796711905.365235,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "710a16be4bc680ccab6bd0ce0a0993201c37ffb50e442903719c6e0006e22083"
+      },
+      {
+        "kind": "github",
+        "objective": "149.019715044343",
+        "elapsed_wall_seconds": 0.7261629104614258,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "BP-CDE",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/BP-CDE/10000/github",
+        "log_interval_start_unix": 1796711905.365683,
+        "log_interval_end_unix": 1796711906.0915177,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "710a16be4bc680ccab6bd0ce0a0993201c37ffb50e442903719c6e0006e22083"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "156.82966091125746",
+        "elapsed_wall_seconds": 17.09464979171753,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/BP-CDE_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/BP-CDE/100000/original",
+        "log_interval_start_unix": 1796711907.9517207,
+        "log_interval_end_unix": 1796711925.0458517,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "16378d675c9617125d046492955b1dfcb5511911e9c45cb7c79050c9c28bc39e"
+      },
+      {
+        "kind": "github",
+        "objective": "156.82966091125746",
+        "elapsed_wall_seconds": 15.818497896194458,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "BP-CDE",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/BP-CDE/100000/github",
+        "log_interval_start_unix": 1796711925.046533,
+        "log_interval_end_unix": 1796711940.864625,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "16378d675c9617125d046492955b1dfcb5511911e9c45cb7c79050c9c28bc39e"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "171.20885657619331",
+        "elapsed_wall_seconds": 144.67332410812378,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/BP-CDE_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/BP-CDE/1000000/original",
+        "log_interval_start_unix": 1796711942.7776673,
+        "log_interval_end_unix": 1796712087.450381,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "ea389c91d1fd48430398c7ea708c555c39b7833197f2d3d2c2029c90fc58957f"
+      },
+      {
+        "kind": "github",
+        "objective": "171.20885657619331",
+        "elapsed_wall_seconds": 190.73039889335632,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "BP-CDE",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/BP-CDE/1000000/github",
+        "log_interval_start_unix": 1796712087.451142,
+        "log_interval_end_unix": 1796712278.180956,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "ea389c91d1fd48430398c7ea708c555c39b7833197f2d3d2c2029c90fc58957f"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "153.46029086679303",
+        "elapsed_wall_seconds": 1.5315539836883545,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/AMTSA_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/AMTSA/10000/original",
+        "log_interval_start_unix": 1796712280.583545,
+        "log_interval_end_unix": 1796712282.114709,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "2fdf2bd61c85e20ae73233a7e3f944b3fb38cef45592b87150a2ea8c15d2dacb"
+      },
+      {
+        "kind": "github",
+        "objective": "153.46029086679303",
+        "elapsed_wall_seconds": 1.0197339057922363,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "AMTSA",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/AMTSA/10000/github",
+        "log_interval_start_unix": 1796712282.115262,
+        "log_interval_end_unix": 1796712283.1345923,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "2fdf2bd61c85e20ae73233a7e3f944b3fb38cef45592b87150a2ea8c15d2dacb"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "159.00487200600261",
+        "elapsed_wall_seconds": 24.10946011543274,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/AMTSA_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/AMTSA/100000/original",
+        "log_interval_start_unix": 1796712285.4360373,
+        "log_interval_end_unix": 1796712309.5449553,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "2375bca1c22108a50201a5c7e29cbcaa6840f8d776bb16b7708d74f42a0c832d"
+      },
+      {
+        "kind": "github",
+        "objective": "159.00487200600261",
+        "elapsed_wall_seconds": 21.97377109527588,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "AMTSA",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/AMTSA/100000/github",
+        "log_interval_start_unix": 1796712309.5457008,
+        "log_interval_end_unix": 1796712331.519047,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "2375bca1c22108a50201a5c7e29cbcaa6840f8d776bb16b7708d74f42a0c832d"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "173.49470584880706",
+        "elapsed_wall_seconds": 94.71095395088196,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/AMTSA_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/AMTSA/1000000/original",
+        "log_interval_start_unix": 1796712333.7345593,
+        "log_interval_end_unix": 1796712428.4448075,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "80b52a31a22f186edb0ab3a3a4173395ff1a4c820985ea45ef306b965ec2cf8c"
+      },
+      {
+        "kind": "github",
+        "objective": "173.49470584880706",
+        "elapsed_wall_seconds": 88.81370234489441,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "AMTSA",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/AMTSA/1000000/github",
+        "log_interval_start_unix": 1796712428.4456804,
+        "log_interval_end_unix": 1796712517.2588253,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "80b52a31a22f186edb0ab3a3a4173395ff1a4c820985ea45ef306b965ec2cf8c"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "153.50649388790717",
+        "elapsed_wall_seconds": 1.5747969150543213,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/NL-SHADE_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/NL-SHADE/10000/original",
+        "log_interval_start_unix": 1796712521.319576,
+        "log_interval_end_unix": 1796712522.8938255,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b64dce1c053b00dd13cba4c321a359afa050079ae3819a05f7781c9a6c034a39"
+      },
+      {
+        "kind": "github",
+        "objective": "153.50649388790717",
+        "elapsed_wall_seconds": 1.190464973449707,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "NL-SHADE",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/NL-SHADE/10000/github",
+        "log_interval_start_unix": 1796712522.8945248,
+        "log_interval_end_unix": 1796712524.0843358,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b64dce1c053b00dd13cba4c321a359afa050079ae3819a05f7781c9a6c034a39"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "157.37785077582504",
+        "elapsed_wall_seconds": 21.62491011619568,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/NL-SHADE_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/NL-SHADE/100000/original",
+        "log_interval_start_unix": 1796712527.8316138,
+        "log_interval_end_unix": 1796712549.4556746,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "0e59e77db8558cc2057c96f6fde599e9425cb976feaaeb8a3251498d35815585"
+      },
+      {
+        "kind": "github",
+        "objective": "157.37785077582504",
+        "elapsed_wall_seconds": 21.71471095085144,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "NL-SHADE",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/NL-SHADE/100000/github",
+        "log_interval_start_unix": 1796712549.4566748,
+        "log_interval_end_unix": 1796712571.1703446,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "0e59e77db8558cc2057c96f6fde599e9425cb976feaaeb8a3251498d35815585"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "183.77297769913514",
+        "elapsed_wall_seconds": 88.76126790046692,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/NL-SHADE_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/NL-SHADE/1000000/original",
+        "log_interval_start_unix": 1796712575.053896,
+        "log_interval_end_unix": 1796712663.8143501,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "3bbb5865a88d71b59408f001708c433e64361fdd373d60c5c26725b6673d30c9"
+      },
+      {
+        "kind": "github",
+        "objective": "183.77297769913514",
+        "elapsed_wall_seconds": 52.890279054641724,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "NL-SHADE",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/NL-SHADE/1000000/github",
+        "log_interval_start_unix": 1796712663.8153064,
+        "log_interval_end_unix": 1796712716.7047791,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "3bbb5865a88d71b59408f001708c433e64361fdd373d60c5c26725b6673d30c9"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "154.22674716843864",
+        "elapsed_wall_seconds": 0.9265220165252686,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/SLPSO-ARS_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SLPSO-ARS/10000/original",
+        "log_interval_start_unix": 1796712720.9118671,
+        "log_interval_end_unix": 1796712721.83812,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "c5206834d96cb5fcb30db49e8f7f27765e656e2e2df898a14d2cac59858fc062"
+      },
+      {
+        "kind": "github",
+        "objective": "154.22674716843864",
+        "elapsed_wall_seconds": 0.8472650051116943,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "SLPSO-ARS",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SLPSO-ARS/10000/github",
+        "log_interval_start_unix": 1796712721.8385384,
+        "log_interval_end_unix": 1796712722.6854067,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "c5206834d96cb5fcb30db49e8f7f27765e656e2e2df898a14d2cac59858fc062"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "158.78140659772481",
+        "elapsed_wall_seconds": 16.138988971710205,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/SLPSO-ARS_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SLPSO-ARS/100000/original",
+        "log_interval_start_unix": 1796712726.6161308,
+        "log_interval_end_unix": 1796712742.754647,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "9f1942253fe4fbd8a1da94c019ad541c3af7c513ae26427eb745d82b70998595"
+      },
+      {
+        "kind": "github",
+        "objective": "158.78140659772481",
+        "elapsed_wall_seconds": 16.35507297515869,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "SLPSO-ARS",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SLPSO-ARS/100000/github",
+        "log_interval_start_unix": 1796712742.7552848,
+        "log_interval_end_unix": 1796712759.1099744,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "9f1942253fe4fbd8a1da94c019ad541c3af7c513ae26427eb745d82b70998595"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "172.33307031373946",
+        "elapsed_wall_seconds": 57.30937218666077,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/SLPSO-ARS_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SLPSO-ARS/1000000/original",
+        "log_interval_start_unix": 1796712763.01709,
+        "log_interval_end_unix": 1796712820.3258383,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "9a374fa96ee5842e0241a6bd6b2f6dea35cd4a42be7638d685dbe614e6374b48"
+      },
+      {
+        "kind": "github",
+        "objective": "172.33307031373946",
+        "elapsed_wall_seconds": 51.54334998130798,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "SLPSO-ARS",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/SLPSO-ARS/1000000/github",
+        "log_interval_start_unix": 1796712820.3266177,
+        "log_interval_end_unix": 1796712871.869005,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "9a374fa96ee5842e0241a6bd6b2f6dea35cd4a42be7638d685dbe614e6374b48"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "155.31265627964709",
+        "elapsed_wall_seconds": 0.8087639808654785,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/MetaDE_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MetaDE/10000/original",
+        "log_interval_start_unix": 1796712873.9232345,
+        "log_interval_end_unix": 1796712874.7317383,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b41b71420288e5e13deaa2c57c6c1c8621f19b2ea7c9dea49fd292d3eaa96e55"
+      },
+      {
+        "kind": "github",
+        "objective": "155.31265627964709",
+        "elapsed_wall_seconds": 0.6870958805084229,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "MetaDE",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MetaDE/10000/github",
+        "log_interval_start_unix": 1796712874.7321718,
+        "log_interval_end_unix": 1796712875.4189918,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b41b71420288e5e13deaa2c57c6c1c8621f19b2ea7c9dea49fd292d3eaa96e55"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "159.90105833915277",
+        "elapsed_wall_seconds": 15.654366970062256,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/MetaDE_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MetaDE/100000/original",
+        "log_interval_start_unix": 1796712877.03837,
+        "log_interval_end_unix": 1796712892.692261,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "57a754eb3918324daff8f757f1df66b2f8c396dec22e46d1fc35b97b02f0bed3"
+      },
+      {
+        "kind": "github",
+        "objective": "159.90105833915277",
+        "elapsed_wall_seconds": 15.380347967147827,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "MetaDE",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MetaDE/100000/github",
+        "log_interval_start_unix": 1796712892.6928928,
+        "log_interval_end_unix": 1796712908.0728855,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "57a754eb3918324daff8f757f1df66b2f8c396dec22e46d1fc35b97b02f0bed3"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "173.82259950300357",
+        "elapsed_wall_seconds": 71.79617500305176,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/MetaDE_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MetaDE/1000000/original",
+        "log_interval_start_unix": 1796712909.7991238,
+        "log_interval_end_unix": 1796712981.594549,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "f100dfe9aac20596cbe41f577153930b0ea102817a0893b67c186d64e0058ed1"
+      },
+      {
+        "kind": "github",
+        "objective": "173.82259950300357",
+        "elapsed_wall_seconds": 65.97771382331848,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "MetaDE",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/MetaDE/1000000/github",
+        "log_interval_start_unix": 1796712981.5954618,
+        "log_interval_end_unix": 1796713047.5727246,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "f100dfe9aac20596cbe41f577153930b0ea102817a0893b67c186d64e0058ed1"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "53.824960612575161",
+        "elapsed_wall_seconds": 4.472198963165283,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/DTGP_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP/10000/original",
+        "log_interval_start_unix": 1796713049.839005,
+        "log_interval_end_unix": 1796713054.3102434,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "7dc84a0589b8082a2f2e9a505a59284bc4bcc193255e7c69269c65a9f219764f"
+      },
+      {
+        "kind": "github",
+        "objective": "53.824960612575161",
+        "elapsed_wall_seconds": 5.195893049240112,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "DTGP",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP/10000/github",
+        "log_interval_start_unix": 1796713054.3113813,
+        "log_interval_end_unix": 1796713059.5063913,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "7dc84a0589b8082a2f2e9a505a59284bc4bcc193255e7c69269c65a9f219764f"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "38.024754464374581",
+        "elapsed_wall_seconds": 52.26425385475159,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/DTGP_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP/100000/original",
+        "log_interval_start_unix": 1796713061.8403325,
+        "log_interval_end_unix": 1796713114.1038547,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "ac0c7cd84aa0de892ac8a2bccb8f517bd39a1b1f927f4638dd53080c281fd2fc"
+      },
+      {
+        "kind": "github",
+        "objective": "38.024754464374581",
+        "elapsed_wall_seconds": 46.05901098251343,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "DTGP",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP/100000/github",
+        "log_interval_start_unix": 1796713114.1047285,
+        "log_interval_end_unix": 1796713160.1630528,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "ac0c7cd84aa0de892ac8a2bccb8f517bd39a1b1f927f4638dd53080c281fd2fc"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "61.29436734956608",
+        "elapsed_wall_seconds": 480.062294960022,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/DTGP_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP/1000000/original",
+        "log_interval_start_unix": 1796713162.0895443,
+        "log_interval_end_unix": 1796713642.1506605,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "06e2383a470e0a1207cffe760203204a309cb3a95489c3abb8abd9f829de3ccb"
+      },
+      {
+        "kind": "github",
+        "objective": "61.29436734956608",
+        "elapsed_wall_seconds": 484.72720289230347,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "DTGP",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP/1000000/github",
+        "log_interval_start_unix": 1796713642.151998,
+        "log_interval_end_unix": 1796714126.8784394,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "06e2383a470e0a1207cffe760203204a309cb3a95489c3abb8abd9f829de3ccb"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "48.36898162807173",
+        "elapsed_wall_seconds": 3.4820642471313477,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/DTGP-AM_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP-AM/10000/original",
+        "log_interval_start_unix": 1796714129.1703672,
+        "log_interval_end_unix": 1796714132.6514885,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "608e8bd33f81fe02a55e2fc0ab1579a997f2373f0fe3436960ce598e0d4cfa28"
+      },
+      {
+        "kind": "github",
+        "objective": "48.36898162807173",
+        "elapsed_wall_seconds": 3.3887250423431396,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "DTGP-AM",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP-AM/10000/github",
+        "log_interval_start_unix": 1796714132.6526005,
+        "log_interval_end_unix": 1796714136.0405555,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "608e8bd33f81fe02a55e2fc0ab1579a997f2373f0fe3436960ce598e0d4cfa28"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "49.147276458089827",
+        "elapsed_wall_seconds": 37.2348530292511,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/DTGP-AM_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP-AM/100000/original",
+        "log_interval_start_unix": 1796714138.0144608,
+        "log_interval_end_unix": 1796714175.248496,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "44a68fd471998562fdd41d046f0ba5b17b0d65850151e329307b3e02839e141e"
+      },
+      {
+        "kind": "github",
+        "objective": "49.147276458089827",
+        "elapsed_wall_seconds": 36.32945013046265,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "DTGP-AM",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP-AM/100000/github",
+        "log_interval_start_unix": 1796714175.2494688,
+        "log_interval_end_unix": 1796714211.578111,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "44a68fd471998562fdd41d046f0ba5b17b0d65850151e329307b3e02839e141e"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "61.29436734956608",
+        "elapsed_wall_seconds": 353.4707250595093,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/DTGP-AM_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP-AM/1000000/original",
+        "log_interval_start_unix": 1796714213.5998714,
+        "log_interval_end_unix": 1796714567.0695279,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "c3a4d75bdfa4eef4bd9e4ff23378ddf7b25a66ba0ee2bc7d9b663787103e752f"
+      },
+      {
+        "kind": "github",
+        "objective": "61.29436734956608",
+        "elapsed_wall_seconds": 309.7258040904999,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "DTGP-AM",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/DTGP-AM/1000000/github",
+        "log_interval_start_unix": 1796714567.0708447,
+        "log_interval_end_unix": 1796714876.7956126,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "c3a4d75bdfa4eef4bd9e4ff23378ddf7b25a66ba0ee2bc7d9b663787103e752f"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "97.657415211320114",
+        "elapsed_wall_seconds": 1.093635082244873,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-DCDTGP_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DCDTGP/10000/original",
+        "log_interval_start_unix": 1796714879.3049445,
+        "log_interval_end_unix": 1796714880.3977213,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "1ae3dfc519cebb61fd260e6b5e1b491d33243ac044a44f3ea162c8dcaa3ea2fa"
+      },
+      {
+        "kind": "github",
+        "objective": "97.657415211320114",
+        "elapsed_wall_seconds": 0.6673409938812256,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-DCDTGP",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DCDTGP/10000/github",
+        "log_interval_start_unix": 1796714880.398725,
+        "log_interval_end_unix": 1796714881.0651572,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "1ae3dfc519cebb61fd260e6b5e1b491d33243ac044a44f3ea162c8dcaa3ea2fa"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "86.442010258520781",
+        "elapsed_wall_seconds": 17.78791308403015,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-DCDTGP_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DCDTGP/100000/original",
+        "log_interval_start_unix": 1796714883.1865683,
+        "log_interval_end_unix": 1796714900.9726627,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "cdac9a71cc7c0702e86439f40f103ad859486407542385c85bd391df83559630"
+      },
+      {
+        "kind": "github",
+        "objective": "86.442010258520781",
+        "elapsed_wall_seconds": 17.527714014053345,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-DCDTGP",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DCDTGP/100000/github",
+        "log_interval_start_unix": 1796714900.9746494,
+        "log_interval_end_unix": 1796714918.500633,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "cdac9a71cc7c0702e86439f40f103ad859486407542385c85bd391df83559630"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "98.288212989518939",
+        "elapsed_wall_seconds": 60.39408087730408,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-DCDTGP_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DCDTGP/1000000/original",
+        "log_interval_start_unix": 1796714920.8261585,
+        "log_interval_end_unix": 1796714981.2172003,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b8c60c950e6294dfa1a2c18f1d7a23007dc4b1f15edea1f0ac80cd547818a6cd"
+      },
+      {
+        "kind": "github",
+        "objective": "98.288212989518939",
+        "elapsed_wall_seconds": 60.77762293815613,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-DCDTGP",
+          "--scale",
+          "1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DCDTGP/1000000/github",
+        "log_interval_start_unix": 1796714981.2203896,
+        "log_interval_end_unix": 1796715041.9952648,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "b8c60c950e6294dfa1a2c18f1d7a23007dc4b1f15edea1f0ac80cd547818a6cd"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 10000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "39.472996466802456",
+        "elapsed_wall_seconds": 3.2911221981048584,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-DTGP_t10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DTGP/10000/original",
+        "log_interval_start_unix": 1796715044.7167,
+        "log_interval_end_unix": 1796715048.0059643,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "26012cea5bf3769180758c4e8d1825861e8c84db93b213b6662093f0b1dd1f11"
+      },
+      {
+        "kind": "github",
+        "objective": "39.472996466802456",
+        "elapsed_wall_seconds": 3.4049339294433594,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-DTGP",
+          "--scale",
+          "10000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DTGP/10000/github",
+        "log_interval_start_unix": 1796715048.00798,
+        "log_interval_end_unix": 1796715051.411068,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "26012cea5bf3769180758c4e8d1825861e8c84db93b213b6662093f0b1dd1f11"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 100000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "objective": "38.357940066798896",
+        "elapsed_wall_seconds": 43.92207622528076,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/mpi_launcher.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/reference/UCP-DTGP_t100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DTGP/100000/original",
+        "log_interval_start_unix": 1796715053.8004906,
+        "log_interval_end_unix": 1796715097.721043,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "dc92c1ab511352ce8dbb90787cf56ee2ddd990d59256cabe0caae2612bfa5914"
+      },
+      {
+        "kind": "github",
+        "objective": "38.357940066798896",
+        "elapsed_wall_seconds": 46.707042932510376,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-DTGP",
+          "--scale",
+          "100000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_large_20261208_141249/UCP-DTGP/100000/github",
+        "log_interval_start_unix": 1796715097.7227082,
+        "log_interval_end_unix": 1796715144.42776,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true,
+        "binary_sha256": "dc92c1ab511352ce8dbb90787cf56ee2ddd990d59256cabe0caae2612bfa5914"
+      }
+    ]
+  }
+]

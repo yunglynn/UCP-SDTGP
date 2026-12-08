@@ -1,0 +1,35 @@
+CONVERGENCE,0,174.223
+CONVERGENCE,1,174.223
+CONVERGENCE,2,174.223
+CONVERGENCE,3,174.223
+CONVERGENCE,4,174.223
+CONVERGENCE,5,174.223
+CONVERGENCE,6,174.223
+CONVERGENCE,7,174.223
+CONVERGENCE,8,174.223
+CONVERGENCE,9,174.223
+Sequence changes / unchanged / unrepresentable = 328 / 0 / 48
+Negative Q rewards = 0
+Algorithm = QPHH (standalone CED mapping, NP=8)
+Generation = 9
+Search exact evaluations = 400
+The best solution = 174.223
+Time = 38.2886 s
+Raw energy = 6.80109e+08
+Makespan = 6.50672e+06
+Mean manufacturing-operation queue wait = 2692.31
+Mean task communication time = 4380.64
+Total transportation time = 1.01779e+07
+Cloud load: mean=31.3224, sd=5.65497, min=0, median=31, p95=41, max=54, Jain=0.968434, total=16000, used=15999, active-Jain=0.968494
+Edge load: mean=124.71, sd=72.7153, min=0, median=161, p95=184, max=209, Jain=0.746283, total=4000, used=3000, active-Jain=0.995044
+Industrial device load: mean=78.125, sd=44.8484, min=0, median=106, p95=129, max=155, Jain=0.752137, total=64000, used=58000, active-Jain=0.829944
+Factory busy time load: mean=1.63861e+06, sd=51643.6, min=1.49411e+06, median=1.63765e+06, p95=1.72797e+06, max=1.80036e+06, Jain=0.999008, total=1000, used=1000, active-Jain=0.999008
+Factory idle time load: mean=5.44926e+08, sd=51643.6, min=5.44764e+08, median=5.44927e+08, p95=5.45015e+08, max=5.45071e+08, Jain=1, total=1000, used=1000, active-Jain=1
+All-resource busy time load: mean=19507.3, sd=47892.5, min=0, median=7259, p95=22487, max=419947, Jain=0.142297, total=84000, used=76999, active-Jain=0.155235
+All-resource idle time load: mean=6.48722e+06, sd=47892.5, min=6.08678e+06, median=6.49946e+06, p95=6.50672e+06, max=6.50672e+06, Jain=0.999946, total=84000, used=84000, active-Jain=0.999946
+Cloud busy time load: mean=1704.96, sd=615.526, min=0, median=1635.89, p95=2840, max=4914, Jain=0.884693, total=16000, used=15999, active-Jain=0.884749
+Cloud idle time load: mean=6.50502e+06, sd=615.526, min=6.50181e+06, median=6.50509e+06, p95=6.50589e+06, max=6.50672e+06, Jain=1, total=16000, used=16000, active-Jain=1
+Edge busy time load: mean=196610, sd=118104, min=0, median=243685, p95=320427, max=419947, Jain=0.734841, total=4000, used=3000, active-Jain=0.979787
+Edge idle time load: mean=6.31011e+06, sd=118104, min=6.08678e+06, median=6.26289e+06, p95=6.50672e+06, max=6.50672e+06, Jain=0.99965, total=4000, used=4000, active-Jain=0.99965
+Industrial-device busy time load: mean=12888.9, sd=7431.14, min=0, median=17125, p95=21596, max=27842, Jain=0.750518, total=64000, used=58000, active-Jain=0.828157
+Industrial-device idle time load: mean=6.49383e+06, sd=7431.14, min=6.47888e+06, median=6.4896e+06, p95=6.50672e+06, max=6.50672e+06, Jain=0.999999, total=64000, used=64000, active-Jain=0.999999

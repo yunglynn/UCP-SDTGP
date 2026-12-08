@@ -1,0 +1,294 @@
+{
+  "window_start_local": "2026-12-08T14:10:40",
+  "checked_until_local": "2026-12-08T22:13:57.671701",
+  "active_sleep_assertions": [
+    "PreventUserIdleSystemSleep     1"
+  ],
+  "power_events": [
+    {
+      "local_time": "2026-12-08T15:38:04",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T15:42:38",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T15:42:45",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T15:42:49",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T15:43:13",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T15:43:17",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T15:43:34",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T15:58:41",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T15:58:43",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T16:16:13",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T16:16:15",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T16:33:48",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T16:33:50",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T16:51:45",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T16:51:47",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T17:07:35",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T17:07:37",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T17:24:37",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T17:24:39",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T17:38:47",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T17:38:52",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T17:55:03",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T17:55:05",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T18:12:39",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T18:12:41",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T18:28:59",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T18:29:01",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T18:39:48",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T18:39:58",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T18:57:28",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T18:57:30",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T19:10:16",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T19:10:26",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T19:26:41",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T19:26:43",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T19:40:48",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T19:40:54",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T19:40:58",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T19:41:03",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T19:56:36",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T19:56:38",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T20:12:28",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T20:12:49",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T20:12:50",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T20:12:52",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T20:28:00",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T20:28:02",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T20:41:48",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T20:42:09",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T20:42:12",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T20:42:19",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T20:58:09",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T20:58:11",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T21:09:57",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T21:14:26",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T21:17:39",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T21:18:24",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T21:33:33",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T21:33:36",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T21:51:00",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T21:51:02",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T22:07:27",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T22:07:32",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T22:08:06",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T22:08:51",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T22:09:02",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T22:09:47",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T22:10:50",
+      "event": "wake"
+    },
+    {
+      "local_time": "2026-12-08T22:11:35",
+      "event": "sleep"
+    },
+    {
+      "local_time": "2026-12-08T22:12:11",
+      "event": "wake"
+    }
+  ],
+  "completed": true,
+  "accepted_run_sleep_summary": {
+    "total_runs": 118,
+    "interrupted_by_sleep": 0
+  }
+}

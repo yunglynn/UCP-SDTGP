@@ -1,0 +1,19 @@
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   PID 46574 RUNNING AT <host>
+=   EXIT CODE: 9
+=   CLEANING UP REMAINING PROCESSES
+=   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
+===================================================================================
+YOUR APPLICATION TERMINATED WITH THE EXIT STRING: Killed: 9 (signal 9)
+This typically refers to a problem with your application.
+Please see the FAQ page for debugging suggestions
+Traceback (most recent call last):
+  File "<workspace>/output/github15_audit_20261208/checkout/tools/run.py", line 38, in <module>
+    if __name__=='__main__':main()
+  File "<workspace>/output/github15_audit_20261208/checkout/tools/run.py", line 37, in main
+    subprocess.run([launcher,'-np','8',str(binary),*arguments],cwd=ROOT,env=env,check=True)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['<workspace>/output/github15_audit_20261208/mpi_launcher.py', '-np', '8', '<workspace>/output/github15_audit_20261208/checkout/build/UCP-DTGP_t1000000']' returned non-zero exit status 9.

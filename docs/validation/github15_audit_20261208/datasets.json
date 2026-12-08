@@ -1,0 +1,33 @@
+[
+  {
+    "file": "datamatrix_1000",
+    "sha256": "c1e0cb07395d44dabc3bedcfdfb927f176302d4a182942ca0d67d26451f60ef1",
+    "size": 253535,
+    "validated_after_runtime": true
+  },
+  {
+    "file": "datamatrix_10000",
+    "sha256": "ec76c4e862726f840eb44d17b6b6d01e21134a74384168907f1197161e237aba",
+    "size": 7433142,
+    "validated_after_runtime": true
+  },
+  {
+    "file": "datamatrix_100000",
+    "sha256": "64a660f7fab4413be0ecb14325addb629fdd7c70c155abe6e5170d8f1ba69c4c",
+    "size": 569562537,
+    "validated_after_runtime": true
+  },
+  {
+    "file": "datamatrix_1000000_compact",
+    "sha256": "e8a93f0bb4c1a72d0e1460b495e9c27a6dcf85ed790b5f9c8f28d75bc8cdad37",
+    "size": 272120027,
+    "validated_after_runtime": true
+  },
+  {
+    "file": "Power_Consumption.txt",
+    "sha256": "f88fff0280945b33e18c1cafa219d10223a71efa8591481e8ef5bcc35a2addbf",
+    "size": 135,
+    "original_and_published_byte_identical": true,
+    "validated_after_runtime": true
+  }
+]

@@ -1,0 +1,1402 @@
+[
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 735776,
+        "sha256": "8f4714147cd46a30cb6a4aaa4275551237d7734ef332283fdd83cb9028c29c95"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 594344,
+        "sha256": "b9d489fea520236bd538746f792cf1dbc726edf83bbfcbf78233b63836c46386"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 735776,
+        "sha256": "756d1cf9fb42991a221625b55280f1f83715dd264176edefff3c69156c3237eb"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 594344,
+        "sha256": "b9d489fea520236bd538746f792cf1dbc726edf83bbfcbf78233b63836c46386"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 735776,
+        "sha256": "fff4a2252d8372005b5219854a20a693554792217f1cd4a8e921afa8eff0636b"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 594344,
+        "sha256": "b9d489fea520236bd538746f792cf1dbc726edf83bbfcbf78233b63836c46386"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 735776,
+        "sha256": "0846208846ed646de57ef6c891ae938105b3ac025ab2bb35ee3e456220b2a450"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 594344,
+        "sha256": "b9d489fea520236bd538746f792cf1dbc726edf83bbfcbf78233b63836c46386"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/MadDE/main.cpp",
+        "tokens": 721155,
+        "sha256": "6010cc4dce0b6f9f0a829d3f3ae40b3e42c45f06f610e02f43185f3b2a056d0e"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/MadDE/main.cpp",
+        "tokens": 721155,
+        "sha256": "469ab8a7c6d43719a90639312cb7e61bc003cb62726140fd424c4cfdd9c51a63"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/MadDE/main.cpp",
+        "tokens": 721155,
+        "sha256": "f912b1d0ddc7c605329cf0f9eb6df7512dff951fb9e745b530406a35b3acc3e9"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/MadDE/main.cpp",
+        "tokens": 721155,
+        "sha256": "e6b4a282264c7deefd94c8cf7efca9054a9fbe70061035c4c4385a4cb19ef239"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/QPHH/main.cpp",
+        "tokens": 720450,
+        "sha256": "605ff6c047e28303ebe31b995c52ce3631725e40716c8e8bd1561f4062ddacaa"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/QPHH/main.cpp",
+        "tokens": 720450,
+        "sha256": "db3051c01fcda58192692ab8c898325d76d3295db2a184c664ae9467986080c3"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/QPHH/main.cpp",
+        "tokens": 720450,
+        "sha256": "1c3010722448d2ac31ed2380c7dfcc879bca98d0fa16075fddec5091ba0e184c"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/QPHH/main.cpp",
+        "tokens": 720450,
+        "sha256": "b375fa652857799659508d2c31c5d7635d784eac8cd6c0b15c85082500b21537"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/FCA-G/main.cpp",
+        "tokens": 726047,
+        "sha256": "4fa5441f42c82133bcbd407ac329192a9e438dcef1ad904199f0bb430bd5ca63"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/FCA-G/main.cpp",
+        "tokens": 726047,
+        "sha256": "8229f474219739a143e2148df55dd2fc71caa67493fc0dd0da180832e74b6b28"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/FCA-G/main.cpp",
+        "tokens": 726047,
+        "sha256": "3d3b67f3b5749af96ca1e01e34a7f90587c8cc9940f74393bf2aad815c15f5ab"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/FCA-G/main.cpp",
+        "tokens": 726047,
+        "sha256": "cc6e2577d3e4292d869ab39befbfd3a967604cea4d414b7aa69c73c3905d3254"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/SoEA-BBRL/main.cpp",
+        "tokens": 724894,
+        "sha256": "54db281730e804a2b9c1576ed1cab9cb96577ea0ed31cd1c2823a69bd0c2f1c2"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "comparators/SoEA-BBRL/Problems.cpp",
+        "tokens": 518227,
+        "sha256": "abf34c2f29921e88f3d4de2ae8673a15c92f4712cfd1091eb8c3eaf42dd05153"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/SoEA-BBRL/main.cpp",
+        "tokens": 724894,
+        "sha256": "090ac199cb07937c43154773a2d7de6ba1d2628478a980f9911b90153392a2ff"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "comparators/SoEA-BBRL/Problems.cpp",
+        "tokens": 518227,
+        "sha256": "abf34c2f29921e88f3d4de2ae8673a15c92f4712cfd1091eb8c3eaf42dd05153"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/SoEA-BBRL/main.cpp",
+        "tokens": 724894,
+        "sha256": "0b2b315ed554e4a1aa0ce897063296480100129571e7912b72a8ae618295b5c1"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "comparators/SoEA-BBRL/Problems.cpp",
+        "tokens": 518227,
+        "sha256": "abf34c2f29921e88f3d4de2ae8673a15c92f4712cfd1091eb8c3eaf42dd05153"
+      }
+    ]
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/SoEA-BBRL/main.cpp",
+        "tokens": 724894,
+        "sha256": "cdeebe10f3c013559eb92f755b5f67171ae1be568710065b21d16e3c6a48ce01"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "comparators/SoEA-BBRL/Problems.cpp",
+        "tokens": 518227,
+        "sha256": "abf34c2f29921e88f3d4de2ae8673a15c92f4712cfd1091eb8c3eaf42dd05153"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/HGA/main.cpp",
+        "tokens": 728539,
+        "sha256": "46bac8feaaedba8505df98dcff1bec3612dc02955e7fd26347089e98f35ae201"
+      },
+      {
+        "unit": "comparators/HGA/ced_problem.cpp",
+        "tokens": 594931,
+        "sha256": "607623505ef70c79551b6c1c004e77d78074bc2a7f2900088c6a5ef819f25799"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/HGA/main.cpp",
+        "tokens": 728539,
+        "sha256": "50a870f268e2283aba5867ad132f3fbe7d2b2213f58e38dcb337a73e6b136764"
+      },
+      {
+        "unit": "comparators/HGA/ced_problem.cpp",
+        "tokens": 594931,
+        "sha256": "607623505ef70c79551b6c1c004e77d78074bc2a7f2900088c6a5ef819f25799"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/HGA/main.cpp",
+        "tokens": 728539,
+        "sha256": "64ff7458983d72981e767c36e6b04ef6c9cc796bb626cc6bd505b2173d750415"
+      },
+      {
+        "unit": "comparators/HGA/ced_problem.cpp",
+        "tokens": 594931,
+        "sha256": "607623505ef70c79551b6c1c004e77d78074bc2a7f2900088c6a5ef819f25799"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "HGA",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/HGA/main.cpp",
+        "tokens": 728539,
+        "sha256": "d63c3cd8f188972c44b526e410b13fff76f967fce8cc51847b8ed8125d4009a4"
+      },
+      {
+        "unit": "comparators/HGA/ced_problem.cpp",
+        "tokens": 594931,
+        "sha256": "607623505ef70c79551b6c1c004e77d78074bc2a7f2900088c6a5ef819f25799"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/BP-CDE/main.cpp",
+        "tokens": 726950,
+        "sha256": "846efce49cfa41ea508616e54eb9fcabdbae5d6298dbfd1e783bff81b7dd8290"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/BP-CDE/main.cpp",
+        "tokens": 726950,
+        "sha256": "764bf133cb78f3eb8c7d2d441ad158cf8a6b282f36be4feb8b5dbbcd462f09b9"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/BP-CDE/main.cpp",
+        "tokens": 726950,
+        "sha256": "96bdb61fa02bd2b145857bc942ba3be71b9c53fac2e64a96b6c8712093574108"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/BP-CDE/main.cpp",
+        "tokens": 726950,
+        "sha256": "98f5829f2ba0703056d20a25b2e516851bc46b931b01713e47d64331b5df383e"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/AMTSA/main.cpp",
+        "tokens": 722061,
+        "sha256": "492d9dad0df565df04245cbc868712dc8cd2947cb4ee93e2bcccd38f33c5d1a3"
+      },
+      {
+        "unit": "comparators/AMTSA/ced_problem.cpp",
+        "tokens": 594982,
+        "sha256": "3f3a50c4ecb7d540c5e9835c6d9dd88bef88541c889c93b182f1132e63fca0cb"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/AMTSA/main.cpp",
+        "tokens": 722061,
+        "sha256": "fd9a463180dfa31fbdaae78fa259de2a50e6a49b5c410c25c1e143b1bf568081"
+      },
+      {
+        "unit": "comparators/AMTSA/ced_problem.cpp",
+        "tokens": 594982,
+        "sha256": "3f3a50c4ecb7d540c5e9835c6d9dd88bef88541c889c93b182f1132e63fca0cb"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/AMTSA/main.cpp",
+        "tokens": 722061,
+        "sha256": "9ce57324af2bc201474ace1fb55cbe4e34688c415cb6941298632f03d97dbcb7"
+      },
+      {
+        "unit": "comparators/AMTSA/ced_problem.cpp",
+        "tokens": 594982,
+        "sha256": "3f3a50c4ecb7d540c5e9835c6d9dd88bef88541c889c93b182f1132e63fca0cb"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/AMTSA/main.cpp",
+        "tokens": 722061,
+        "sha256": "01efe56c2fbe72d4979b6f0588c0e078b7aecf7473e630ce5a229b28b274dfd8"
+      },
+      {
+        "unit": "comparators/AMTSA/ced_problem.cpp",
+        "tokens": 594982,
+        "sha256": "3f3a50c4ecb7d540c5e9835c6d9dd88bef88541c889c93b182f1132e63fca0cb"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/NL-SHADE/main.cpp",
+        "tokens": 767634,
+        "sha256": "1de57b720a2759506f60ca29ae843e602203e4f6c7e04d184d00301b927ace92"
+      },
+      {
+        "unit": "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+        "tokens": 658428,
+        "sha256": "0689020d892a91cb24cb69d49499eccbd36b26a249302c64d6d3bc5c2ac75e89"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Multimethod.cpp",
+        "tokens": 678677,
+        "sha256": "bd959d7da8d941030168a665cdd6399accf1b34b6603294f431673214d78b603"
+      },
+      {
+        "unit": "comparators/NL-SHADE/MultimethodMeme.cpp",
+        "tokens": 666961,
+        "sha256": "ccede26d17134f456c6bd815de60a34500be512f205f2a40157f5ec96b5a0d5a"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Problems.cpp",
+        "tokens": 518244,
+        "sha256": "58c4d09c6350bc4081f2fb4990f6ed8db97f2aa563047090f5a1f7ceb8f7a248"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/NL-SHADE/main.cpp",
+        "tokens": 767634,
+        "sha256": "3b3ef7b5354b652fd6a76b86f850d85b6b7b2d065db0c39bcce9ac01183f4bdc"
+      },
+      {
+        "unit": "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+        "tokens": 658428,
+        "sha256": "0689020d892a91cb24cb69d49499eccbd36b26a249302c64d6d3bc5c2ac75e89"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Multimethod.cpp",
+        "tokens": 678677,
+        "sha256": "7f10f1f857d42fc2f59d4f3016412fcf067a9e8ef53a8768ccf36b989c2fffe5"
+      },
+      {
+        "unit": "comparators/NL-SHADE/MultimethodMeme.cpp",
+        "tokens": 666961,
+        "sha256": "ab086030f6e9c6cf20934cdb75250a079b4842fa2831659e4253ada2f73042f6"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Problems.cpp",
+        "tokens": 518244,
+        "sha256": "58c4d09c6350bc4081f2fb4990f6ed8db97f2aa563047090f5a1f7ceb8f7a248"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/NL-SHADE/main.cpp",
+        "tokens": 767634,
+        "sha256": "89f1212ccefc701b45733d1228a438edd4bf70cd40aea320d24f2c1f728590da"
+      },
+      {
+        "unit": "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+        "tokens": 658428,
+        "sha256": "0689020d892a91cb24cb69d49499eccbd36b26a249302c64d6d3bc5c2ac75e89"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Multimethod.cpp",
+        "tokens": 678677,
+        "sha256": "9a535542fd938ac447619a897d30e3a1b6bc6ab73a42ad318faf0a45886c7295"
+      },
+      {
+        "unit": "comparators/NL-SHADE/MultimethodMeme.cpp",
+        "tokens": 666961,
+        "sha256": "ab086030f6e9c6cf20934cdb75250a079b4842fa2831659e4253ada2f73042f6"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Problems.cpp",
+        "tokens": 518244,
+        "sha256": "58c4d09c6350bc4081f2fb4990f6ed8db97f2aa563047090f5a1f7ceb8f7a248"
+      }
+    ]
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/NL-SHADE/main.cpp",
+        "tokens": 767583,
+        "sha256": "d10de52c7191f38681e0b20f448d87e9a1ec94f582ccd220c3cfad9221c62f12"
+      },
+      {
+        "unit": "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+        "tokens": 658428,
+        "sha256": "0689020d892a91cb24cb69d49499eccbd36b26a249302c64d6d3bc5c2ac75e89"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Multimethod.cpp",
+        "tokens": 678677,
+        "sha256": "b54000396dccc3b470560fcb49ae0b10341ac928abb095f5d4820d9e69709ca7"
+      },
+      {
+        "unit": "comparators/NL-SHADE/MultimethodMeme.cpp",
+        "tokens": 666961,
+        "sha256": "ab086030f6e9c6cf20934cdb75250a079b4842fa2831659e4253ada2f73042f6"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Problems.cpp",
+        "tokens": 518244,
+        "sha256": "58c4d09c6350bc4081f2fb4990f6ed8db97f2aa563047090f5a1f7ceb8f7a248"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/SLPSO-ARS/main.cpp",
+        "tokens": 772241,
+        "sha256": "e8a8af2dd9c21413b26830dd08825ea60cba52bfa69a46e903dc02c09570881f"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+        "tokens": 759055,
+        "sha256": "f3d03b8ec14979531ad653464560c3bc3babb9b48baa2c123b28d421456aa6b6"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Multimethod.cpp",
+        "tokens": 785925,
+        "sha256": "82171f6c787f956fd361ca3c346097c7be4f751ed8b1bedb8bcd600d6d75c871"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+        "tokens": 666949,
+        "sha256": "98c7ed9d3d3b1e8c6df2b4d6ecbd6373eefc2e4a09d556d0696634500c11fcd0"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Problems.cpp",
+        "tokens": 723370,
+        "sha256": "6a81a7533bfc9d840a2a294d666dc0b49dd9f3f45e0035961a5670265b7c80bc"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/SLPSO-ARS/main.cpp",
+        "tokens": 772241,
+        "sha256": "02faac208f77ab7d80b4f089634650f72630e407faa5615b0fc9ef0421dffd54"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+        "tokens": 759055,
+        "sha256": "f3d03b8ec14979531ad653464560c3bc3babb9b48baa2c123b28d421456aa6b6"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Multimethod.cpp",
+        "tokens": 785925,
+        "sha256": "2f29939b2bede712c2b63c4ca468f42298466f9b30aa71bd071cc59c8dee2c7e"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+        "tokens": 666949,
+        "sha256": "d90980bbbbc67d561b18ac7e3b274c3b23d812f495bbbbf490a95e8e68507193"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Problems.cpp",
+        "tokens": 723370,
+        "sha256": "6a81a7533bfc9d840a2a294d666dc0b49dd9f3f45e0035961a5670265b7c80bc"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/SLPSO-ARS/main.cpp",
+        "tokens": 772241,
+        "sha256": "39b1d320f255054f00482164990b2fc0671e0016f24e6b62e97aad7233b7ab80"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+        "tokens": 759055,
+        "sha256": "f3d03b8ec14979531ad653464560c3bc3babb9b48baa2c123b28d421456aa6b6"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Multimethod.cpp",
+        "tokens": 785925,
+        "sha256": "4f6e0ed1d6af73b5ff38796af7934b55a8b72940ab8c1498abc8dbe70a44d915"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+        "tokens": 666949,
+        "sha256": "d90980bbbbc67d561b18ac7e3b274c3b23d812f495bbbbf490a95e8e68507193"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Problems.cpp",
+        "tokens": 723370,
+        "sha256": "6a81a7533bfc9d840a2a294d666dc0b49dd9f3f45e0035961a5670265b7c80bc"
+      }
+    ]
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/SLPSO-ARS/main.cpp",
+        "tokens": 772190,
+        "sha256": "10ab774099cc76c2fea3b93cd2d1aea227e337e7d2759e2bd2cf0107adb5f91e"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+        "tokens": 759055,
+        "sha256": "f3d03b8ec14979531ad653464560c3bc3babb9b48baa2c123b28d421456aa6b6"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Multimethod.cpp",
+        "tokens": 785925,
+        "sha256": "ff325f67801230505443a41402a12d042ae104db2ee315a8cafae11d4ebc27ab"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+        "tokens": 666949,
+        "sha256": "d90980bbbbc67d561b18ac7e3b274c3b23d812f495bbbbf490a95e8e68507193"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Problems.cpp",
+        "tokens": 723370,
+        "sha256": "6a81a7533bfc9d840a2a294d666dc0b49dd9f3f45e0035961a5670265b7c80bc"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/MetaDE/main.cpp",
+        "tokens": 726052,
+        "sha256": "ba26bc471e4114bd0db885c6357c72b80091414cf61ab0079a6627e5a3fbc18f"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/MetaDE/main.cpp",
+        "tokens": 726052,
+        "sha256": "0bd243c3fec7ab8dc306a4184da6e2028d7aed01220ac429cb89278ef99413d9"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/MetaDE/main.cpp",
+        "tokens": 726052,
+        "sha256": "1c57f42274a0017cb770f4ca45b2222165196d6abffa05a0a4da3070bb6f282a"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/MetaDE/main.cpp",
+        "tokens": 726052,
+        "sha256": "01e72184c1491ffeec9dc64371da3f1ff272494309950c4891ea782df8b8202c"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 594896,
+        "sha256": "14128f2990443cd433837cfb46c10aad83940d1c6b346ffb82450b24d0696e36"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 518218,
+        "sha256": "c0dbdc6be2a43b0aff36af5b48754b31093f5f5c7d9812cd6fa10113d092f79f"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 740498,
+        "sha256": "50c08009e47c38e7aad8b58c0300bf34d870f31f38f1f917acb04bba72ae9e3c"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 594476,
+        "sha256": "aa0a65ec4fe2f05b7617499bac68a322985df85f479d69c6ac3df678759f295e"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 518697,
+        "sha256": "d8b2dc11f5b287b2c5a79047d0987e3f132a93b3696d38834a1da4875f022235"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 740498,
+        "sha256": "13db97b412e3dac1ef13580ef58d3c930e3722bdf546893cd0d59ae6064fe70e"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 594476,
+        "sha256": "aa0a65ec4fe2f05b7617499bac68a322985df85f479d69c6ac3df678759f295e"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 518697,
+        "sha256": "d8b2dc11f5b287b2c5a79047d0987e3f132a93b3696d38834a1da4875f022235"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 740498,
+        "sha256": "bbd6e1e8d428f6300af85a0d2c04369f2d054d43e00f87411d2b31a0f31dabfe"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 594476,
+        "sha256": "aa0a65ec4fe2f05b7617499bac68a322985df85f479d69c6ac3df678759f295e"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 518697,
+        "sha256": "d8b2dc11f5b287b2c5a79047d0987e3f132a93b3696d38834a1da4875f022235"
+      }
+    ]
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 740498,
+        "sha256": "b907c2cc6a21fc95b0e347dd803f0ba9eacdbe2de5d088d01fda288e6c9204d3"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 594476,
+        "sha256": "aa0a65ec4fe2f05b7617499bac68a322985df85f479d69c6ac3df678759f295e"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 518697,
+        "sha256": "d8b2dc11f5b287b2c5a79047d0987e3f132a93b3696d38834a1da4875f022235"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 740498,
+        "sha256": "6a2f0d4c0de342bcf7ec81468d6df3f63490ab0cd349a20e910532c95d044656"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 594476,
+        "sha256": "aa0a65ec4fe2f05b7617499bac68a322985df85f479d69c6ac3df678759f295e"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 518697,
+        "sha256": "d8b2dc11f5b287b2c5a79047d0987e3f132a93b3696d38834a1da4875f022235"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 740498,
+        "sha256": "72c60215dd50653795d7a46fcc788911163e84619286df90c70a1dc6e6b49fc9"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 594476,
+        "sha256": "aa0a65ec4fe2f05b7617499bac68a322985df85f479d69c6ac3df678759f295e"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 518697,
+        "sha256": "d8b2dc11f5b287b2c5a79047d0987e3f132a93b3696d38834a1da4875f022235"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 740498,
+        "sha256": "ce59864ea82d5a4afd88c5a7de5a965b562e339734b8714b1e78d3592492d9e3"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 594476,
+        "sha256": "aa0a65ec4fe2f05b7617499bac68a322985df85f479d69c6ac3df678759f295e"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 518697,
+        "sha256": "d8b2dc11f5b287b2c5a79047d0987e3f132a93b3696d38834a1da4875f022235"
+      }
+    ]
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 740498,
+        "sha256": "deb7ec4b3849980fff1280d74e11aa96eaf4e97f61f0475f2b64d14f327b5cc6"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 594476,
+        "sha256": "aa0a65ec4fe2f05b7617499bac68a322985df85f479d69c6ac3df678759f295e"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 518697,
+        "sha256": "d8b2dc11f5b287b2c5a79047d0987e3f132a93b3696d38834a1da4875f022235"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 748273,
+        "sha256": "ebfac9b9d327ce840a6e432d94ff29c561ee11b781395c58d724f4b2490af68e"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 594466,
+        "sha256": "93db2f0a79fb308bbffd9612d58b67ce3e0ddbcb44d80cf65c73ae2154af5fa3"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 748273,
+        "sha256": "936d8cccc6f0a6829ed162acf57fdf519321fb521ab711f99b70010d305fd3af"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 594466,
+        "sha256": "93db2f0a79fb308bbffd9612d58b67ce3e0ddbcb44d80cf65c73ae2154af5fa3"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 748273,
+        "sha256": "708cf081f48cd4b074c66d1f1cb17b82115e833a262d18f88dc7071b8489980a"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 594466,
+        "sha256": "93db2f0a79fb308bbffd9612d58b67ce3e0ddbcb44d80cf65c73ae2154af5fa3"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 748273,
+        "sha256": "ec120c823ec11b26a2c3c9f50f9bbc60de036c5d158dd7399c6a06c9a8407135"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 594466,
+        "sha256": "93db2f0a79fb308bbffd9612d58b67ce3e0ddbcb44d80cf65c73ae2154af5fa3"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 748273,
+        "sha256": "1f7b011564cbd8177babf52dcdf5a0dd020e810559f16e97438ed359e0a68c5b"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 594466,
+        "sha256": "93db2f0a79fb308bbffd9612d58b67ce3e0ddbcb44d80cf65c73ae2154af5fa3"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 10000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 748273,
+        "sha256": "3de7b132908ba0d498eb2931f4255cf27667541b5b065bc9475228e26bde49c4"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 594466,
+        "sha256": "93db2f0a79fb308bbffd9612d58b67ce3e0ddbcb44d80cf65c73ae2154af5fa3"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 100000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 748273,
+        "sha256": "e36ec175203cb39a9192ab1fcb0641c8cc51bcf12d415e111d2fcb2dcfde50b7"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 594466,
+        "sha256": "93db2f0a79fb308bbffd9612d58b67ce3e0ddbcb44d80cf65c73ae2154af5fa3"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000000,
+    "status": "identical_Cpp_tokens_with_longest_match_operators",
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 748273,
+        "sha256": "7c59453ee7c5edada80845fdec36b542ec68656a80d9c5f4b7c78bdaa17160d7"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 594466,
+        "sha256": "93db2f0a79fb308bbffd9612d58b67ce3e0ddbcb44d80cf65c73ae2154af5fa3"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 669624,
+        "sha256": "472e5eb4610ab4955d86e46586abf5070d0303795d85ae1244459e8b5ad01fad"
+      }
+    ]
+  }
+]

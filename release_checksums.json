@@ -57,7 +57,7 @@
   },
   "README.md": {
     "type": "file",
-    "sha256": "c843afa3d98258eb0a3a5407c71d6748cd2a794b36acbfac57b7460c2b906e31"
+    "sha256": "aa2618796b00ab940370c2f8dd00b8f20c63511a04a97e83ba92854208dc854c"
   },
   "common/README.md": {
     "type": "file",
@@ -415,6 +415,10 @@
     "type": "file",
     "sha256": "9346b998dbfabce19ce5a6c1f3dfb07cc78bd3e0e3462a9e0a5a36e17b58ed37"
   },
+  "docs/GITHUB_15_AUDIT.md": {
+    "type": "file",
+    "sha256": "fec8ccb1d9182c14da090f05f5af3d00f38ebe59b5b86c3da2ecba962dacb3bc"
+  },
   "docs/MetaDE_LICENSE": {
     "type": "file",
     "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
@@ -425,7 +429,7 @@
   },
   "docs/VALIDATION.md": {
     "type": "file",
-    "sha256": "1837130f8d39002ebeebc4b980d21050fda51d4b2f9d6aa03cf847ad1bf1dacc"
+    "sha256": "efc572f35ac625b882a0bc85cf121ee37574acb4c878342b237e71b461d1b8f2"
   },
   "docs/VERSIONS.md": {
     "type": "file",
@@ -438,6 +442,2158 @@
   "docs/validation/build_matrix.json": {
     "type": "file",
     "sha256": "98e806e9244163a6b4e8e0d587d9eeb4b5646654e6397f1174324c9a8ff65fbc"
+  },
+  "docs/validation/github15_audit_20261208/dataset_setup_pass_1.log": {
+    "type": "file",
+    "sha256": "e7fc919c76c369677b663d4c5d0f0d3796560bb861f69d9507ad2cc3faaedc77"
+  },
+  "docs/validation/github15_audit_20261208/dataset_setup_pass_2.log": {
+    "type": "file",
+    "sha256": "613fc17930125d9af077999ab97787037007e8da69fba99f22d45881db174744"
+  },
+  "docs/validation/github15_audit_20261208/datasets.json": {
+    "type": "file",
+    "sha256": "2892ca38b0e58a0b2426a0120641f18ef214cb540455d36d80bd1574d7fa4a90"
+  },
+  "docs/validation/github15_audit_20261208/downloaded_assets.json": {
+    "type": "file",
+    "sha256": "6c0a043a1a8365d2aa1c8a6055455beb943bbdacdab9dc79ddececd04541ef1e"
+  },
+  "docs/validation/github15_audit_20261208/environment.json": {
+    "type": "file",
+    "sha256": "31b6ce433c8c29e626c9861febac0d28793868f3a3ea716c6f139b0e22b7bfda"
+  },
+  "docs/validation/github15_audit_20261208/github_assets.json": {
+    "type": "file",
+    "sha256": "08d2e482ed59feda9444062f7e966a707c37ef6b708abbf21c3cbf6ea86cf501"
+  },
+  "docs/validation/github15_audit_20261208/historical_flags.json": {
+    "type": "file",
+    "sha256": "cb32643847f191b02d8c3130b15ff16770d523daca122a4abe50b7f31a5a24e9"
+  },
+  "docs/validation/github15_audit_20261208/historical_objectives.json": {
+    "type": "file",
+    "sha256": "a5e67250be2f8e7e8eb24f41c478c0d205ef7e0c712032339dac171a05e839f9"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts.json": {
+    "type": "file",
+    "sha256": "76b3ac09466ea621d1b30e8e288f4e1d5d7f349586e9adc852afa4255a6ca173"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/launcher.log": {
+    "type": "file",
+    "sha256": "c593063d08392eb7694fd07b17eac5d0ef4904042ae0233a2b401dfddcebf751"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "951f177c48a805270a047781b28183d3960135dc95bd2bc451fb50e2b9b46a5c"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-1.stderr.log": {
+    "type": "file",
+    "sha256": "e3cec2482db34dde7cdddc308f432115064361eb9ea11a26bedf0dc650191299"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "a3c1e6d9cbdde8241652f80a6e117d46287d277122c7beb93cc83234592f554b"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-2.stderr.log": {
+    "type": "file",
+    "sha256": "e3cec2482db34dde7cdddc308f432115064361eb9ea11a26bedf0dc650191299"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "150ed47fe49cfc73db50b7d71c4072518319b7175968da4ccd1946fba400cceb"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "bac125dbaa444b4710b4b6b11dac13c3d2438baca37ce2439fd02933cbcc0f80"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "aa44a23ca5216230065d57b913a496510ba092c06b37995394c88432b3a39324"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-5.stderr.log": {
+    "type": "file",
+    "sha256": "e3cec2482db34dde7cdddc308f432115064361eb9ea11a26bedf0dc650191299"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "f82f7ed00208ae0175756b60a518a23f1c240c4443a416792ca68faa230a1be2"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "fe8f0cb077ae52622b2ae5d00e330f7708e3c3ce7795d7e17308e14d295c4558"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_141249_github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "6384304c97fe9afbde24413942d7dd0362e5572a042d920cd9ee4686cce1e05d"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/launcher.log": {
+    "type": "file",
+    "sha256": "c094e8a03871f7e022a9da0e67b8b1fe01ee3c93881020c4c2f5b2bf75b9635d"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "f3cbec631a8f0570c77a2b6187d2264eed41b82f50853ef0102994307579b253"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "a3c1e6d9cbdde8241652f80a6e117d46287d277122c7beb93cc83234592f554b"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/rank-2.stderr.log": {
+    "type": "file",
+    "sha256": "e3cec2482db34dde7cdddc308f432115064361eb9ea11a26bedf0dc650191299"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "150ed47fe49cfc73db50b7d71c4072518319b7175968da4ccd1946fba400cceb"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "bac125dbaa444b4710b4b6b11dac13c3d2438baca37ce2439fd02933cbcc0f80"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "aa44a23ca5216230065d57b913a496510ba092c06b37995394c88432b3a39324"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "f82f7ed00208ae0175756b60a518a23f1c240c4443a416792ca68faa230a1be2"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "fe8f0cb077ae52622b2ae5d00e330f7708e3c3ce7795d7e17308e14d295c4558"
+  },
+  "docs/validation/github15_audit_20261208/interrupted_attempts/runtime_large_20261208_211316_original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "6384304c97fe9afbde24413942d7dd0362e5572a042d920cd9ee4686cce1e05d"
+  },
+  "docs/validation/github15_audit_20261208/lexical_equivalence.json": {
+    "type": "file",
+    "sha256": "f3a05cfa8e05bbef7521d0d83ecffd95c11f9c6f8582da90c0861ffa5e911335"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "f6282521b7a9320060a1f69ef28fff8136a5d53236c64f925c8d040e0c768b1f"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "c00bf4d54f00508c3c68aaf906bd238d60b0febdffc9872bf518ef2821c4a023"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "137c09b06e981051ed77480dfc72154ca9e60f463574075134eb1cd3cc85f81c"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "89599b66fbcf4e0dab325f8c1b3bff0e59ef74800e4e1924577c501379a24dca"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "088d859775638c3597c15c4c37c8e91c9f38802786392305a60284f0078d5323"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "dc7450bcc3e7cbbfc02420351bfa676d575ebca537a8cef04d2d491a18a92dc6"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "6242f39b229ecf862c986a3c154a207bf0472af7e21304ce9256e06c8246de25"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/AMTSA/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "2da233abf2413de780e0f90d93cf5189a36d0a1a0cd0fa240d9db2abdce03daa"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "a6984feccf28b52f5e3ad0569d7aace2af94b808fd6ec3ea8126ea8f4b6fc248"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "2c41c7e42fab661c632ce0f83439bebcfbab73967bd111980f92dd3c947b7b63"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "c68a3e4ca0e092a869a39191d3b8d36d5fbf39d80bd9c31b82b6de01efd42a41"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "400b418b92a54eda61fdc68e9245fd91066394309fe6f41910c6d40df4f693e3"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "08bcf48f05c6bcedd1dc25d582ae8a142737691126f63ef45ac0558ee6dd5fd6"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "78f7797130311118abb9f2e3a17b850288a7e87a24fb0bc12fa212318f07b65a"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "d82cf037e801669ab31c22d41b5eb868ea3486bb031185befac4969ea87ad1f9"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/BP-CDE/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "2f9cf5d6616f877a9849aed7f6ea8d74072c63db4316d66e00b41bc30beb3e36"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "53e2daaf7523aa3d789f078f290cb03db8ea459bc674235ed8b4744c3d49dcba"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "972383b9a0fe9834860ec5d0452a80b9f10921ac6c1e5d201c62b5d0d9f506bb"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "7a6f0dea182a59b8ace818b3f039595052ee7273c0f273e2377c143cd019f98a"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "950e46cf943bd880d9c23e32f2dccf51f75fab933d05456c87aad3ee6f6604bb"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "eb4957e812e349e5646b8175eb71a5a9d892ecaa944a807c4ecbda73bf71cf23"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "c66c8f07c8d8a2be0e5c103f42825102268e0603a091565a8b58ea97a4503abf"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "549e491065373790f56d047a76a06dbc2dec42a8dfaeea02dbf5bd6714138881"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP-AM/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "dac4724f5fd728e16e4de9be28c552ac8338f08af13a18739bbdd74f3fcfdf1c"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "f6ff34987dd06e6f9634e69197d6e7196708e5bd7358d886731ad22406c9b2d4"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "aad733c8ad794bdb380453e61dd64961bd6f6d59edd64bf9e175474d65fcf841"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "63f81d6df275060ba45c8fe4d90cb5d33c69e7bcc59b9acc89c8692867597344"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "e4550b9d3583cfb510721f61285504542c4ebd627ac25b9bd99564f6e0616af6"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "a408182d5a74ab90004acb0c6f13e71d941535e20207f5158a6395be5fccc6a6"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "50aa4833dc30aff5f1b7c7d41040f6f73828f56527b8459ef8997d46ac2c4a74"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "b9313149cadb99faac41dca04805f8aaa7cda44675f8699c84f75eef8ef56f7b"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/DTGP/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "0faef6050fc9b5bcbcdfb85a3a35a777d7da19ad2aa87b8679705904068d5027"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "d74f4ca197cf98d0327bccf050305f44ad459b75d701d241cf406cf691e9658d"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "8aa4c3d4b03cb50f95c0cb70f6cf3ddced0618032f04cd99f127c9a467ed982a"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "1feffb8f076903822af2eb3f370650fde3d6f55ef623a521358e64e99daec766"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "b314abe9ce26bbdb20ad7c75cf4a28cb96b5ebf8f535acceb66eddca0963e42f"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "d8a3837af8b8be93c33ef8fd3ba750a699349128ff7b7ded54ea2e5c9b1443c8"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "a5466642e02b8796f30fae65d060b93895269e7783d55ce7c3a361cdd1403fd4"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "984c370c1afc194be0d91e5756cc3a4b44efc5d94eada773649b2798c37e02a5"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "affee80eb5dd8223689010333194719808837be18e7cd45e5eb4832264338fe5"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "f575e7c17fc072b490ff80d805898d64255c17e412679abdf0c39850204d57ad"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "8aa4c3d4b03cb50f95c0cb70f6cf3ddced0618032f04cd99f127c9a467ed982a"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "1feffb8f076903822af2eb3f370650fde3d6f55ef623a521358e64e99daec766"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "b314abe9ce26bbdb20ad7c75cf4a28cb96b5ebf8f535acceb66eddca0963e42f"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "d8a3837af8b8be93c33ef8fd3ba750a699349128ff7b7ded54ea2e5c9b1443c8"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "a5466642e02b8796f30fae65d060b93895269e7783d55ce7c3a361cdd1403fd4"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "984c370c1afc194be0d91e5756cc3a4b44efc5d94eada773649b2798c37e02a5"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "affee80eb5dd8223689010333194719808837be18e7cd45e5eb4832264338fe5"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "bd686602bb1711a05e3715838bcef66c10f24b6bbcc3cfe28cf77725175d9bac"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "aa8785045916c05d959a91c217d76f6fd1e078468a480ff8174236569cae9295"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "ca9a16078af5948875684153e9a52e620ee1bf64494e6daeb0f09dc784c074c5"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "c7cc363dc491b942250f5e638dcc9637199abd76d4c342c2d2dc23d2ebb712ad"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "0fd6b855c2792ba202bd006920cba402f20b309cf5f83a44049c692d2c81be1a"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "fa638d6f9142dd1f9d75e73deb00cb93383e24714c92258c14e97253f00af54f"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "7f453ca2bb3e0c812ca7f801bca649d8d2b05a0a20fbaa0f6abfe5c07befc033"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "cab4c6e11903ee3428d9eb85da8b93e75f610843de959efd44b1f21746397515"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "33a6cedbe1ce766aa50527dbb32f89a6b1f5b19d17950ea169f3c02bd8a86b09"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "aa8785045916c05d959a91c217d76f6fd1e078468a480ff8174236569cae9295"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "ca9a16078af5948875684153e9a52e620ee1bf64494e6daeb0f09dc784c074c5"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "c7cc363dc491b942250f5e638dcc9637199abd76d4c342c2d2dc23d2ebb712ad"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "0fd6b855c2792ba202bd006920cba402f20b309cf5f83a44049c692d2c81be1a"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "fa638d6f9142dd1f9d75e73deb00cb93383e24714c92258c14e97253f00af54f"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "7f453ca2bb3e0c812ca7f801bca649d8d2b05a0a20fbaa0f6abfe5c07befc033"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/10000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "cab4c6e11903ee3428d9eb85da8b93e75f610843de959efd44b1f21746397515"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "8fefee607868a39999aeb43ea3ee1d786d193992be82c90b3a900f0ad5211224"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "98859770f290eb6e4438183193421fb666ba371c25a7129c272f25a7467e50df"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "82069ba02e11361fab9ec47cf25b5a458354ef2c4daa40f24614611fc0a0113e"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "ab614476ae211db75350ad9e503453c4b5455e2f224ed3245bc7de5269e4488d"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "cda8228a588b2d012bee188503a9e55e4176b8c2e7272428b301fbd1b86fb301"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "408bdf8f71d1694899afb51be497fa2759da13523f884136187aacc6bbb296db"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "00e8468acb3348a3cd35fe3b9d7bb1f7df6a945664b5a1590923edfb3056e125"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "3e7e41a1fc0106217a1d2ace8f082f3dbfa4b4c769298a0ed619c35f829e16ed"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "6c990cf272a08414a59ebc3577f8142d4f39e5abb3a04c5ee6b962ebf3f8ae0b"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "98859770f290eb6e4438183193421fb666ba371c25a7129c272f25a7467e50df"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "82069ba02e11361fab9ec47cf25b5a458354ef2c4daa40f24614611fc0a0113e"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "ab614476ae211db75350ad9e503453c4b5455e2f224ed3245bc7de5269e4488d"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "cda8228a588b2d012bee188503a9e55e4176b8c2e7272428b301fbd1b86fb301"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "408bdf8f71d1694899afb51be497fa2759da13523f884136187aacc6bbb296db"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "00e8468acb3348a3cd35fe3b9d7bb1f7df6a945664b5a1590923edfb3056e125"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/100000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "3e7e41a1fc0106217a1d2ace8f082f3dbfa4b4c769298a0ed619c35f829e16ed"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "ce7929758ac2690f442ffc9990d8415904a67fcb9a96bce4196d501d402650dc"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "95a6805bc11decfd421e8c026aad63f7e273d0590be300569d96eea05d18f77f"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "51110be52501b9b9cb483f63d67edd87338038aa889907a447aa43b51e45fa3d"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "66842d2b2d00605fd668bf6d8ffd1770a00d5363f1213152451699796d12f812"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "f482fa880132f029a8db8ea593eb0cee715b121b0d42d7f61badc80299db3e2c"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "c4173418100abd330df1822b5f55cb08c3b317cda3937b0189d3fba3b350b3a6"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "e53962ffd5b1a9d6d4c189279952ba533d00e888ccefb009b602d9bde97d1b39"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "c13da3f245d761f8a197d8ad42eb81f91c13c78f4d3788fbbdfb8c1646165e34"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "90d41c4d3093c839cb6f051b871fafa2975c06f228b82d6c9251e0e3f7ff0b69"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "95a6805bc11decfd421e8c026aad63f7e273d0590be300569d96eea05d18f77f"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "51110be52501b9b9cb483f63d67edd87338038aa889907a447aa43b51e45fa3d"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "66842d2b2d00605fd668bf6d8ffd1770a00d5363f1213152451699796d12f812"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "f482fa880132f029a8db8ea593eb0cee715b121b0d42d7f61badc80299db3e2c"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "c4173418100abd330df1822b5f55cb08c3b317cda3937b0189d3fba3b350b3a6"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "e53962ffd5b1a9d6d4c189279952ba533d00e888ccefb009b602d9bde97d1b39"
+  },
+  "docs/validation/github15_audit_20261208/logs/FCA-G/1000000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "c13da3f245d761f8a197d8ad42eb81f91c13c78f4d3788fbbdfb8c1646165e34"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "96a26229d1b0eb189e21c9daeb569b9f8a065e85c9af4f44b742b71a024fa719"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "c5522755ea94458a6eeb5eebee5ebd255273d3d1e15555b56d0fa1d06c0e3848"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "2ecc5c4bb631500a7adfb37399eabc24fe038809df484cd75a425ab960a1a2c6"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "558689c1c12ccfb04bab803c3b4884435715e3c7baef44d51515561dada0ee8a"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "a939418fc8f43a41e7e2434a6e20cf3b59c78eaaea60df5a04e87ca0bc86dc05"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "72a4f9e4f9072e9b6ffab1bf16bb9fbd29540b1323bc850dfb224ab0581695dd"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "9aec3f78f570fd2b6bd23d0d759e918e4cf50b1f40ae34e8034796ed2716bbea"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/HGA/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "79bfff423597275dd67dcfaff1534eecc68f2726942188836a0f8d78f89ceac6"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "078837f9a40634b08c50aa47382f678d33702e1f0f06f2f98d557f800cc5d4cf"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "3e7f801c6ca8778fd20cc9f29443979dd502a01e986d0b94b6f5cb6e618a871b"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "1cfb66a57a89812ffd77c101aae3cb2c2153ace9e1b3597dbcc282e1197e435a"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "630a0aac3ff0822dfbf7d8049166c00b36853a0618662b62d037e7e09b7db7bb"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "0430f67c8a58a894ed793aef8d5cdff2519b678a1c3dce89e1400d946be41b1f"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "93b95f68139dba88f1b4ac64629b477f2bf0263c98af5d363253fe6b0cd089a9"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "aa7fde8298f5a6e250cec998709a581a97f0ab7638d5f55dcbf09421a63fe44b"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MadDE/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "1617f5078a1151324dac40e23ee7a015d48f68fcef7c0705ec08d4697192b8a6"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "6112417454bc0e2b8b9b57384b582ed3645fb34855bf3cde5c55918081e860db"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "b0b87f8d35bc1e33e0c9c076d61247ec361a0b86b76e67081787f5a18fbae9a5"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "843fc8dae6b8a3bbda5dc11a8e420cdb1097f28a1af7d81e3a8601231cd50da1"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "0c496b29258178d6ed69ccc89be13e79f976ede045988fc60935ad3dfa3711de"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "2ad512cbfb1a41c950ff43f11191cdec5498ce8e36ddf950e2c850e9fcad35fe"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "2200df75a540cdc289178d61b08d83e48fc58f280dd2a74e4386059eb69a2ab1"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "a1efb6391a71334d0b47e118dcf59ce4c69fb1a50f10ccafebfb4c3ae420fbde"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/MetaDE/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "39d4de564e072a978694e68572bbf3279a53c79c95ba340581b79d1725d450f5"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "202fbbf39f60afc289ed887ea31dcbf005386f54739f56a14232db4db9fce24c"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "29e8fc33496aa6c6315f9e9689088d0fc27f14253fddb99fa26c0bdd4fc2da61"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "05666a140e42d720bf33222f2d8f1019d8b4f598d575b98f9683dabaef376b1e"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "778f761f2f57264189d77828dc7dae1aa4a65dbc433010f72484038eb4b5144b"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "cad056044abc5ce017486d2d3f23be2acbafa8f267a9412e8d43939d80c202a5"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "a09fb503253119b29a6bde5820e121f28d9f0056bbe8ca1839c53351bd7abaa6"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "bea95a3294fc1ce5eb597066d09bbc6f53dc4802d91dc5fb9b1316bf46e9f12f"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "49071b9a6d8b5aa0f70d1d30ac4572f1a826594de82952bda6c9f363f1b7114b"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "09e8a1572fb7bb8d7e240c27667538b0574ce566676a079e248fbae61bf7e457"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "29e8fc33496aa6c6315f9e9689088d0fc27f14253fddb99fa26c0bdd4fc2da61"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "05666a140e42d720bf33222f2d8f1019d8b4f598d575b98f9683dabaef376b1e"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "778f761f2f57264189d77828dc7dae1aa4a65dbc433010f72484038eb4b5144b"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "cad056044abc5ce017486d2d3f23be2acbafa8f267a9412e8d43939d80c202a5"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "a09fb503253119b29a6bde5820e121f28d9f0056bbe8ca1839c53351bd7abaa6"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "bea95a3294fc1ce5eb597066d09bbc6f53dc4802d91dc5fb9b1316bf46e9f12f"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "49071b9a6d8b5aa0f70d1d30ac4572f1a826594de82952bda6c9f363f1b7114b"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "55ea3ee2f59419d69f664295fd1611ed25389ce7c31aae4623fadf8277bb5921"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "172f0f999c4f176a530bf808632ca34469ba08b9521ac367c39bbac2849534fe"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "22148501ea6fdc42465016261d3348d5aace12f66dff82b48165c14ac8c0aa37"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "e045cb970a0d1d6697e9879cb21f8c12e7fcfff00dcd4dbb2a2a04cc3a0c36f6"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "68258e2f4a5556153dab3af385a62cb508050934fb0d6037411245a9a7ff9530"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "cd603b57b51bf69a25adaaa50051fdad40e91038f29a0bb61fda2e89c75e1d84"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "d40bf804f9a42969ec231edfb238c5eeacfe9f81b96cbfa8ca3e29b6d0cb5b27"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "3aa02547f56a3a25ddcb805c20eacd69baf66eb5390ef66e8393d68c61814af0"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "3ea5baadcb75070f02fba0128b93902949ee1be62a3e7f9d543b6614eb2d2053"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "172f0f999c4f176a530bf808632ca34469ba08b9521ac367c39bbac2849534fe"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "22148501ea6fdc42465016261d3348d5aace12f66dff82b48165c14ac8c0aa37"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "e045cb970a0d1d6697e9879cb21f8c12e7fcfff00dcd4dbb2a2a04cc3a0c36f6"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "68258e2f4a5556153dab3af385a62cb508050934fb0d6037411245a9a7ff9530"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "cd603b57b51bf69a25adaaa50051fdad40e91038f29a0bb61fda2e89c75e1d84"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "d40bf804f9a42969ec231edfb238c5eeacfe9f81b96cbfa8ca3e29b6d0cb5b27"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/10000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "3aa02547f56a3a25ddcb805c20eacd69baf66eb5390ef66e8393d68c61814af0"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "cb386716ee5164b012dd47b04cb3441081ac35c54f5726ea879ef55a526e7d81"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "3112d941224ef77241e2b30cddbb519363e64f8b5459ff934a04622703b8dbfd"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "b79a298ae7d1ee5665d3d571623e9cb144bfcc0e09641daa2f8bddbe0fdb8dd2"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "51c153a76c2c0396a780c6e087ad423f3b7fe735a3f8ed94fd8e2b82f3d2aca1"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "4a63b7d79d734207664605e728a7fd80951ea3063697f976b0ce4810f8db75d8"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "05497be5947259df8d95f5784e33519e8385b4bcaeaf0528f3f606688a4e24de"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "c0e8f4b1033d3cfbf27ea4526aebd5522a24aaab32d140a9fccabc6c2e83a62c"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "87055991660bc808458085a514a4f801224e0330bee3efadad8427386efce335"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "b494891b682d39c19f3e95eb03d878c5e6499f6d1c7486dbf6d0712d12da1720"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "3112d941224ef77241e2b30cddbb519363e64f8b5459ff934a04622703b8dbfd"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "b79a298ae7d1ee5665d3d571623e9cb144bfcc0e09641daa2f8bddbe0fdb8dd2"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "51c153a76c2c0396a780c6e087ad423f3b7fe735a3f8ed94fd8e2b82f3d2aca1"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "4a63b7d79d734207664605e728a7fd80951ea3063697f976b0ce4810f8db75d8"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "05497be5947259df8d95f5784e33519e8385b4bcaeaf0528f3f606688a4e24de"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "c0e8f4b1033d3cfbf27ea4526aebd5522a24aaab32d140a9fccabc6c2e83a62c"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/100000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "87055991660bc808458085a514a4f801224e0330bee3efadad8427386efce335"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "32d7d6d565c734d2aca983f34aa871f0b0473a6a007d3bc2a22641bce86f8ba8"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "ba25dcee3e4b4d63482d5277e33afa9db0a1f768a70580ebd3a28d3700e3d0e4"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "1a27c65ce5a035bd0536461db772ed1399485c8eed6f0bedf7d91d65e8de5358"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "462516c00cb927a8282c14ad459e031e3df9a06e9fa232a796bc91d20ce576d3"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "39153d212aeb094114b2229839af52ed55c0ee167f1c504c28b9c0cea76c7ecb"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "f382eb1dbc26196cb9f60143923931f8de571242ca79093d96669d42fe98175d"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "e35adf4003fe96159aeb3b3d57b21d752c3b146e940bb05228f3a367df3c5a82"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "ddfe7d59a47c20bd5da1406086fb085ce1722fd1ec7b65c244a40653cead0ce2"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "4a281d8de74888b0bd1b3b58b4c5c99b8834a94ff72f72b01808b58301e4b0ae"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "ba25dcee3e4b4d63482d5277e33afa9db0a1f768a70580ebd3a28d3700e3d0e4"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "1a27c65ce5a035bd0536461db772ed1399485c8eed6f0bedf7d91d65e8de5358"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "462516c00cb927a8282c14ad459e031e3df9a06e9fa232a796bc91d20ce576d3"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "39153d212aeb094114b2229839af52ed55c0ee167f1c504c28b9c0cea76c7ecb"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "f382eb1dbc26196cb9f60143923931f8de571242ca79093d96669d42fe98175d"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "e35adf4003fe96159aeb3b3d57b21d752c3b146e940bb05228f3a367df3c5a82"
+  },
+  "docs/validation/github15_audit_20261208/logs/NL-SHADE/1000000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "ddfe7d59a47c20bd5da1406086fb085ce1722fd1ec7b65c244a40653cead0ce2"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "71443793c778d8c363eb042738311f3d1bbc7bb0dc1625697266f1bca48a4a36"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "479babac8be1c88f4daac9ce7280457c7585cda092db3e4ced0858ddef967803"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "986ff5951e826bb95d5c4426785a00bd585cf0a85dceead326c77ec82245f25f"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "55461c3d82423c372550fd92e3c1f38e956f15eeb9c66921380056abc6de2244"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "1e314a870172d714f9467eb65e88760fe0708503891ea752378a44003c02429e"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "a2fb77535365e88756896860f5feb246925aca43a00b246bf3453ca49be1b3a7"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "b2de712fede0b7d845357089835ba6eaafcdb3945014b48e4467dc97f126acda"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/QPHH/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "28ed5c4de187509fe5e76ff4a5fa6c820412eed9b69733f5e68b2cb2b60e1595"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "25f6b49428a11fd7ce9c8d1f8564d732de0512cca757b057c13a6bbd8edb0496"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "b4ee7dde3c4e99f1e0184906c33710e3b69e9616c2fb2ddce7cc9d3fc7fbb969"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "cb77b35e2a8ea42961cb5b502420d6de87f3ff0ade723518337a9e6314f6103c"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "ee31c8da124f5b91ad67e6018f211df222755248c69494b77dc0886d9d6713ec"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "088183f73412a26d00646a1309bdc64686e13e0ebc90dc61f78bce14583c2a21"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "a88e883fd0436c5048346dd4db414b5f6a4b5addd7edf16b5025f00e90382e2b"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "e06da69d5b367ad49567cbbc05724958c7eaaae75c7499b6175e54f44da9f09d"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SLPSO-ARS/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "e2a97cd4dfbb7c8744251ed74cae73ac7d5116e47103418b7483dc8c77d8f4db"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "1a7c55138ebe4bae4c7b2fb73c51e7044180c457736fe01595431285dbd645c3"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "7424335f8f4b27a2dea143bda996ffd53c2e72060f76b6b92de616f9bd9dc977"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "41364f65f709d50000f92cecf041f28f6dff064d71f12886321f16a27706ab40"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "3d7ec3ff18eebbb0074717aefe2c7346b470b5eacdc68c18aa0be8d108526db4"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "8cb6802c58c2bb32e2eaa319f2d69f0e1d455f3b4a5e6e99dab66b946a8676a0"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "0036b4b1815f4dcc5099f761908917f8bfbed257e7da04c7bd1ba0f4b63e293f"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "d10957d0da6d8a0c47add5541c67900f3f8f2dc9f05771576c6f9eda5cc6780d"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/SoEA-BBRL/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "3e61752a1dba229e08dcf1d4177cb91e10dce5f8f21cc5d34cc7f0ed133e5984"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "11fe15808e7e31eb8855aa1e2e2533fd6d9e42d79b47c3ba5e8ee391a4148c56"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "be7ff45c1963978cac4b2ad2141b1a82ef6d1bd1a8c90f9413c537ebb29401d2"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "2da29cab2183f50073c449e1820032afc308b703a717137a67578985488a1a02"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "80f71912fa7fe2612b7315b054413908be3c34b760a96ac60f78559792a6c3f5"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "8c6f611f939faa552a0aea639fbe79151d7c2217c96268698f9ae898836fa5d0"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "afe2b4008a455475db3c7d9652438cd037e6098156e021980824c5bc0b53caf4"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "bb167e11f4e736ce8056c92b73560497da0d14448b30a3929232bd44f8a4a032"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "39d4130096d76afdcdf6a0e26f93c4da8539772a8bf7085f06340c138cc9ec55"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "be7ff45c1963978cac4b2ad2141b1a82ef6d1bd1a8c90f9413c537ebb29401d2"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "2da29cab2183f50073c449e1820032afc308b703a717137a67578985488a1a02"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "80f71912fa7fe2612b7315b054413908be3c34b760a96ac60f78559792a6c3f5"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "8c6f611f939faa552a0aea639fbe79151d7c2217c96268698f9ae898836fa5d0"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "afe2b4008a455475db3c7d9652438cd037e6098156e021980824c5bc0b53caf4"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "bb167e11f4e736ce8056c92b73560497da0d14448b30a3929232bd44f8a4a032"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "535f0942fc6bdc58ce1b5d5a939af9c08b5b9b1c6c5dc5258433624f67fffe02"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "d3c2fd0fad9a4ce9bb6f84786070cb658fe4bfa546838c5555ef04c922331882"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "ce33c103eef57b9bd4ee213f2c455d98ae26c25b18e3e908cacbd8a3fbb5030d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "e99145e6ee857faecba5f4ec24cd18615e42bac2723d8a16812ae6320b667524"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "ad024a5b5f1a7e49b628053e8a0e70c59354eb7768c06fe929f6bbbeab5b1e8a"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "1935f1ffa2d232ef7e314c0fff505c360b04c4a77f5459ab94774a3e7938fa5d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "4dca12cd6f02181bad4dcfb9e26b9bb6ea312cc4648d98d785f1da8daf1f40c5"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "1e113c6ed63c853c06acf7c9d81e44a40666a07b1f0e3fb0185fb2e4f85c0ee1"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "c8ca2bc1adc6488677a62644bc655bb07556685881a08db339fc31261a648fb6"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "d3c2fd0fad9a4ce9bb6f84786070cb658fe4bfa546838c5555ef04c922331882"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "ce33c103eef57b9bd4ee213f2c455d98ae26c25b18e3e908cacbd8a3fbb5030d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "e99145e6ee857faecba5f4ec24cd18615e42bac2723d8a16812ae6320b667524"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "ad024a5b5f1a7e49b628053e8a0e70c59354eb7768c06fe929f6bbbeab5b1e8a"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "1935f1ffa2d232ef7e314c0fff505c360b04c4a77f5459ab94774a3e7938fa5d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "4dca12cd6f02181bad4dcfb9e26b9bb6ea312cc4648d98d785f1da8daf1f40c5"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/10000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "1e113c6ed63c853c06acf7c9d81e44a40666a07b1f0e3fb0185fb2e4f85c0ee1"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "38accc7f4d13bf3b8a39ead467a70776f311f38d2d9649a202529d78dd847de1"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "dfce6d231f8038ff0a6bbd77d350362dec75ac43f2fc42c1e9e31d9036023562"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "1ed353598df67079116e3eed31bb2c596ca91bd9e776887cf422d3dac1cdd69a"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "501bb6ea1fdcfcd2cf7ee88d8b9c0a34caeb666ef0559e221f843daf9562338d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "8b033233e582d0388b0189160bb1f643fe8e278fac78e7026dee0dabeb55220e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "4e661d43e7e30892123a796548b47f458416cb715ee847f31a75ba1d5716c0c2"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "056468c7ceebe36577dc9a3f0861fd205b8f626aea85c8efe8ae15a145d20aca"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "29a7841101e0646d448d15a92eac4c655797919a170b9ee760d254a1113a70ea"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "bbc312afde86d01bfccfc3f1600af8930474669480ab5c16e9bd4e7ffac934e0"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "dfce6d231f8038ff0a6bbd77d350362dec75ac43f2fc42c1e9e31d9036023562"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "1ed353598df67079116e3eed31bb2c596ca91bd9e776887cf422d3dac1cdd69a"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "501bb6ea1fdcfcd2cf7ee88d8b9c0a34caeb666ef0559e221f843daf9562338d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "8b033233e582d0388b0189160bb1f643fe8e278fac78e7026dee0dabeb55220e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "4e661d43e7e30892123a796548b47f458416cb715ee847f31a75ba1d5716c0c2"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "056468c7ceebe36577dc9a3f0861fd205b8f626aea85c8efe8ae15a145d20aca"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/100000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "29a7841101e0646d448d15a92eac4c655797919a170b9ee760d254a1113a70ea"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "91b559cc49287b2765d7ae1c666055da3954bf95a25007b62a760d951cf6c315"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "c05d9eec8b68c605c7ff2537e01383c891eac2dbab885adac3a9bd73e3e35a19"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "165f926c46bba6ac95afdf830dc8bc6f47fc100363eb8e7020601c6b64a9f4c6"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "00f9d04ae7bcf15322bdee8927c328772bf1e8e0ad855bc9db3d236e7bfa11c2"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "a41f9942764ce9c61f73193b8fb02eb2e86a7e1e8f9723056c8fc5e5ea604ab8"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "59a9a23f5f7a94ec16f8cbf792464e4323b9860ea1c2de26b059479f74d36cae"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "ffa02c426554c7eea209219c0cafbee41b0c2821b33f311c7946bfcf745e55db"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "7d6194180425c80834c5de1a6e351c8c90fca925b1bc193b6ead5c3363f07888"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "cad93c974f8199f2f400425f0279280a4ae08f2068ab06cc1e2efe5d6148d314"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "c05d9eec8b68c605c7ff2537e01383c891eac2dbab885adac3a9bd73e3e35a19"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "165f926c46bba6ac95afdf830dc8bc6f47fc100363eb8e7020601c6b64a9f4c6"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "00f9d04ae7bcf15322bdee8927c328772bf1e8e0ad855bc9db3d236e7bfa11c2"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "a41f9942764ce9c61f73193b8fb02eb2e86a7e1e8f9723056c8fc5e5ea604ab8"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "59a9a23f5f7a94ec16f8cbf792464e4323b9860ea1c2de26b059479f74d36cae"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "ffa02c426554c7eea209219c0cafbee41b0c2821b33f311c7946bfcf745e55db"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DCDTGP/1000000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "7d6194180425c80834c5de1a6e351c8c90fca925b1bc193b6ead5c3363f07888"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "fbc969e14d288aaa27fb1ebc2bfba45c3b3df28b8c0c3ebc9cc0c440b4693f9b"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "57cf5f31394305491908afbd5be89a8129bd98b9307e10cd94c2a22187acfbf1"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "9c17ace1aeb2ef015599e27a74492b6caf3424f59171a963a6f79fdc577dfb19"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "42f93b5d7808ea003cb212ddf4e3ebbc042b46972feb978cd8a20ff1931896f5"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "0f439e2059a1b48bed05d6a64f6bdf8ff4f232c4a52c9ef9dd2a1d4feac0da8e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "9773e9f81807c0a8a0ffd53eff729724fd5b9349e12b2422b5ad45fc0b7bce8b"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "6d65ac3d4f0457f45396fcde5abdbc6d0c5f0c4262f1a23d526e48a925a2f17b"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "87bc76b18d12dde85f9fd3f494d0b86639cd97b98e3c626427a27563f9f16cae"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "57cf5f31394305491908afbd5be89a8129bd98b9307e10cd94c2a22187acfbf1"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "9c17ace1aeb2ef015599e27a74492b6caf3424f59171a963a6f79fdc577dfb19"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "42f93b5d7808ea003cb212ddf4e3ebbc042b46972feb978cd8a20ff1931896f5"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "0f439e2059a1b48bed05d6a64f6bdf8ff4f232c4a52c9ef9dd2a1d4feac0da8e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "9773e9f81807c0a8a0ffd53eff729724fd5b9349e12b2422b5ad45fc0b7bce8b"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "6d65ac3d4f0457f45396fcde5abdbc6d0c5f0c4262f1a23d526e48a925a2f17b"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "e13adf3ff21a4782af2935751eb018e4cc02720ae91d60b407760951db4ab729"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "c8feab3eb1410355afbd7886e2163b6ab2a5273b4575231b131de09c219fbfbc"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "9785f6b7c36d203e50f60da231c5e370f0e56d564cb6707f329efcb125b7864c"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "31eb2eec5843c562f4c266ed6aa2ce0c5bab5900b82bf5207956a8f3051af24d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "86c741b804f8744cf3d408f1e3d4690134c656ab2532f1bf637cddc71e9b0243"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "94f82718dd252cabbcc0e080da060417235bd7699befb8733377f88c14cf04ca"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "58332224d52858c02ed4088a2299893c3c8c759c125dca54ebd01eb4452dbe60"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "37315b2307d597bdd1c457907a4959cb397d9fb61a91c5879b17e464f41eb3d3"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "99c482bca674ffd62c665b47d1677128a92f3792aec012e0f90c5e225cc39fca"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "c8feab3eb1410355afbd7886e2163b6ab2a5273b4575231b131de09c219fbfbc"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "9785f6b7c36d203e50f60da231c5e370f0e56d564cb6707f329efcb125b7864c"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "31eb2eec5843c562f4c266ed6aa2ce0c5bab5900b82bf5207956a8f3051af24d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "86c741b804f8744cf3d408f1e3d4690134c656ab2532f1bf637cddc71e9b0243"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "94f82718dd252cabbcc0e080da060417235bd7699befb8733377f88c14cf04ca"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "58332224d52858c02ed4088a2299893c3c8c759c125dca54ebd01eb4452dbe60"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/10000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "37315b2307d597bdd1c457907a4959cb397d9fb61a91c5879b17e464f41eb3d3"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "1eeee1874c1bf5cdd828044900fc6fb1cab7627d9be4a2d1ac553ef6906a268f"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "a71adbd1a435f358f201693d7521d4813e0af8422d8629ba95b9d3b19d864f2e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "0fff02ca679c476d44de23e489bfe98b08922b1cd5781e00ff3092c0646d3089"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "204c961aad03325a1835691afbb6658249553cc0666e26bb75fab243a519b2c9"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "4594713c35d888dff7b028e850cb5deb63dc676d60a2a1483fcb07e589af62af"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "2ab0e8bc7cca05519c3855cd75d3085b4c262e41775ceb951c3d8e7350c9baf9"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "bf377c8fc08da1fe253af855f766fe267fa1ce9ee29bc30090e4a13b1a3b454f"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "8c33aa26b55e25654182bb0b63709beddc889241c1be1dbe33e7d06d43651003"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "b43b244059d8a6b094da0ffcb27ece48e0858e4c9c833a2561590d4cc84bfdb8"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "a71adbd1a435f358f201693d7521d4813e0af8422d8629ba95b9d3b19d864f2e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "0fff02ca679c476d44de23e489bfe98b08922b1cd5781e00ff3092c0646d3089"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "204c961aad03325a1835691afbb6658249553cc0666e26bb75fab243a519b2c9"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "4594713c35d888dff7b028e850cb5deb63dc676d60a2a1483fcb07e589af62af"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "2ab0e8bc7cca05519c3855cd75d3085b4c262e41775ceb951c3d8e7350c9baf9"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "bf377c8fc08da1fe253af855f766fe267fa1ce9ee29bc30090e4a13b1a3b454f"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/100000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "8c33aa26b55e25654182bb0b63709beddc889241c1be1dbe33e7d06d43651003"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "458cfd9ffeb38f9b9678392d291f80a25275ef06725d3310456465aa16caed9b"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "51ac46e92581465f532fa61a5c1d34d86af3a2305700a2851f94052eb4409eaf"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "212d40d728903615ee771220ddb24b03a30d5abfc22e5394fff5c1d4079237b7"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "1ba4e632c7e2b51400e9a70b5ae26cf7ef0248149fee8abda06093e7765bda9c"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "2490421ce3de283954bba87fbd681f654899cdb689f3597ab79ff70b6697db88"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "a49b539ed501639535ab73bb17b657bc22d3ae7ab5bbc8a5bdcdb472114d435e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "e1350012c847bee97f74bac3a14dd9b164cc268a51a251c8cb04edd483636583"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "36e668756099e87954fc32f65db9f460d0a432dfc8aff760b0bc1ce28324fdeb"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "761781bc82deb26c669f78393bf4d289da1dded74fad14862378eddb2a488c92"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "51ac46e92581465f532fa61a5c1d34d86af3a2305700a2851f94052eb4409eaf"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "212d40d728903615ee771220ddb24b03a30d5abfc22e5394fff5c1d4079237b7"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "1ba4e632c7e2b51400e9a70b5ae26cf7ef0248149fee8abda06093e7765bda9c"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "2490421ce3de283954bba87fbd681f654899cdb689f3597ab79ff70b6697db88"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "a49b539ed501639535ab73bb17b657bc22d3ae7ab5bbc8a5bdcdb472114d435e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "e1350012c847bee97f74bac3a14dd9b164cc268a51a251c8cb04edd483636583"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "36e668756099e87954fc32f65db9f460d0a432dfc8aff760b0bc1ce28324fdeb"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "271dfd917eda338873e62c2cf5dd37cf0c505cc280ff2018b94d31f186e656b1"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "ea45362f17a11793058e1762acb7d29b720142a314a9de3261feb1051f3179d4"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "6a8730d9a03305f6bde0b1949f8497c8b0feb027f974e5452b1ee00a5c5edb7a"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "08be001bca2733f7a96490d99a89b8b136c860772984a80e2fa166f29acf2bef"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "bb2f06b1335196f697f10b61137b04b326dbe679ced10067239d3c248d8f37df"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "72983dff735e04c2233220458b34266d1b3785e65c990dfcefa712ef3c68af3f"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "7ff545c830090e8e2b26a2eb93ab290e8d70f1fb3c3d8e3a8205aa49f0b33ca5"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "112469bb19b98c78445f229bf15cd036756ee3f1f5ac634c33413c1cafe98c0f"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "204a48973f1f88db6c8a7ea4abb113c0b1fbf92e6dfd70823da71ef726374557"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "ea45362f17a11793058e1762acb7d29b720142a314a9de3261feb1051f3179d4"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "6a8730d9a03305f6bde0b1949f8497c8b0feb027f974e5452b1ee00a5c5edb7a"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "08be001bca2733f7a96490d99a89b8b136c860772984a80e2fa166f29acf2bef"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "bb2f06b1335196f697f10b61137b04b326dbe679ced10067239d3c248d8f37df"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "72983dff735e04c2233220458b34266d1b3785e65c990dfcefa712ef3c68af3f"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "7ff545c830090e8e2b26a2eb93ab290e8d70f1fb3c3d8e3a8205aa49f0b33ca5"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/10000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "112469bb19b98c78445f229bf15cd036756ee3f1f5ac634c33413c1cafe98c0f"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "7b26953b3dae7d7a013d606733bc998c9246a3687bfbd9ff8b8f35965e4d0d21"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "47e2ca2063c3115d93b7b26a1bc2a9056ccb5b1f4a77e51267171b4818b7d176"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "0ad6d6297078075e9c9e9699c02cbabe25e17ca8323bf57a5cad444dcfe19376"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "26b05f5c364129360358b261b157c59e41618fed3bd3681d202b4075709907ef"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "6c4b49d353991bac300a631cc40c71683c83da97c332e955db51cdd782a7480c"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "f282de9e31f798ae79a5118e372a321f1027118281f48926b43fafd59fbe9fcd"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "c8134c9b92aa0408070fceb7d2819edcdfd01a65ed02719bb644def81976e0f3"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "7e8a4f6bd1d82b20dbe8c0c58c39181aa709dbae2e9f701f3c9f52432a6a7ec0"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "6ab40437ddf782d060a1c1988686d4ca97fb52ced8cc696a0bb2b028b6440837"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "47e2ca2063c3115d93b7b26a1bc2a9056ccb5b1f4a77e51267171b4818b7d176"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "0ad6d6297078075e9c9e9699c02cbabe25e17ca8323bf57a5cad444dcfe19376"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "26b05f5c364129360358b261b157c59e41618fed3bd3681d202b4075709907ef"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "6c4b49d353991bac300a631cc40c71683c83da97c332e955db51cdd782a7480c"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "f282de9e31f798ae79a5118e372a321f1027118281f48926b43fafd59fbe9fcd"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "c8134c9b92aa0408070fceb7d2819edcdfd01a65ed02719bb644def81976e0f3"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/100000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "7e8a4f6bd1d82b20dbe8c0c58c39181aa709dbae2e9f701f3c9f52432a6a7ec0"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "4e47cb2cd69bb647c1ee4f4dcebcbbea8313ab8b538102fe9258e3504e7bc69c"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "46f6eb06e5ad5d30a761e07dd0f196972097d06f9d1d3edc4635fd8b2d61501e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "423f2f6b69eb6445abb71bdb4ee74157b1c6b74aba8fee43e25408b59413c366"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "b8ee7abb96d807578747677121fa2839a7ff889f1078941f8425cc7010c03f8d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "904bb373baa1db1706aff214633947e87137de7f940a1f72d305110be4a21ccc"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "bee774c0d533d86926737f508a3666b97951a3613e3830c472695d4ab1ae999a"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "31b1e56ae8dacd8bf67ea647a535226f28bf88d2e37773d0139089eeab988a68"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "82551abe518a8636f73f4bd136abbef59234545133c2beec2847837bf21c3784"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "00773788ca4868a9d1f3d4f3fd131f3e367ac2d1b0a35f29e312c853cad84b5d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "46f6eb06e5ad5d30a761e07dd0f196972097d06f9d1d3edc4635fd8b2d61501e"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "423f2f6b69eb6445abb71bdb4ee74157b1c6b74aba8fee43e25408b59413c366"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "b8ee7abb96d807578747677121fa2839a7ff889f1078941f8425cc7010c03f8d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "904bb373baa1db1706aff214633947e87137de7f940a1f72d305110be4a21ccc"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "bee774c0d533d86926737f508a3666b97951a3613e3830c472695d4ab1ae999a"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "31b1e56ae8dacd8bf67ea647a535226f28bf88d2e37773d0139089eeab988a68"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "82551abe518a8636f73f4bd136abbef59234545133c2beec2847837bf21c3784"
+  },
+  "docs/validation/github15_audit_20261208/matrix.json": {
+    "type": "file",
+    "sha256": "dddc022fd5bcd46fa5668ec88141192d7d884edd1542abe65a78251f1f2d898c"
+  },
+  "docs/validation/github15_audit_20261208/memory_retry.json": {
+    "type": "file",
+    "sha256": "007dbe790810543c55d63c7337b6127b5c85294ed3aed4224714df627d86d790"
+  },
+  "docs/validation/github15_audit_20261208/mpi_process_snapshot.json": {
+    "type": "file",
+    "sha256": "7d3d44d4ab1f65716ea15afed1720fe8dfb4660d2d64292d379d8394110a4dc1"
+  },
+  "docs/validation/github15_audit_20261208/protocol.json": {
+    "type": "file",
+    "sha256": "4a7071326b79f71b8fff703308a4099dd7d65a217c26060af0c6dcea99fac4a0"
+  },
+  "docs/validation/github15_audit_20261208/reference_hashes.json": {
+    "type": "file",
+    "sha256": "66d3bc617e1fb5fdfbd26a8fbd7f0e25e0fb34d2c382d6c00c5cc826c0f18097"
+  },
+  "docs/validation/github15_audit_20261208/runtime.json": {
+    "type": "file",
+    "sha256": "4c0a19ad880ba286fbeefec42071685c9b56b32a33c041e5721d2ffffbfed96c"
+  },
+  "docs/validation/github15_audit_20261208/search_timings.csv": {
+    "type": "file",
+    "sha256": "627ef59d0cc03c89e205e24e5cb2749606cc90c7f55acfbc8afbd8c25ed82a96"
+  },
+  "docs/validation/github15_audit_20261208/sleep_audit.json": {
+    "type": "file",
+    "sha256": "6b3a9ac0421c3ce06ba803f25bdb2ad5d46f5165a5127e98bc17157315913e7e"
   },
   "docs/validation/logs/AMTSA/baseline/launcher.log": {
     "type": "file",
@@ -471,22 +2627,6 @@
     "type": "file",
     "sha256": "32b9e3d4a6524478be0b9e7f103a71c388a6b4602a40e346ceffd75d0148bcc7"
   },
-  "docs/validation/logs/DTGP/baseline/launcher.log": {
-    "type": "file",
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  "docs/validation/logs/DTGP/baseline/rank-0.stdout.log": {
-    "type": "file",
-    "sha256": "1fd3f8204c7e79928e1bce9758624e72753c68d276b280f330cc2fa18a601a49"
-  },
-  "docs/validation/logs/DTGP/clean/launcher.log": {
-    "type": "file",
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  "docs/validation/logs/DTGP/clean/rank-0.stdout.log": {
-    "type": "file",
-    "sha256": "c87af4d8506caeba41561c853355b45c48bb594dc403d962647fcb81dbe98f0e"
-  },
   "docs/validation/logs/DTGP-AM/baseline/launcher.log": {
     "type": "file",
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -502,6 +2642,22 @@
   "docs/validation/logs/DTGP-AM/clean/rank-0.stdout.log": {
     "type": "file",
     "sha256": "acb2798bffd539d995cec1f9f1388ddab1958ff158bd48c8aa821d762da4de17"
+  },
+  "docs/validation/logs/DTGP/baseline/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/logs/DTGP/baseline/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "1fd3f8204c7e79928e1bce9758624e72753c68d276b280f330cc2fa18a601a49"
+  },
+  "docs/validation/logs/DTGP/clean/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/logs/DTGP/clean/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "c87af4d8506caeba41561c853355b45c48bb594dc403d962647fcb81dbe98f0e"
   },
   "docs/validation/logs/FCA-G/baseline/launcher.log": {
     "type": "file",

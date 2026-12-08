@@ -1,0 +1,308 @@
+[
+  {
+    "unix": 1796735611.721185,
+    "rank_count": 8,
+    "solver_rss_mib": 5727.96875,
+    "virtual_machine_rss_mib": 528.765625
+  },
+  {
+    "unix": 1796735616.759975,
+    "rank_count": 8,
+    "solver_rss_mib": 5468.515625,
+    "virtual_machine_rss_mib": 781.109375
+  },
+  {
+    "unix": 1796735621.7868218,
+    "rank_count": 8,
+    "solver_rss_mib": 5463.796875,
+    "virtual_machine_rss_mib": 906.625
+  },
+  {
+    "unix": 1796735626.812414,
+    "rank_count": 8,
+    "solver_rss_mib": 4939.515625,
+    "virtual_machine_rss_mib": 1159.5
+  },
+  {
+    "unix": 1796735631.840714,
+    "rank_count": 8,
+    "solver_rss_mib": 4700.78125,
+    "virtual_machine_rss_mib": 1545.984375
+  },
+  {
+    "unix": 1796735636.866873,
+    "rank_count": 8,
+    "solver_rss_mib": 4891.640625,
+    "virtual_machine_rss_mib": 1580.890625
+  },
+  {
+    "unix": 1796735641.906214,
+    "rank_count": 8,
+    "solver_rss_mib": 6068.53125,
+    "virtual_machine_rss_mib": 1562.984375
+  },
+  {
+    "unix": 1796735646.968298,
+    "rank_count": 8,
+    "solver_rss_mib": 6864.984375,
+    "virtual_machine_rss_mib": 1294.78125
+  },
+  {
+    "unix": 1796735652.009583,
+    "rank_count": 8,
+    "solver_rss_mib": 6577.453125,
+    "virtual_machine_rss_mib": 1479.4375
+  },
+  {
+    "unix": 1796735657.047272,
+    "rank_count": 8,
+    "solver_rss_mib": 5787.515625,
+    "virtual_machine_rss_mib": 1367.046875
+  },
+  {
+    "unix": 1796735662.0706718,
+    "rank_count": 8,
+    "solver_rss_mib": 4849.25,
+    "virtual_machine_rss_mib": 1687.984375
+  },
+  {
+    "unix": 1796735667.098347,
+    "rank_count": 8,
+    "solver_rss_mib": 4415.953125,
+    "virtual_machine_rss_mib": 2262.28125
+  },
+  {
+    "unix": 1796735863.435572,
+    "rank_count": 8,
+    "solver_rss_mib": 4200.71875,
+    "virtual_machine_rss_mib": 2679.734375
+  },
+  {
+    "unix": 1796735868.7205582,
+    "rank_count": 8,
+    "solver_rss_mib": 4933.078125,
+    "virtual_machine_rss_mib": 2600.5
+  },
+  {
+    "unix": 1796735873.8868952,
+    "rank_count": 8,
+    "solver_rss_mib": 6376.609375,
+    "virtual_machine_rss_mib": 2408.328125
+  },
+  {
+    "unix": 1796735879.080461,
+    "rank_count": 8,
+    "solver_rss_mib": 6718.671875,
+    "virtual_machine_rss_mib": 2351.8125
+  },
+  {
+    "unix": 1796735884.2284212,
+    "rank_count": 8,
+    "solver_rss_mib": 6771.015625,
+    "virtual_machine_rss_mib": 2141.4375
+  },
+  {
+    "unix": 1796735889.400811,
+    "rank_count": 8,
+    "solver_rss_mib": 7107.21875,
+    "virtual_machine_rss_mib": 1756.453125
+  },
+  {
+    "unix": 1796735894.557552,
+    "rank_count": 8,
+    "solver_rss_mib": 7125.09375,
+    "virtual_machine_rss_mib": 1774.21875
+  },
+  {
+    "unix": 1796735899.662234,
+    "rank_count": 8,
+    "solver_rss_mib": 7135.453125,
+    "virtual_machine_rss_mib": 2045.015625
+  },
+  {
+    "unix": 1796735904.732652,
+    "rank_count": 8,
+    "solver_rss_mib": 7135.734375,
+    "virtual_machine_rss_mib": 2275.203125
+  },
+  {
+    "unix": 1796736817.409628,
+    "rank_count": 8,
+    "solver_rss_mib": 6218.828125,
+    "virtual_machine_rss_mib": 2442.125
+  },
+  {
+    "unix": 1796737864.298761,
+    "rank_count": 8,
+    "solver_rss_mib": 6510.5,
+    "virtual_machine_rss_mib": 2312.265625
+  },
+  {
+    "unix": 1796738851.18244,
+    "rank_count": 8,
+    "solver_rss_mib": 6670.734375,
+    "virtual_machine_rss_mib": 2187.578125
+  },
+  {
+    "unix": 1796738888.053835,
+    "rank_count": 8,
+    "solver_rss_mib": 6627.828125,
+    "virtual_machine_rss_mib": 1848.046875
+  },
+  {
+    "unix": 1796738893.2092001,
+    "rank_count": 8,
+    "solver_rss_mib": 6733.34375,
+    "virtual_machine_rss_mib": 1896.171875
+  },
+  {
+    "unix": 1796738898.476816,
+    "rank_count": 8,
+    "solver_rss_mib": 6828.109375,
+    "virtual_machine_rss_mib": 2039.15625
+  },
+  {
+    "unix": 1796738903.6227388,
+    "rank_count": 8,
+    "solver_rss_mib": 6671.828125,
+    "virtual_machine_rss_mib": 2454.3125
+  },
+  {
+    "unix": 1796738908.6978402,
+    "rank_count": 8,
+    "solver_rss_mib": 6638.703125,
+    "virtual_machine_rss_mib": 2799.375
+  },
+  {
+    "unix": 1796738913.771453,
+    "rank_count": 8,
+    "solver_rss_mib": 6821.25,
+    "virtual_machine_rss_mib": 2859.078125
+  },
+  {
+    "unix": 1796738918.9249458,
+    "rank_count": 8,
+    "solver_rss_mib": 6146.5625,
+    "virtual_machine_rss_mib": 2715.640625
+  },
+  {
+    "unix": 1796738924.014904,
+    "rank_count": 8,
+    "solver_rss_mib": 5889.359375,
+    "virtual_machine_rss_mib": 2582.875
+  },
+  {
+    "unix": 1796738929.1749718,
+    "rank_count": 8,
+    "solver_rss_mib": 6790.078125,
+    "virtual_machine_rss_mib": 1519.09375
+  },
+  {
+    "unix": 1796738934.290368,
+    "rank_count": 8,
+    "solver_rss_mib": 6667.375,
+    "virtual_machine_rss_mib": 1203.9375
+  },
+  {
+    "unix": 1796738945.0095959,
+    "rank_count": 8,
+    "solver_rss_mib": 6582.5,
+    "virtual_machine_rss_mib": 1247.890625
+  },
+  {
+    "unix": 1796738950.1242921,
+    "rank_count": 8,
+    "solver_rss_mib": 6491.46875,
+    "virtual_machine_rss_mib": 1493.84375
+  },
+  {
+    "unix": 1796738955.212041,
+    "rank_count": 8,
+    "solver_rss_mib": 6346.453125,
+    "virtual_machine_rss_mib": 1867.640625
+  },
+  {
+    "unix": 1796738960.404565,
+    "rank_count": 8,
+    "solver_rss_mib": 6100.53125,
+    "virtual_machine_rss_mib": 2616.828125
+  },
+  {
+    "unix": 1796738965.488071,
+    "rank_count": 8,
+    "solver_rss_mib": 5963.96875,
+    "virtual_machine_rss_mib": 3193.625
+  },
+  {
+    "unix": 1796738970.749293,
+    "rank_count": 8,
+    "solver_rss_mib": 6051.03125,
+    "virtual_machine_rss_mib": 3319.234375
+  },
+  {
+    "unix": 1796738975.9196968,
+    "rank_count": 8,
+    "solver_rss_mib": 6932.46875,
+    "virtual_machine_rss_mib": 2532.3125
+  },
+  {
+    "unix": 1796738981.106279,
+    "rank_count": 8,
+    "solver_rss_mib": 7418.65625,
+    "virtual_machine_rss_mib": 1200.765625
+  },
+  {
+    "unix": 1796738986.2344162,
+    "rank_count": 8,
+    "solver_rss_mib": 7391.46875,
+    "virtual_machine_rss_mib": 1243.625
+  },
+  {
+    "unix": 1796739051.948247,
+    "rank_count": 8,
+    "solver_rss_mib": 7091.109375,
+    "virtual_machine_rss_mib": 1385.71875
+  },
+  {
+    "unix": 1796739057.13369,
+    "rank_count": 8,
+    "solver_rss_mib": 6991.8125,
+    "virtual_machine_rss_mib": 1492.890625
+  },
+  {
+    "unix": 1796739062.292804,
+    "rank_count": 8,
+    "solver_rss_mib": 6915.0625,
+    "virtual_machine_rss_mib": 1481.5
+  },
+  {
+    "unix": 1796739067.4099321,
+    "rank_count": 8,
+    "solver_rss_mib": 6889.8125,
+    "virtual_machine_rss_mib": 1610.421875
+  },
+  {
+    "unix": 1796739072.501261,
+    "rank_count": 8,
+    "solver_rss_mib": 6864.09375,
+    "virtual_machine_rss_mib": 2066.71875
+  },
+  {
+    "unix": 1796739077.5682728,
+    "rank_count": 8,
+    "solver_rss_mib": 6868.4375,
+    "virtual_machine_rss_mib": 2364.828125
+  },
+  {
+    "unix": 1796739082.612136,
+    "rank_count": 8,
+    "solver_rss_mib": 5348.21875,
+    "virtual_machine_rss_mib": 2427.828125
+  },
+  {
+    "unix": 1796739087.671146,
+    "rank_count": 0,
+    "solver_rss_mib": 0,
+    "virtual_machine_rss_mib": 2613.78125
+  }
+]

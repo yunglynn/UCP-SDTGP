@@ -1,0 +1,52 @@
+[
+  {
+    "pid": 36075,
+    "parent_pid": 32052,
+    "executable_name": "mpirun"
+  },
+  {
+    "pid": 36076,
+    "parent_pid": 36075,
+    "executable_name": "hydra_pmi_proxy"
+  },
+  {
+    "pid": 36077,
+    "parent_pid": 36076,
+    "executable_name": "DTGP_t100000"
+  },
+  {
+    "pid": 36078,
+    "parent_pid": 36076,
+    "executable_name": "DTGP_t100000"
+  },
+  {
+    "pid": 36079,
+    "parent_pid": 36076,
+    "executable_name": "DTGP_t100000"
+  },
+  {
+    "pid": 36080,
+    "parent_pid": 36076,
+    "executable_name": "DTGP_t100000"
+  },
+  {
+    "pid": 36081,
+    "parent_pid": 36076,
+    "executable_name": "DTGP_t100000"
+  },
+  {
+    "pid": 36082,
+    "parent_pid": 36076,
+    "executable_name": "DTGP_t100000"
+  },
+  {
+    "pid": 36083,
+    "parent_pid": 36076,
+    "executable_name": "DTGP_t100000"
+  },
+  {
+    "pid": 36084,
+    "parent_pid": 36076,
+    "executable_name": "DTGP_t100000"
+  }
+]

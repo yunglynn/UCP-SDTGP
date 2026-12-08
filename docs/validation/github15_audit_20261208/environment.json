@@ -1,0 +1,29 @@
+{
+  "os": "macOS 26.7.3",
+  "architecture": "arm64",
+  "python": "3.9.6 (default, Apr 17 2026, 18:15:52) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "compiler": {
+    "exit_code": 0,
+    "output": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n"
+  },
+  "mpi_wrapper": {
+    "exit_code": 0,
+    "output": "g++ -I<workspace>/.local/mpich/include -L<workspace>/.local/mpich/lib -lmpicxx -lmpi -lpmpi\n"
+  },
+  "mpi_version": {
+    "exit_code": 0,
+    "output": "HYDRA build details:\n    Version:                                 5.0.1\n    Release Date:                            Fri Apr 10 09:45:31 AM CDT 2026\n    CC:                              gcc        \n    Configure options:                       '--disable-option-checking' '--prefix=<workspace>/.local/mpich' '--with-hwloc=embedded' '--disable-fortran' '--disable-dependency-tracking' '--disable-romio' '--cache-file=/dev/null' '--srcdir=.' 'CC=gcc' 'CFLAGS= -fno-common -O2' 'LDFLAGS= -framework Foundation -framework IOKit' 'LIBS= ' 'CPPFLAGS= -DNETMOD_INLINE=__netmod_inline_ofi__ -DPOSIX_EAGER_INLINE=__posix_eager_inline_iqueue__ -I<workspace>/build/mpich-5.0.1/src/mpl/include -I<workspace>/build/mpich-5.0.1/modules/json-c -I<workspace>/build/mpich-5.0.1/modules/hwloc/include -D_REENTRANT -I<workspace>/build/mpich-5.0.1/src/pmi/include -I<workspace>/build/mpich-5.0.1/modules/libfabric/include -I<workspace>/build/mpich-5.0.1/src/mpi/datatype/typerep/yaksa/src/frontend/include'\n    Process Manager:                         pmi\n    Launchers available:                     ssh rsh fork slurm ll lsf sge manual persist\n    Topology libraries available:            hwloc\n    Resource management kernels available:   user slurm ll lsf sge pbs cobalt\n    Demux engines available:                 poll select\n"
+  },
+  "cpu": {
+    "exit_code": 0,
+    "output": "Apple M4\n"
+  },
+  "logical_cpus": {
+    "exit_code": 0,
+    "output": "10\n"
+  },
+  "memory_bytes": {
+    "exit_code": 0,
+    "output": "25769803776\n"
+  }
+}

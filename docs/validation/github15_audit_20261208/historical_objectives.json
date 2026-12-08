@@ -1,0 +1,328 @@
+{
+  "reference_count": 46,
+  "checked_count": 45,
+  "references": [
+    {
+      "method": "UCP-SDTGP",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "28.546960798298194",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-SDTGP_1000_20260616.log"
+    },
+    {
+      "method": "UCP-SDTGP",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "37.757819654066324",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-SDTGP_10000_20260616.log"
+    },
+    {
+      "method": "UCP-SDTGP",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "38.870422783838357",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-SDTGP_100000_20260616.log"
+    },
+    {
+      "method": "UCP-SDTGP",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "40.665786276829778",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-SDTGP_1000000_20260616.log"
+    },
+    {
+      "method": "UCP-DTGP",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "31.16981107959419",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-DTGP_1000_20260616.log"
+    },
+    {
+      "method": "UCP-DTGP",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "39.472996466802456",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-DTGP_10000_20260616.log"
+    },
+    {
+      "method": "UCP-DTGP",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "38.357940066798896",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-DTGP_100000_20260616.log"
+    },
+    {
+      "method": "UCP-DTGP",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "61.29436734956608",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-DTGP_1000000_20260616.log"
+    },
+    {
+      "method": "UCP-DCDTGP",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "71.508471926114922",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-DCDTGP_1000_20260616.log"
+    },
+    {
+      "method": "UCP-DCDTGP",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "97.657415211320114",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-DCDTGP_10000_20260616.log"
+    },
+    {
+      "method": "UCP-DCDTGP",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "86.442010258520781",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-DCDTGP_100000_20260616.log"
+    },
+    {
+      "method": "UCP-DCDTGP",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "98.288212989518939",
+      "evidence": "results/ucp_three_encodings_10seeds_20261128/UCP-DCDTGP_1000000_20260616.log"
+    },
+    {
+      "method": "MadDE",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "144.70828424905943",
+      "evidence": "baselines/madde_four_items_20261128/ten_seed_evidence/raw_results.csv"
+    },
+    {
+      "method": "MadDE",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "147.49628818457498",
+      "evidence": "baselines/madde_four_items_20261128/ten_seed_evidence/raw_results.csv"
+    },
+    {
+      "method": "MadDE",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "155.77284643719705",
+      "evidence": "baselines/madde_four_items_20261128/ten_seed_evidence/raw_results.csv"
+    },
+    {
+      "method": "MadDE",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "168.80244843932303",
+      "evidence": "baselines/madde_four_items_20261128/ten_seed_evidence/raw_results.csv"
+    },
+    {
+      "method": "SoEA-BBRL",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "148.13114545642495",
+      "evidence": "baselines/soea_bbrl_restored_20261128/ten_seed_evidence/raw_metrics.csv"
+    },
+    {
+      "method": "SoEA-BBRL",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "154.39769470322048",
+      "evidence": "baselines/soea_bbrl_restored_20261128/ten_seed_evidence/raw_metrics.csv"
+    },
+    {
+      "method": "SoEA-BBRL",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "156.10208572096246",
+      "evidence": "baselines/soea_bbrl_restored_20261128/ten_seed_evidence/raw_metrics.csv"
+    },
+    {
+      "method": "SoEA-BBRL",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "173.2990001842327",
+      "evidence": "baselines/soea_bbrl_restored_20261128/ten_seed_evidence/raw_metrics.csv"
+    },
+    {
+      "method": "BP-CDE",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "147.19150407454808",
+      "evidence": "baselines/bpcde_no_cma_fourblock_20261128/ten_seed_evidence/raw_metrics.csv"
+    },
+    {
+      "method": "BP-CDE",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "149.019715044343",
+      "evidence": "baselines/bpcde_no_cma_fourblock_20261128/ten_seed_evidence/raw_metrics.csv"
+    },
+    {
+      "method": "BP-CDE",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "156.82966091125746",
+      "evidence": "baselines/bpcde_no_cma_fourblock_20261128/ten_seed_evidence/raw_metrics.csv"
+    },
+    {
+      "method": "BP-CDE",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "171.2088565761933",
+      "evidence": "baselines/bpcde_no_cma_fourblock_20261128/ten_seed_evidence/raw_metrics.csv"
+    },
+    {
+      "method": "AMTSA",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "152.146520119574",
+      "evidence": "baselines/amtsa_ced_bottleneck_20261128/ten_seed_evidence/raw_results.csv"
+    },
+    {
+      "method": "AMTSA",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "153.46029086679303",
+      "evidence": "baselines/amtsa_ced_bottleneck_20261128/ten_seed_evidence/raw_results.csv"
+    },
+    {
+      "method": "AMTSA",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "159.0048720060026",
+      "evidence": "baselines/amtsa_ced_bottleneck_20261128/ten_seed_evidence/raw_results.csv"
+    },
+    {
+      "method": "AMTSA",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "173.49470584880706",
+      "evidence": "baselines/amtsa_ced_bottleneck_20261128/ten_seed_evidence/raw_results.csv"
+    },
+    {
+      "method": "FCA-G",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "137.3133703785518",
+      "evidence": "results/fca_g_context_three_scales_10seed_20261129/decoded_metrics_raw.csv"
+    },
+    {
+      "method": "FCA-G",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "145.3082018671946",
+      "evidence": "results/fca_g_context_three_scales_10seed_20261129/decoded_metrics_raw.csv"
+    },
+    {
+      "method": "FCA-G",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "153.30702341575244",
+      "evidence": "results/fca_g_context_three_scales_10seed_20261129/decoded_metrics_raw.csv"
+    },
+    {
+      "method": "FCA-G",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "168.52052014880215",
+      "evidence": "baselines/fca_g_context_vector_20261129/ten_seed_evidence/million/raw_results.csv"
+    },
+    {
+      "method": "HGA",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "146.23718123509727",
+      "evidence": "results/hga_local_repair_four_scales_10seed_20261129/hga_t1000_seed20260616.log"
+    },
+    {
+      "method": "HGA",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "152.91360072287793",
+      "evidence": "results/hga_local_repair_four_scales_10seed_20261129/hga_t10000_seed20260616.log"
+    },
+    {
+      "method": "HGA",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "155.63933417164893",
+      "evidence": "results/hga_local_repair_four_scales_10seed_20261129/hga_t100000_seed20260616.log"
+    },
+    {
+      "method": "DTGP",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "30.806411251402384",
+      "evidence": "results/dtgp_parallel_direct_baseline_20261127/DTGP_1000_20260616.log"
+    },
+    {
+      "method": "DTGP",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "53.824960612575161",
+      "evidence": "results/dtgp_parallel_direct_baseline_20261127/DTGP_10000_20260616.log"
+    },
+    {
+      "method": "DTGP",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "38.024754464374581",
+      "evidence": "results/dtgp_parallel_direct_baseline_20261127/DTGP_100000_20260616.log"
+    },
+    {
+      "method": "DTGP",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "61.29436734956608",
+      "evidence": "results/dtgp_parallel_direct_baseline_20261127/DTGP_1000000_20260616.log"
+    },
+    {
+      "method": "DTGP-AM",
+      "scale": 1000,
+      "seed": 20260616,
+      "objective": "34.751510057544451",
+      "evidence": "results/dtgp_parallel_direct_baseline_20261127/DTGP-AM_1000_20260616.log"
+    },
+    {
+      "method": "DTGP-AM",
+      "scale": 10000,
+      "seed": 20260616,
+      "objective": "48.36898162807173",
+      "evidence": "results/dtgp_parallel_direct_baseline_20261127/DTGP-AM_10000_20260616.log"
+    },
+    {
+      "method": "DTGP-AM",
+      "scale": 100000,
+      "seed": 20260616,
+      "objective": "49.147276458089827",
+      "evidence": "results/dtgp_parallel_direct_baseline_20261127/DTGP-AM_100000_20260616.log"
+    },
+    {
+      "method": "DTGP-AM",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "61.29436734956608",
+      "evidence": "results/dtgp_parallel_direct_baseline_20261127/DTGP-AM_1000000_20260616.log"
+    },
+    {
+      "method": "NL-SHADE",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "183.77297769913514",
+      "evidence": "results/nlshade_split_rng_20261129/result.json"
+    },
+    {
+      "method": "SLPSO-ARS",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "172.33307031373946",
+      "evidence": "baselines/slpso_ars_restored_20261129/pilot_evidence/manifest.json"
+    },
+    {
+      "method": "MetaDE",
+      "scale": 1000000,
+      "seed": 20260616,
+      "objective": "173.82259950300357",
+      "evidence": "results/metade_substreams400_million_pilot_20261129/run1.log"
+    }
+  ]
+}

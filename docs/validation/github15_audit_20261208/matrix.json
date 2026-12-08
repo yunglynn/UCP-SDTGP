@@ -1,0 +1,4038 @@
+[
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000,
+    "entry": "CED_schedule/UCP-SDTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-SDTGP/../../common/ced/benchmark_config.h",
+      "CED_schedule/UCP-SDTGP/../../common/ced/ucp/Problems.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/input_ranges.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/policy.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/tree/prepared_tree.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/tree/rule_coordinate.h",
+      "CED_schedule/UCP-SDTGP/../../common/mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-SDTGP/../../common/mpi/gp_support.h",
+      "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+      "CED_schedule/UCP-SDTGP/ced_problem.h",
+      "CED_schedule/UCP-SDTGP/main.cpp",
+      "CED_schedule/UCP-SDTGP/search_core.h",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 761516,
+        "sha256": "d533eded40c89aaa6b2901bb4f222ea0c8cc4f76500b28146d2673b1c13f6e4b"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-SDTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-SDTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-SDTGP_t1000"
+    ],
+    "binary_sha256": "66c7596ca583741fb2f0dc55ef6fbacf60c1de8300920e4ef66a90ea347ba0c8"
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 10000,
+    "entry": "CED_schedule/UCP-SDTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-SDTGP/../../common/ced/benchmark_config.h",
+      "CED_schedule/UCP-SDTGP/../../common/ced/ucp/Problems.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/input_ranges.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/policy.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/tree/prepared_tree.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/tree/rule_coordinate.h",
+      "CED_schedule/UCP-SDTGP/../../common/mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-SDTGP/../../common/mpi/gp_support.h",
+      "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+      "CED_schedule/UCP-SDTGP/ced_problem.h",
+      "CED_schedule/UCP-SDTGP/main.cpp",
+      "CED_schedule/UCP-SDTGP/search_core.h",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 761516,
+        "sha256": "0e7fc1e11eac5d85fc44ed20772b887f264ad3c1fc8d11534e68ad37a089f024"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-SDTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-SDTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-SDTGP_t10000"
+    ],
+    "binary_sha256": "8e8ea5e36f94b64621f107c3451a46dbf4e3365ba2180fd9464f0d72f70006a1"
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 100000,
+    "entry": "CED_schedule/UCP-SDTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-SDTGP/../../common/ced/benchmark_config.h",
+      "CED_schedule/UCP-SDTGP/../../common/ced/ucp/Problems.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/input_ranges.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/policy.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/tree/prepared_tree.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/tree/rule_coordinate.h",
+      "CED_schedule/UCP-SDTGP/../../common/mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-SDTGP/../../common/mpi/gp_support.h",
+      "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+      "CED_schedule/UCP-SDTGP/ced_problem.h",
+      "CED_schedule/UCP-SDTGP/main.cpp",
+      "CED_schedule/UCP-SDTGP/search_core.h",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 761516,
+        "sha256": "50a3ec99f87818404fc29b730aa67d649d18cc8ce4cc02e2d4221109935fbf89"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-SDTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-SDTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-SDTGP_t100000"
+    ],
+    "binary_sha256": "5ae1187fe3d14b501600f7818560381e65092d9fe1a3d665cf987d54f8822f47"
+  },
+  {
+    "method": "UCP-SDTGP",
+    "scale": 1000000,
+    "entry": "CED_schedule/UCP-SDTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-SDTGP/../../common/ced/benchmark_config.h",
+      "CED_schedule/UCP-SDTGP/../../common/ced/ucp/Problems.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/input_ranges.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/policy.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/tree/prepared_tree.h",
+      "CED_schedule/UCP-SDTGP/../../common/gp/tree/rule_coordinate.h",
+      "CED_schedule/UCP-SDTGP/../../common/mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-SDTGP/../../common/mpi/gp_support.h",
+      "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+      "CED_schedule/UCP-SDTGP/ced_problem.h",
+      "CED_schedule/UCP-SDTGP/main.cpp",
+      "CED_schedule/UCP-SDTGP/search_core.h",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-SDTGP/main.cpp",
+        "tokens": 761516,
+        "sha256": "dc19038a4fa350b9b9c53d3109c86fc8958f762d2851e52c59b46c288fb078f4"
+      },
+      {
+        "unit": "CED_schedule/UCP-SDTGP/ced_problem.cpp",
+        "tokens": 618129,
+        "sha256": "2001a2247f47880f160fb58b1d6b2ab42e6ad2f978c7a2bf991a6be85966341a"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-SDTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-SDTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-SDTGP_t1000000"
+    ],
+    "binary_sha256": "9e2f7d858a7e6820544a6835e3992df6646e26526d9cec2913396fd834dc60c8"
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000,
+    "entry": "comparators/MadDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/MadDE/../../common/ced/Problems.h",
+      "comparators/MadDE/../../common/ced/benchmark_config.h",
+      "comparators/MadDE/../../common/ced/ced_problem.h",
+      "comparators/MadDE/../../common/mpi/../ced/Problems.h",
+      "comparators/MadDE/../../common/mpi/mpi_support.h",
+      "comparators/MadDE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/MadDE/main.cpp",
+        "tokens": 746322,
+        "sha256": "2cb79dd035f35acc69f2e7df47ff3d52028a4f3575c51f520621190bc170aa10"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/MadDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/MadDE_t1000"
+    ],
+    "binary_sha256": "b9de00530207ab55c649a18063843bbee770a738ca9bc6cb82c32003c37c3048"
+  },
+  {
+    "method": "MadDE",
+    "scale": 10000,
+    "entry": "comparators/MadDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/MadDE/../../common/ced/Problems.h",
+      "comparators/MadDE/../../common/ced/benchmark_config.h",
+      "comparators/MadDE/../../common/ced/ced_problem.h",
+      "comparators/MadDE/../../common/mpi/../ced/Problems.h",
+      "comparators/MadDE/../../common/mpi/mpi_support.h",
+      "comparators/MadDE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/MadDE/main.cpp",
+        "tokens": 746322,
+        "sha256": "3816053578ad1200b55a573762d37ce17aa064d2ca45d9ee67d7f4674606ab4c"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/MadDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/MadDE_t10000"
+    ],
+    "binary_sha256": "ab83058ab1cf9eaa43bb5226ebe13707dbadbf9daa17342cfbbe2a3d7f2d5bee"
+  },
+  {
+    "method": "MadDE",
+    "scale": 100000,
+    "entry": "comparators/MadDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/MadDE/../../common/ced/Problems.h",
+      "comparators/MadDE/../../common/ced/benchmark_config.h",
+      "comparators/MadDE/../../common/ced/ced_problem.h",
+      "comparators/MadDE/../../common/mpi/../ced/Problems.h",
+      "comparators/MadDE/../../common/mpi/mpi_support.h",
+      "comparators/MadDE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/MadDE/main.cpp",
+        "tokens": 746322,
+        "sha256": "5718775dbd6673ac9078eef2c9b3d2bf6723b13ee8f90b8f1e11f599468f3f48"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/MadDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/MadDE_t100000"
+    ],
+    "binary_sha256": "bccc900125a42cc8b49847f2764c81984a91de73ff0e79220235d2c21c588c29"
+  },
+  {
+    "method": "MadDE",
+    "scale": 1000000,
+    "entry": "comparators/MadDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/MadDE/../../common/ced/Problems.h",
+      "comparators/MadDE/../../common/ced/benchmark_config.h",
+      "comparators/MadDE/../../common/ced/ced_problem.h",
+      "comparators/MadDE/../../common/mpi/../ced/Problems.h",
+      "comparators/MadDE/../../common/mpi/mpi_support.h",
+      "comparators/MadDE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/MadDE/main.cpp",
+        "tokens": 746322,
+        "sha256": "160fdbd44306723cf65f0baaf7072f88add32b3af28105ed9de43229945f23ce"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/MadDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/MadDE_t1000000"
+    ],
+    "binary_sha256": "c54aba8d9ff970aada616e8ccc315209a8bd567510d34f27089de07b8f6f5194"
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000,
+    "entry": "comparators/QPHH/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/QPHH/../../common/ced/Problems.h",
+      "comparators/QPHH/../../common/ced/benchmark_config.h",
+      "comparators/QPHH/../../common/ced/ced_problem.h",
+      "comparators/QPHH/../../common/mpi/../ced/Problems.h",
+      "comparators/QPHH/../../common/mpi/mpi_support.h",
+      "comparators/QPHH/main.cpp",
+      "comparators/QPHH/qphh_sequence.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/QPHH/main.cpp",
+        "tokens": 745570,
+        "sha256": "de3e040b14a10d38280b960ad2b59f940bfaa8c62236f651d8d257be1b1f2304"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/QPHH/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/QPHH_t1000"
+    ],
+    "binary_sha256": "b506981d835d6d1818cdf61258d0a48351f1619a6d6d6774b65454728ddddcaa"
+  },
+  {
+    "method": "QPHH",
+    "scale": 10000,
+    "entry": "comparators/QPHH/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/QPHH/../../common/ced/Problems.h",
+      "comparators/QPHH/../../common/ced/benchmark_config.h",
+      "comparators/QPHH/../../common/ced/ced_problem.h",
+      "comparators/QPHH/../../common/mpi/../ced/Problems.h",
+      "comparators/QPHH/../../common/mpi/mpi_support.h",
+      "comparators/QPHH/main.cpp",
+      "comparators/QPHH/qphh_sequence.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/QPHH/main.cpp",
+        "tokens": 745570,
+        "sha256": "b23391ab253dd66fea2b2504285f3f38fd0d0db9c039e665ae59ac4c021499c9"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/QPHH/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/QPHH_t10000"
+    ],
+    "binary_sha256": "7a2d9319a62e00ff69f13b91a1e6cf12ef9e9881d357b234ad57b5c2088d6121"
+  },
+  {
+    "method": "QPHH",
+    "scale": 100000,
+    "entry": "comparators/QPHH/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/QPHH/../../common/ced/Problems.h",
+      "comparators/QPHH/../../common/ced/benchmark_config.h",
+      "comparators/QPHH/../../common/ced/ced_problem.h",
+      "comparators/QPHH/../../common/mpi/../ced/Problems.h",
+      "comparators/QPHH/../../common/mpi/mpi_support.h",
+      "comparators/QPHH/main.cpp",
+      "comparators/QPHH/qphh_sequence.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/QPHH/main.cpp",
+        "tokens": 745570,
+        "sha256": "a523778cddb97726a48112c10cd3e40b4d538e23bd87c90393f84e8a8783a2e6"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/QPHH/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/QPHH_t100000"
+    ],
+    "binary_sha256": "60d949b554bcf55e2f8480e7336025b59c7723b115a2071d98a3d51d304c2182"
+  },
+  {
+    "method": "QPHH",
+    "scale": 1000000,
+    "entry": "comparators/QPHH/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/QPHH/../../common/ced/Problems.h",
+      "comparators/QPHH/../../common/ced/benchmark_config.h",
+      "comparators/QPHH/../../common/ced/ced_problem.h",
+      "comparators/QPHH/../../common/mpi/../ced/Problems.h",
+      "comparators/QPHH/../../common/mpi/mpi_support.h",
+      "comparators/QPHH/main.cpp",
+      "comparators/QPHH/qphh_sequence.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/QPHH/main.cpp",
+        "tokens": 745570,
+        "sha256": "c6cdf2772b58e7c8399c4a6ebfb0776adf2cea76d5882662a10555f38120dc2e"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/QPHH/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/QPHH_t1000000"
+    ],
+    "binary_sha256": "bb5c7fc518ec96a7bb9376f565a13a3099dbc12707c5bf30814182e51e6bfade"
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000,
+    "entry": "comparators/FCA-G/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/FCA-G/../../common/ced/Problems.h",
+      "comparators/FCA-G/../../common/ced/benchmark_config.h",
+      "comparators/FCA-G/../../common/ced/ced_problem.h",
+      "comparators/FCA-G/../../common/mpi/../ced/Problems.h",
+      "comparators/FCA-G/../../common/mpi/mpi_support.h",
+      "comparators/FCA-G/fca_context.h",
+      "comparators/FCA-G/fca_vector_pipeline.h",
+      "comparators/FCA-G/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/FCA-G/main.cpp",
+        "tokens": 751346,
+        "sha256": "e87056fe3514f5eb99c05e25533b2a1d9a651f500ca5e9d50644487d263740f0"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/FCA-G/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/FCA-G_t1000"
+    ],
+    "binary_sha256": "f1de10e413b97c9a2e0922f2f6217fee9f5a3e76f389e320cd4b465f21fdc79d"
+  },
+  {
+    "method": "FCA-G",
+    "scale": 10000,
+    "entry": "comparators/FCA-G/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/FCA-G/../../common/ced/Problems.h",
+      "comparators/FCA-G/../../common/ced/benchmark_config.h",
+      "comparators/FCA-G/../../common/ced/ced_problem.h",
+      "comparators/FCA-G/../../common/mpi/../ced/Problems.h",
+      "comparators/FCA-G/../../common/mpi/mpi_support.h",
+      "comparators/FCA-G/fca_context.h",
+      "comparators/FCA-G/fca_vector_pipeline.h",
+      "comparators/FCA-G/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/FCA-G/main.cpp",
+        "tokens": 751346,
+        "sha256": "6e1b901b016f50a7c206f5281f9f18a80b365b6639b5fd2f8c7c72d591f1f6e4"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/FCA-G/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/FCA-G_t10000"
+    ],
+    "binary_sha256": "a0241502974a56e860df65ed1e5403a66822182c009607eece88f2c4fbe2f628"
+  },
+  {
+    "method": "FCA-G",
+    "scale": 100000,
+    "entry": "comparators/FCA-G/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/FCA-G/../../common/ced/Problems.h",
+      "comparators/FCA-G/../../common/ced/benchmark_config.h",
+      "comparators/FCA-G/../../common/ced/ced_problem.h",
+      "comparators/FCA-G/../../common/mpi/../ced/Problems.h",
+      "comparators/FCA-G/../../common/mpi/mpi_support.h",
+      "comparators/FCA-G/fca_context.h",
+      "comparators/FCA-G/fca_vector_pipeline.h",
+      "comparators/FCA-G/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/FCA-G/main.cpp",
+        "tokens": 751346,
+        "sha256": "ba6eebf9659df10abf68051914ff9adb5f65b9fd602eca7777012b8b23b29afb"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/FCA-G/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/FCA-G_t100000"
+    ],
+    "binary_sha256": "13a8563215cb712c163e19bceb3b947d6cde85c7a1ca41d8aa11978484a811e1"
+  },
+  {
+    "method": "FCA-G",
+    "scale": 1000000,
+    "entry": "comparators/FCA-G/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/FCA-G/../../common/ced/Problems.h",
+      "comparators/FCA-G/../../common/ced/benchmark_config.h",
+      "comparators/FCA-G/../../common/ced/ced_problem.h",
+      "comparators/FCA-G/../../common/mpi/../ced/Problems.h",
+      "comparators/FCA-G/../../common/mpi/mpi_support.h",
+      "comparators/FCA-G/fca_context.h",
+      "comparators/FCA-G/fca_vector_pipeline.h",
+      "comparators/FCA-G/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/FCA-G/main.cpp",
+        "tokens": 751346,
+        "sha256": "9fe0ee29f817b4de8035f9cfe005778790d8e7a4702bd99246fa0dd0fd860a71"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/FCA-G/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/FCA-G_t1000000"
+    ],
+    "binary_sha256": "088c868a1c9d0da4dd862220342ac3da7ea6ec74416f61e6e3f85f463448fd80"
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000,
+    "entry": "comparators/SoEA-BBRL/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/SoEA-BBRL/../../common/ced/Problems.h",
+      "comparators/SoEA-BBRL/../../common/ced/benchmark_config.h",
+      "comparators/SoEA-BBRL/../../common/ced/ced_problem.h",
+      "comparators/SoEA-BBRL/../../common/mpi/../ced/Problems.h",
+      "comparators/SoEA-BBRL/../../common/mpi/mpi_support.h",
+      "comparators/SoEA-BBRL/Problems.cpp",
+      "comparators/SoEA-BBRL/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/SoEA-BBRL/main.cpp",
+        "tokens": 750127,
+        "sha256": "66ff0f747111b33a7c1f866e63e86bd06786a4d37f808952855ac632e9ce166f"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "comparators/SoEA-BBRL/Problems.cpp",
+        "tokens": 539061,
+        "sha256": "0461636ec084fd22229a7d11a4125ce6a6083eda418b8ab49c80f772e3e02735"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SoEA-BBRL/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SoEA-BBRL/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/SoEA-BBRL_t1000"
+    ],
+    "binary_sha256": "0a3fb87093d10fc6a3a373cb8c17d71c3d2172b9cbd151d737a64746fa92595e"
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 10000,
+    "entry": "comparators/SoEA-BBRL/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/SoEA-BBRL/../../common/ced/Problems.h",
+      "comparators/SoEA-BBRL/../../common/ced/benchmark_config.h",
+      "comparators/SoEA-BBRL/../../common/ced/ced_problem.h",
+      "comparators/SoEA-BBRL/../../common/mpi/../ced/Problems.h",
+      "comparators/SoEA-BBRL/../../common/mpi/mpi_support.h",
+      "comparators/SoEA-BBRL/Problems.cpp",
+      "comparators/SoEA-BBRL/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/SoEA-BBRL/main.cpp",
+        "tokens": 750127,
+        "sha256": "4de24375d160cea679fa0746a3004f88cdbd5324522d8be06a410e3ea3761a9a"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "comparators/SoEA-BBRL/Problems.cpp",
+        "tokens": 539061,
+        "sha256": "0461636ec084fd22229a7d11a4125ce6a6083eda418b8ab49c80f772e3e02735"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SoEA-BBRL/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SoEA-BBRL/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/SoEA-BBRL_t10000"
+    ],
+    "binary_sha256": "843b8425b7e6983302bb3ac667ab458271b90f37109c9d41814a273d58ae9c07"
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 100000,
+    "entry": "comparators/SoEA-BBRL/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/SoEA-BBRL/../../common/ced/Problems.h",
+      "comparators/SoEA-BBRL/../../common/ced/benchmark_config.h",
+      "comparators/SoEA-BBRL/../../common/ced/ced_problem.h",
+      "comparators/SoEA-BBRL/../../common/mpi/../ced/Problems.h",
+      "comparators/SoEA-BBRL/../../common/mpi/mpi_support.h",
+      "comparators/SoEA-BBRL/Problems.cpp",
+      "comparators/SoEA-BBRL/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/SoEA-BBRL/main.cpp",
+        "tokens": 750127,
+        "sha256": "6a7b822b62a021e9ecc6035e479ab1967ff8f6d82cf15366033f6df3a7176e7c"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "comparators/SoEA-BBRL/Problems.cpp",
+        "tokens": 539061,
+        "sha256": "0461636ec084fd22229a7d11a4125ce6a6083eda418b8ab49c80f772e3e02735"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SoEA-BBRL/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SoEA-BBRL/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/SoEA-BBRL_t100000"
+    ],
+    "binary_sha256": "99e238288c99d67020f65a9c48047a0c8f9b583ceec3dff13357456d4bd53990"
+  },
+  {
+    "method": "SoEA-BBRL",
+    "scale": 1000000,
+    "entry": "comparators/SoEA-BBRL/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/SoEA-BBRL/../../common/ced/Problems.h",
+      "comparators/SoEA-BBRL/../../common/ced/benchmark_config.h",
+      "comparators/SoEA-BBRL/../../common/ced/ced_problem.h",
+      "comparators/SoEA-BBRL/../../common/mpi/../ced/Problems.h",
+      "comparators/SoEA-BBRL/../../common/mpi/mpi_support.h",
+      "comparators/SoEA-BBRL/Problems.cpp",
+      "comparators/SoEA-BBRL/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/SoEA-BBRL/main.cpp",
+        "tokens": 750127,
+        "sha256": "d07210d2f942606da2164ec27f7921a479c30cefb008da6a72d15bb590a4b935"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "comparators/SoEA-BBRL/Problems.cpp",
+        "tokens": 539061,
+        "sha256": "0461636ec084fd22229a7d11a4125ce6a6083eda418b8ab49c80f772e3e02735"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SoEA-BBRL/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SoEA-BBRL/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/SoEA-BBRL_t1000000"
+    ],
+    "binary_sha256": "6e3243b5d90baa292c48271f15ed8256f8fb8c034a24edd55eaf07f454cb1c88"
+  },
+  {
+    "method": "HGA",
+    "scale": 1000,
+    "entry": "comparators/HGA/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "comparators/HGA/../../common/ced/Problems.h",
+      "comparators/HGA/../../common/ced/benchmark_config.h",
+      "comparators/HGA/../../common/mpi/../ced/Problems.h",
+      "comparators/HGA/../../common/mpi/mpi_support.h",
+      "comparators/HGA/ced_problem.cpp",
+      "comparators/HGA/ced_problem.h",
+      "comparators/HGA/hga_ced_queue_view.h",
+      "comparators/HGA/hga_queues.h",
+      "comparators/HGA/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/HGA/main.cpp",
+        "tokens": 753961,
+        "sha256": "a12d8e88a70614d5d37c257c48624bfa4e8589decf383bd9ec351370a8bb6ca7"
+      },
+      {
+        "unit": "comparators/HGA/ced_problem.cpp",
+        "tokens": 618745,
+        "sha256": "e6b36889013709f3c65930009b54e3b9a233838674c52ad89267a24dcdd7f332"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/HGA/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/HGA/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/HGA_t1000"
+    ],
+    "binary_sha256": "5433ee05f2c0b66cb7104018d1aaee24d1e3b06a53e69938d765c6d50fdeb7b2"
+  },
+  {
+    "method": "HGA",
+    "scale": 10000,
+    "entry": "comparators/HGA/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "comparators/HGA/../../common/ced/Problems.h",
+      "comparators/HGA/../../common/ced/benchmark_config.h",
+      "comparators/HGA/../../common/mpi/../ced/Problems.h",
+      "comparators/HGA/../../common/mpi/mpi_support.h",
+      "comparators/HGA/ced_problem.cpp",
+      "comparators/HGA/ced_problem.h",
+      "comparators/HGA/hga_ced_queue_view.h",
+      "comparators/HGA/hga_queues.h",
+      "comparators/HGA/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/HGA/main.cpp",
+        "tokens": 753961,
+        "sha256": "82fd2d53787982a4f8ebbbb826c44bb369c7bb1b544080681d85e88ed1afad44"
+      },
+      {
+        "unit": "comparators/HGA/ced_problem.cpp",
+        "tokens": 618745,
+        "sha256": "e6b36889013709f3c65930009b54e3b9a233838674c52ad89267a24dcdd7f332"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/HGA/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/HGA/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/HGA_t10000"
+    ],
+    "binary_sha256": "0841ebbdfacecbb88b88d3ce21f4f7ef439be61f27c318482545fba6e4f62610"
+  },
+  {
+    "method": "HGA",
+    "scale": 100000,
+    "entry": "comparators/HGA/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "comparators/HGA/../../common/ced/Problems.h",
+      "comparators/HGA/../../common/ced/benchmark_config.h",
+      "comparators/HGA/../../common/mpi/../ced/Problems.h",
+      "comparators/HGA/../../common/mpi/mpi_support.h",
+      "comparators/HGA/ced_problem.cpp",
+      "comparators/HGA/ced_problem.h",
+      "comparators/HGA/hga_ced_queue_view.h",
+      "comparators/HGA/hga_queues.h",
+      "comparators/HGA/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/HGA/main.cpp",
+        "tokens": 753961,
+        "sha256": "bba96752154afb99d2f61875fabfcecdaf59f7f4572b698c3e85f6142425176b"
+      },
+      {
+        "unit": "comparators/HGA/ced_problem.cpp",
+        "tokens": 618745,
+        "sha256": "e6b36889013709f3c65930009b54e3b9a233838674c52ad89267a24dcdd7f332"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/HGA/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/HGA/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/HGA_t100000"
+    ],
+    "binary_sha256": "b31c4a893c3a2989a84e91ebd1a4bf739e5171e471bbf9a4b6d5f02eb6124a66"
+  },
+  {
+    "method": "HGA",
+    "scale": 1000000,
+    "entry": "comparators/HGA/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "comparators/HGA/../../common/ced/Problems.h",
+      "comparators/HGA/../../common/ced/benchmark_config.h",
+      "comparators/HGA/../../common/mpi/../ced/Problems.h",
+      "comparators/HGA/../../common/mpi/mpi_support.h",
+      "comparators/HGA/ced_problem.cpp",
+      "comparators/HGA/ced_problem.h",
+      "comparators/HGA/hga_ced_queue_view.h",
+      "comparators/HGA/hga_queues.h",
+      "comparators/HGA/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/HGA/main.cpp",
+        "tokens": 753961,
+        "sha256": "d88f2258961e3343201ee52eae404d576b3704303051e4000d17a319a913c972"
+      },
+      {
+        "unit": "comparators/HGA/ced_problem.cpp",
+        "tokens": 618745,
+        "sha256": "e6b36889013709f3c65930009b54e3b9a233838674c52ad89267a24dcdd7f332"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/HGA/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/HGA/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/HGA_t1000000"
+    ],
+    "binary_sha256": "83dc764b25bda0f54aefa4940df3d9e699f2f3ed779199c60ed050826cbeef91"
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000,
+    "entry": "comparators/BP-CDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/BP-CDE/../../common/ced/Problems.h",
+      "comparators/BP-CDE/../../common/ced/benchmark_config.h",
+      "comparators/BP-CDE/../../common/ced/ced_problem.h",
+      "comparators/BP-CDE/../../common/mpi/../ced/Problems.h",
+      "comparators/BP-CDE/../../common/mpi/mpi_support.h",
+      "comparators/BP-CDE/bpcde_mechanisms.h",
+      "comparators/BP-CDE/main.cpp",
+      "comparators/BP-CDE/strict_search_budget.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/BP-CDE/main.cpp",
+        "tokens": 752312,
+        "sha256": "fdf51ce99d0b85f8a82693a5664fe67f96adceaf9619a69d5d3077324df0078f"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/BP-CDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/BP-CDE_t1000"
+    ],
+    "binary_sha256": "23a95296f1c8ec7d585bdf2bca0a64d166cac17fe7b7ded00fd4cf65f5468446"
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 10000,
+    "entry": "comparators/BP-CDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/BP-CDE/../../common/ced/Problems.h",
+      "comparators/BP-CDE/../../common/ced/benchmark_config.h",
+      "comparators/BP-CDE/../../common/ced/ced_problem.h",
+      "comparators/BP-CDE/../../common/mpi/../ced/Problems.h",
+      "comparators/BP-CDE/../../common/mpi/mpi_support.h",
+      "comparators/BP-CDE/bpcde_mechanisms.h",
+      "comparators/BP-CDE/main.cpp",
+      "comparators/BP-CDE/strict_search_budget.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/BP-CDE/main.cpp",
+        "tokens": 752312,
+        "sha256": "78f0d02c732f9c57a2724b7b772977e3db77f1288315327bb029a34e5f833ab2"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/BP-CDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/BP-CDE_t10000"
+    ],
+    "binary_sha256": "710a16be4bc680ccab6bd0ce0a0993201c37ffb50e442903719c6e0006e22083"
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 100000,
+    "entry": "comparators/BP-CDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/BP-CDE/../../common/ced/Problems.h",
+      "comparators/BP-CDE/../../common/ced/benchmark_config.h",
+      "comparators/BP-CDE/../../common/ced/ced_problem.h",
+      "comparators/BP-CDE/../../common/mpi/../ced/Problems.h",
+      "comparators/BP-CDE/../../common/mpi/mpi_support.h",
+      "comparators/BP-CDE/bpcde_mechanisms.h",
+      "comparators/BP-CDE/main.cpp",
+      "comparators/BP-CDE/strict_search_budget.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/BP-CDE/main.cpp",
+        "tokens": 752312,
+        "sha256": "b92315f69044014307677285d30df17b2cf7c7a5a85986a7f9b3392b4c5f7e01"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/BP-CDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/BP-CDE_t100000"
+    ],
+    "binary_sha256": "16378d675c9617125d046492955b1dfcb5511911e9c45cb7c79050c9c28bc39e"
+  },
+  {
+    "method": "BP-CDE",
+    "scale": 1000000,
+    "entry": "comparators/BP-CDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/BP-CDE/../../common/ced/Problems.h",
+      "comparators/BP-CDE/../../common/ced/benchmark_config.h",
+      "comparators/BP-CDE/../../common/ced/ced_problem.h",
+      "comparators/BP-CDE/../../common/mpi/../ced/Problems.h",
+      "comparators/BP-CDE/../../common/mpi/mpi_support.h",
+      "comparators/BP-CDE/bpcde_mechanisms.h",
+      "comparators/BP-CDE/main.cpp",
+      "comparators/BP-CDE/strict_search_budget.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/BP-CDE/main.cpp",
+        "tokens": 752312,
+        "sha256": "3e6f4e1182b16116c23e900f7fb81503a1f6943a9cda6ae79b7537be2681fcc9"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/BP-CDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/BP-CDE_t1000000"
+    ],
+    "binary_sha256": "ea389c91d1fd48430398c7ea708c555c39b7833197f2d3d2c2029c90fc58957f"
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000,
+    "entry": "comparators/AMTSA/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "comparators/AMTSA/../../common/ced/Problems.h",
+      "comparators/AMTSA/../../common/ced/benchmark_config.h",
+      "comparators/AMTSA/../../common/mpi/../ced/Problems.h",
+      "comparators/AMTSA/../../common/mpi/mpi_support.h",
+      "comparators/AMTSA/amtsa_operators.h",
+      "comparators/AMTSA/ced_problem.cpp",
+      "comparators/AMTSA/ced_problem.h",
+      "comparators/AMTSA/main.cpp",
+      "comparators/AMTSA/search_budget.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/AMTSA/main.cpp",
+        "tokens": 747271,
+        "sha256": "66d8b00c0c5adfe6855426094da6f2bae1b4dba00630743f16831f8533f7b5dd"
+      },
+      {
+        "unit": "comparators/AMTSA/ced_problem.cpp",
+        "tokens": 618797,
+        "sha256": "ce1af07d0d0d5dc469fd26a831d5c000f2158941f349df3390d1b43a3efad295"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DAMTSA_EXACT_COUNTER=1",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/AMTSA/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/AMTSA/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/AMTSA_t1000"
+    ],
+    "binary_sha256": "a0b01e28b7a45737ef893035c0f3768a500968cf587c7ef8719fd20b0a444f93"
+  },
+  {
+    "method": "AMTSA",
+    "scale": 10000,
+    "entry": "comparators/AMTSA/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "comparators/AMTSA/../../common/ced/Problems.h",
+      "comparators/AMTSA/../../common/ced/benchmark_config.h",
+      "comparators/AMTSA/../../common/mpi/../ced/Problems.h",
+      "comparators/AMTSA/../../common/mpi/mpi_support.h",
+      "comparators/AMTSA/amtsa_operators.h",
+      "comparators/AMTSA/ced_problem.cpp",
+      "comparators/AMTSA/ced_problem.h",
+      "comparators/AMTSA/main.cpp",
+      "comparators/AMTSA/search_budget.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/AMTSA/main.cpp",
+        "tokens": 747271,
+        "sha256": "73fc4a67ec1cbda552fdc4953a1140405e982d70d6cd86cb476a6953ba8c7ba1"
+      },
+      {
+        "unit": "comparators/AMTSA/ced_problem.cpp",
+        "tokens": 618797,
+        "sha256": "ce1af07d0d0d5dc469fd26a831d5c000f2158941f349df3390d1b43a3efad295"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DAMTSA_EXACT_COUNTER=1",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/AMTSA/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/AMTSA/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/AMTSA_t10000"
+    ],
+    "binary_sha256": "2fdf2bd61c85e20ae73233a7e3f944b3fb38cef45592b87150a2ea8c15d2dacb"
+  },
+  {
+    "method": "AMTSA",
+    "scale": 100000,
+    "entry": "comparators/AMTSA/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "comparators/AMTSA/../../common/ced/Problems.h",
+      "comparators/AMTSA/../../common/ced/benchmark_config.h",
+      "comparators/AMTSA/../../common/mpi/../ced/Problems.h",
+      "comparators/AMTSA/../../common/mpi/mpi_support.h",
+      "comparators/AMTSA/amtsa_operators.h",
+      "comparators/AMTSA/ced_problem.cpp",
+      "comparators/AMTSA/ced_problem.h",
+      "comparators/AMTSA/main.cpp",
+      "comparators/AMTSA/search_budget.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/AMTSA/main.cpp",
+        "tokens": 747271,
+        "sha256": "f54d21a1aa8c2c7acbf4a3d6ada8638e1fd8caa5ecf35dc880f7214f2e738013"
+      },
+      {
+        "unit": "comparators/AMTSA/ced_problem.cpp",
+        "tokens": 618797,
+        "sha256": "ce1af07d0d0d5dc469fd26a831d5c000f2158941f349df3390d1b43a3efad295"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DAMTSA_EXACT_COUNTER=1",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/AMTSA/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/AMTSA/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/AMTSA_t100000"
+    ],
+    "binary_sha256": "2375bca1c22108a50201a5c7e29cbcaa6840f8d776bb16b7708d74f42a0c832d"
+  },
+  {
+    "method": "AMTSA",
+    "scale": 1000000,
+    "entry": "comparators/AMTSA/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "comparators/AMTSA/../../common/ced/Problems.h",
+      "comparators/AMTSA/../../common/ced/benchmark_config.h",
+      "comparators/AMTSA/../../common/mpi/../ced/Problems.h",
+      "comparators/AMTSA/../../common/mpi/mpi_support.h",
+      "comparators/AMTSA/amtsa_operators.h",
+      "comparators/AMTSA/ced_problem.cpp",
+      "comparators/AMTSA/ced_problem.h",
+      "comparators/AMTSA/main.cpp",
+      "comparators/AMTSA/search_budget.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/AMTSA/main.cpp",
+        "tokens": 747271,
+        "sha256": "92828379e6befd578bf3c3b5be01e16e9f0dc789002cf50f6585278b01758da4"
+      },
+      {
+        "unit": "comparators/AMTSA/ced_problem.cpp",
+        "tokens": 618797,
+        "sha256": "ce1af07d0d0d5dc469fd26a831d5c000f2158941f349df3390d1b43a3efad295"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DAMTSA_EXACT_COUNTER=1",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/AMTSA/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/AMTSA/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/AMTSA_t1000000"
+    ],
+    "binary_sha256": "80b52a31a22f186edb0ab3a3a4173395ff1a4c820985ea45ef306b965ec2cf8c"
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000,
+    "entry": "comparators/NL-SHADE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/NL-SHADE/../../common/evolution/Population.h",
+      "comparators/NL-SHADE/Config.h",
+      "comparators/NL-SHADE/Multimethod.cpp",
+      "comparators/NL-SHADE/Multimethod.h",
+      "comparators/NL-SHADE/MultimethodAde.cpp",
+      "comparators/NL-SHADE/MultimethodMeme.cpp",
+      "comparators/NL-SHADE/NLLocalArchive.h",
+      "comparators/NL-SHADE/NLReferenceRules.h",
+      "comparators/NL-SHADE/ProblemGuidance.h",
+      "comparators/NL-SHADE/Problems.cpp",
+      "comparators/NL-SHADE/Problems.h",
+      "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+      "comparators/NL-SHADE/RecentSchedulingAlgorithms.h",
+      "comparators/NL-SHADE/legacy_driver.cpp",
+      "comparators/NL-SHADE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/NL-SHADE/main.cpp",
+        "tokens": 794014,
+        "sha256": "d89017e0a8e93cee8e540c55d1e664ea0d5b6b6fd222661fe29ac2ea0e49a819"
+      },
+      {
+        "unit": "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+        "tokens": 683973,
+        "sha256": "15af25fa3180327e4387cd1431cbbf0470fbe60d43fe4722d431aef3e3c958b0"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Multimethod.cpp",
+        "tokens": 704712,
+        "sha256": "baf8de2ea31aae8236ac6c5136429bc0f6ed003710abb2f10d45ca3388cb8d39"
+      },
+      {
+        "unit": "comparators/NL-SHADE/MultimethodMeme.cpp",
+        "tokens": 692721,
+        "sha256": "90005839552b84f698c2e578ea5055e5824ef961bcb0237db3660618135613b3"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Problems.cpp",
+        "tokens": 539078,
+        "sha256": "f5ff619cb41d338b5034e134ff6b7310adfca33e88c709f34f3b271387edc552"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/Multimethod.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/MultimethodMeme.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/NL-SHADE_t1000"
+    ],
+    "binary_sha256": "e739c4d76dc8b206e83156535e3d38f694f57d585e9500768dd863693cfc3424"
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 10000,
+    "entry": "comparators/NL-SHADE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/NL-SHADE/../../common/evolution/Population.h",
+      "comparators/NL-SHADE/Config.h",
+      "comparators/NL-SHADE/Multimethod.cpp",
+      "comparators/NL-SHADE/Multimethod.h",
+      "comparators/NL-SHADE/MultimethodAde.cpp",
+      "comparators/NL-SHADE/MultimethodMeme.cpp",
+      "comparators/NL-SHADE/NLLocalArchive.h",
+      "comparators/NL-SHADE/NLReferenceRules.h",
+      "comparators/NL-SHADE/ProblemGuidance.h",
+      "comparators/NL-SHADE/Problems.cpp",
+      "comparators/NL-SHADE/Problems.h",
+      "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+      "comparators/NL-SHADE/RecentSchedulingAlgorithms.h",
+      "comparators/NL-SHADE/legacy_driver.cpp",
+      "comparators/NL-SHADE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/NL-SHADE/main.cpp",
+        "tokens": 794014,
+        "sha256": "4018f3f9b7dc9f2b1364719c1653c43dceb65b63363982df488ffca636a6f878"
+      },
+      {
+        "unit": "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+        "tokens": 683973,
+        "sha256": "15af25fa3180327e4387cd1431cbbf0470fbe60d43fe4722d431aef3e3c958b0"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Multimethod.cpp",
+        "tokens": 704712,
+        "sha256": "054f08fc9f427c08facab9a3e84ab5ce5c75a81d999150679b613572764253a5"
+      },
+      {
+        "unit": "comparators/NL-SHADE/MultimethodMeme.cpp",
+        "tokens": 692721,
+        "sha256": "1fe86d524ac5c73fcdd32c299cc1414ef06ce20720611223ff5c34479b29d3ec"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Problems.cpp",
+        "tokens": 539078,
+        "sha256": "f5ff619cb41d338b5034e134ff6b7310adfca33e88c709f34f3b271387edc552"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/Multimethod.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/MultimethodMeme.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/NL-SHADE_t10000"
+    ],
+    "binary_sha256": "b64dce1c053b00dd13cba4c321a359afa050079ae3819a05f7781c9a6c034a39"
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 100000,
+    "entry": "comparators/NL-SHADE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/NL-SHADE/../../common/evolution/Population.h",
+      "comparators/NL-SHADE/Config.h",
+      "comparators/NL-SHADE/Multimethod.cpp",
+      "comparators/NL-SHADE/Multimethod.h",
+      "comparators/NL-SHADE/MultimethodAde.cpp",
+      "comparators/NL-SHADE/MultimethodMeme.cpp",
+      "comparators/NL-SHADE/NLLocalArchive.h",
+      "comparators/NL-SHADE/NLReferenceRules.h",
+      "comparators/NL-SHADE/ProblemGuidance.h",
+      "comparators/NL-SHADE/Problems.cpp",
+      "comparators/NL-SHADE/Problems.h",
+      "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+      "comparators/NL-SHADE/RecentSchedulingAlgorithms.h",
+      "comparators/NL-SHADE/legacy_driver.cpp",
+      "comparators/NL-SHADE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/NL-SHADE/main.cpp",
+        "tokens": 794014,
+        "sha256": "617c3dcf9335c973a9934e22d83c26371a5cfe6d60dfc4b9c829c4fbca7f03ac"
+      },
+      {
+        "unit": "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+        "tokens": 683973,
+        "sha256": "15af25fa3180327e4387cd1431cbbf0470fbe60d43fe4722d431aef3e3c958b0"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Multimethod.cpp",
+        "tokens": 704712,
+        "sha256": "f9b53c279a68b1077b25b29ef798a2b5973d307fb36be2cf912f79e4c8f5bd6e"
+      },
+      {
+        "unit": "comparators/NL-SHADE/MultimethodMeme.cpp",
+        "tokens": 692721,
+        "sha256": "1fe86d524ac5c73fcdd32c299cc1414ef06ce20720611223ff5c34479b29d3ec"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Problems.cpp",
+        "tokens": 539078,
+        "sha256": "f5ff619cb41d338b5034e134ff6b7310adfca33e88c709f34f3b271387edc552"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/Multimethod.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/MultimethodMeme.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/NL-SHADE_t100000"
+    ],
+    "binary_sha256": "0e59e77db8558cc2057c96f6fde599e9425cb976feaaeb8a3251498d35815585"
+  },
+  {
+    "method": "NL-SHADE",
+    "scale": 1000000,
+    "entry": "comparators/NL-SHADE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/NL-SHADE/../../common/evolution/Population.h",
+      "comparators/NL-SHADE/Config.h",
+      "comparators/NL-SHADE/Multimethod.cpp",
+      "comparators/NL-SHADE/Multimethod.h",
+      "comparators/NL-SHADE/MultimethodAde.cpp",
+      "comparators/NL-SHADE/MultimethodMeme.cpp",
+      "comparators/NL-SHADE/NLLocalArchive.h",
+      "comparators/NL-SHADE/NLReferenceRules.h",
+      "comparators/NL-SHADE/ProblemGuidance.h",
+      "comparators/NL-SHADE/Problems.cpp",
+      "comparators/NL-SHADE/Problems.h",
+      "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+      "comparators/NL-SHADE/RecentSchedulingAlgorithms.h",
+      "comparators/NL-SHADE/legacy_driver.cpp",
+      "comparators/NL-SHADE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/NL-SHADE/main.cpp",
+        "tokens": 793961,
+        "sha256": "21d90341c43facb21a939a98406859426bb9f6a999527ebbfacb6ae49d79722e"
+      },
+      {
+        "unit": "comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+        "tokens": 683973,
+        "sha256": "15af25fa3180327e4387cd1431cbbf0470fbe60d43fe4722d431aef3e3c958b0"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Multimethod.cpp",
+        "tokens": 704712,
+        "sha256": "0883a96a1a4813333b28946dfa97d1e7d8f085e7d0f6e06c519312583510ba36"
+      },
+      {
+        "unit": "comparators/NL-SHADE/MultimethodMeme.cpp",
+        "tokens": 692721,
+        "sha256": "1fe86d524ac5c73fcdd32c299cc1414ef06ce20720611223ff5c34479b29d3ec"
+      },
+      {
+        "unit": "comparators/NL-SHADE/Problems.cpp",
+        "tokens": 539078,
+        "sha256": "f5ff619cb41d338b5034e134ff6b7310adfca33e88c709f34f3b271387edc552"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/RecentSchedulingAlgorithms.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/Multimethod.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/MultimethodMeme.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/NL-SHADE/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/NL-SHADE_t1000000"
+    ],
+    "binary_sha256": "3bbb5865a88d71b59408f001708c433e64361fdd373d60c5c26725b6673d30c9"
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000,
+    "entry": "comparators/SLPSO-ARS/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/SLPSO-ARS/../../common/ced/Problems.h",
+      "comparators/SLPSO-ARS/../../common/evolution/Population.h",
+      "comparators/SLPSO-ARS/Config.h",
+      "comparators/SLPSO-ARS/Multimethod.cpp",
+      "comparators/SLPSO-ARS/Multimethod.h",
+      "comparators/SLPSO-ARS/MultimethodAde.cpp",
+      "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+      "comparators/SLPSO-ARS/ProblemGuidance.h",
+      "comparators/SLPSO-ARS/Problems.cpp",
+      "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+      "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.h",
+      "comparators/SLPSO-ARS/initialization.h",
+      "comparators/SLPSO-ARS/legacy_driver.cpp",
+      "comparators/SLPSO-ARS/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/SLPSO-ARS/main.cpp",
+        "tokens": 798868,
+        "sha256": "969763b8e46689a79581c9d0ad2e1b8580ea13a0d5a4e522a83d99e678d67e10"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+        "tokens": 784828,
+        "sha256": "b9434b04f7d3d5f3fa9d42048c24b5de3dc0939d554d832e6987bcf1c009202f"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Multimethod.cpp",
+        "tokens": 812574,
+        "sha256": "27cb9906b66fdcc1a1804fdfcf643bd9e5d819a04717cc917d35e7177f1c860a"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+        "tokens": 692709,
+        "sha256": "95f486c28ca5ce9a777328541cf9c3618387697bf7718a64340e560499f3790b"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Problems.cpp",
+        "tokens": 748301,
+        "sha256": "f3677901c541e7558c05b1063a6f6ad95922f6c4d35ac957e4590cb72d8152d7"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/Multimethod.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/MultimethodMeme.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/SLPSO-ARS_t1000"
+    ],
+    "binary_sha256": "09fc1b39812bf4d236b19b37f9bce483ec6dc573f268fdebd4871df47fbac7ac"
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 10000,
+    "entry": "comparators/SLPSO-ARS/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/SLPSO-ARS/../../common/ced/Problems.h",
+      "comparators/SLPSO-ARS/../../common/evolution/Population.h",
+      "comparators/SLPSO-ARS/Config.h",
+      "comparators/SLPSO-ARS/Multimethod.cpp",
+      "comparators/SLPSO-ARS/Multimethod.h",
+      "comparators/SLPSO-ARS/MultimethodAde.cpp",
+      "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+      "comparators/SLPSO-ARS/ProblemGuidance.h",
+      "comparators/SLPSO-ARS/Problems.cpp",
+      "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+      "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.h",
+      "comparators/SLPSO-ARS/initialization.h",
+      "comparators/SLPSO-ARS/legacy_driver.cpp",
+      "comparators/SLPSO-ARS/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/SLPSO-ARS/main.cpp",
+        "tokens": 798868,
+        "sha256": "2ec8702fc45f96835183af029f9d433f6d8c65d16321d13ed86a5d866089742e"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+        "tokens": 784828,
+        "sha256": "b9434b04f7d3d5f3fa9d42048c24b5de3dc0939d554d832e6987bcf1c009202f"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Multimethod.cpp",
+        "tokens": 812574,
+        "sha256": "3baddd22d61bcaf4e196e8fbfa307c798e01a2e22a575da2bf93c4c82c2c9e48"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+        "tokens": 692709,
+        "sha256": "dfa618b4643f665178e3dbbbace328e2f9160f89fe49a7b9066c1b4dda0c0e5d"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Problems.cpp",
+        "tokens": 748301,
+        "sha256": "f3677901c541e7558c05b1063a6f6ad95922f6c4d35ac957e4590cb72d8152d7"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/Multimethod.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/MultimethodMeme.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/SLPSO-ARS_t10000"
+    ],
+    "binary_sha256": "c5206834d96cb5fcb30db49e8f7f27765e656e2e2df898a14d2cac59858fc062"
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 100000,
+    "entry": "comparators/SLPSO-ARS/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/SLPSO-ARS/../../common/ced/Problems.h",
+      "comparators/SLPSO-ARS/../../common/evolution/Population.h",
+      "comparators/SLPSO-ARS/Config.h",
+      "comparators/SLPSO-ARS/Multimethod.cpp",
+      "comparators/SLPSO-ARS/Multimethod.h",
+      "comparators/SLPSO-ARS/MultimethodAde.cpp",
+      "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+      "comparators/SLPSO-ARS/ProblemGuidance.h",
+      "comparators/SLPSO-ARS/Problems.cpp",
+      "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+      "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.h",
+      "comparators/SLPSO-ARS/initialization.h",
+      "comparators/SLPSO-ARS/legacy_driver.cpp",
+      "comparators/SLPSO-ARS/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/SLPSO-ARS/main.cpp",
+        "tokens": 798868,
+        "sha256": "f8d2e5c67147c1a474aa00d0e309b5bbcce55c0465f3e3f0bfcd895fc9962733"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+        "tokens": 784828,
+        "sha256": "b9434b04f7d3d5f3fa9d42048c24b5de3dc0939d554d832e6987bcf1c009202f"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Multimethod.cpp",
+        "tokens": 812574,
+        "sha256": "1a22fd648e9d68eee9efe1afdb08b85b1eda76b9937d0ee1fff9b2fdcd214814"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+        "tokens": 692709,
+        "sha256": "dfa618b4643f665178e3dbbbace328e2f9160f89fe49a7b9066c1b4dda0c0e5d"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Problems.cpp",
+        "tokens": 748301,
+        "sha256": "f3677901c541e7558c05b1063a6f6ad95922f6c4d35ac957e4590cb72d8152d7"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/Multimethod.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/MultimethodMeme.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/SLPSO-ARS_t100000"
+    ],
+    "binary_sha256": "9f1942253fe4fbd8a1da94c019ad541c3af7c513ae26427eb745d82b70998595"
+  },
+  {
+    "method": "SLPSO-ARS",
+    "scale": 1000000,
+    "entry": "comparators/SLPSO-ARS/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/SLPSO-ARS/../../common/ced/Problems.h",
+      "comparators/SLPSO-ARS/../../common/evolution/Population.h",
+      "comparators/SLPSO-ARS/Config.h",
+      "comparators/SLPSO-ARS/Multimethod.cpp",
+      "comparators/SLPSO-ARS/Multimethod.h",
+      "comparators/SLPSO-ARS/MultimethodAde.cpp",
+      "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+      "comparators/SLPSO-ARS/ProblemGuidance.h",
+      "comparators/SLPSO-ARS/Problems.cpp",
+      "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+      "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.h",
+      "comparators/SLPSO-ARS/initialization.h",
+      "comparators/SLPSO-ARS/legacy_driver.cpp",
+      "comparators/SLPSO-ARS/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/SLPSO-ARS/main.cpp",
+        "tokens": 798815,
+        "sha256": "ea73bf0d108be74bc6ba2b07ac1a63e1473484668175645b9b05f86ea9be3345"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+        "tokens": 784828,
+        "sha256": "b9434b04f7d3d5f3fa9d42048c24b5de3dc0939d554d832e6987bcf1c009202f"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Multimethod.cpp",
+        "tokens": 812574,
+        "sha256": "4ec88054efdb2c4c18119ffdc6573dd78acb2d0ab175379c798d97d87ed52362"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/MultimethodMeme.cpp",
+        "tokens": 692709,
+        "sha256": "dfa618b4643f665178e3dbbbace328e2f9160f89fe49a7b9066c1b4dda0c0e5d"
+      },
+      {
+        "unit": "comparators/SLPSO-ARS/Problems.cpp",
+        "tokens": 748301,
+        "sha256": "f3677901c541e7558c05b1063a6f6ad95922f6c4d35ac957e4590cb72d8152d7"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/RecentSchedulingAlgorithms.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/Multimethod.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/MultimethodMeme.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/SLPSO-ARS/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/SLPSO-ARS_t1000000"
+    ],
+    "binary_sha256": "9a374fa96ee5842e0241a6bd6b2f6dea35cd4a42be7638d685dbe614e6374b48"
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000,
+    "entry": "comparators/MetaDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/MetaDE/../../common/ced/Problems.h",
+      "comparators/MetaDE/../../common/ced/benchmark_config.h",
+      "comparators/MetaDE/../../common/ced/ced_problem.h",
+      "comparators/MetaDE/../../common/mpi/../ced/Problems.h",
+      "comparators/MetaDE/../../common/mpi/mpi_support.h",
+      "comparators/MetaDE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/MetaDE/main.cpp",
+        "tokens": 751318,
+        "sha256": "31e355cefb417b75c33e50926e97fab3dbb867d7b06990be11140135e1c89238"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/MetaDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/MetaDE_t1000"
+    ],
+    "binary_sha256": "277b1d361e6efb592634b27ff31580ff756e8a6dc9b96491aaabac06977389f5"
+  },
+  {
+    "method": "MetaDE",
+    "scale": 10000,
+    "entry": "comparators/MetaDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/MetaDE/../../common/ced/Problems.h",
+      "comparators/MetaDE/../../common/ced/benchmark_config.h",
+      "comparators/MetaDE/../../common/ced/ced_problem.h",
+      "comparators/MetaDE/../../common/mpi/../ced/Problems.h",
+      "comparators/MetaDE/../../common/mpi/mpi_support.h",
+      "comparators/MetaDE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/MetaDE/main.cpp",
+        "tokens": 751318,
+        "sha256": "6526842d991ff17315984faa33e77b4dc2be65bdcb2d88b6087605193233206f"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/MetaDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/MetaDE_t10000"
+    ],
+    "binary_sha256": "b41b71420288e5e13deaa2c57c6c1c8621f19b2ea7c9dea49fd292d3eaa96e55"
+  },
+  {
+    "method": "MetaDE",
+    "scale": 100000,
+    "entry": "comparators/MetaDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/MetaDE/../../common/ced/Problems.h",
+      "comparators/MetaDE/../../common/ced/benchmark_config.h",
+      "comparators/MetaDE/../../common/ced/ced_problem.h",
+      "comparators/MetaDE/../../common/mpi/../ced/Problems.h",
+      "comparators/MetaDE/../../common/mpi/mpi_support.h",
+      "comparators/MetaDE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/MetaDE/main.cpp",
+        "tokens": 751318,
+        "sha256": "fbed7c04da1311747d3164d640b2b835920415d00e042b66121fad5b3f020c45"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/MetaDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/MetaDE_t100000"
+    ],
+    "binary_sha256": "57a754eb3918324daff8f757f1df66b2f8c396dec22e46d1fc35b97b02f0bed3"
+  },
+  {
+    "method": "MetaDE",
+    "scale": 1000000,
+    "entry": "comparators/MetaDE/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/Problems.cpp",
+      "common/ced/Problems.h",
+      "common/ced/ced_problem.cpp",
+      "common/ced/ced_problem.h",
+      "comparators/MetaDE/../../common/ced/Problems.h",
+      "comparators/MetaDE/../../common/ced/benchmark_config.h",
+      "comparators/MetaDE/../../common/ced/ced_problem.h",
+      "comparators/MetaDE/../../common/mpi/../ced/Problems.h",
+      "comparators/MetaDE/../../common/mpi/mpi_support.h",
+      "comparators/MetaDE/main.cpp"
+    ],
+    "units": [
+      {
+        "unit": "comparators/MetaDE/main.cpp",
+        "tokens": 751318,
+        "sha256": "0d3e9198432244b60478d9d3b90f9f6db87213242007bde9f53f246a77848234"
+      },
+      {
+        "unit": "common/ced/ced_problem.cpp",
+        "tokens": 618710,
+        "sha256": "5166447b2c0eab65561eaf72db0f912ba6dd9adca14fea5018f53588b534e4b4"
+      },
+      {
+        "unit": "common/ced/Problems.cpp",
+        "tokens": 539051,
+        "sha256": "c3cbfb1ec915ca021418c60fe1b0476b46c704bf0471190d0096c79c8de6e5f3"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DVERBOSE_OUTPUT=0",
+      "-DCONVERGENCE_TRACE=1",
+      "-DSEARCH_EXACT_EVALUATION_BUDGET=400",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/MetaDE/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/MetaDE_t1000000"
+    ],
+    "binary_sha256": "f100dfe9aac20596cbe41f577153930b0ea102817a0893b67c186d64e0058ed1"
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000,
+    "entry": "comparators/DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/DTGP/../../common/ced/benchmark_config.h",
+      "comparators/DTGP/../../common/gp/am_reference.h",
+      "comparators/DTGP/../../common/gp/input_ranges.h",
+      "comparators/DTGP/../../common/gp/policy.h",
+      "comparators/DTGP/Problems.cpp",
+      "comparators/DTGP/Problems.h",
+      "comparators/DTGP/ced_problem.cpp",
+      "comparators/DTGP/ced_problem.h",
+      "comparators/DTGP/dispatch.h",
+      "comparators/DTGP/main.cpp",
+      "comparators/DTGP/mpi_support.h",
+      "comparators/DTGP/prepared_tree.h",
+      "comparators/DTGP/search_core.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 766182,
+        "sha256": "6859b9df4c24d080768f694bd72a35f5d603e00e006fcf67101f7cdac25bb89e"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=0",
+      "-DPROXY_MODE=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DAM_ENABLED=0",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/DTGP_t1000"
+    ],
+    "binary_sha256": "26888c878fce8349eeba51b7a97ebc5d8f3c749ed89bac47da8b96ba6c3811e3"
+  },
+  {
+    "method": "DTGP",
+    "scale": 10000,
+    "entry": "comparators/DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/DTGP/../../common/ced/benchmark_config.h",
+      "comparators/DTGP/../../common/gp/am_reference.h",
+      "comparators/DTGP/../../common/gp/input_ranges.h",
+      "comparators/DTGP/../../common/gp/policy.h",
+      "comparators/DTGP/Problems.cpp",
+      "comparators/DTGP/Problems.h",
+      "comparators/DTGP/ced_problem.cpp",
+      "comparators/DTGP/ced_problem.h",
+      "comparators/DTGP/dispatch.h",
+      "comparators/DTGP/main.cpp",
+      "comparators/DTGP/mpi_support.h",
+      "comparators/DTGP/prepared_tree.h",
+      "comparators/DTGP/search_core.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 766182,
+        "sha256": "bbd05956ddb88763a9253b7789bb9c02954292361cea9c5acde60762be290bfb"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=0",
+      "-DPROXY_MODE=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DAM_ENABLED=0",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/DTGP_t10000"
+    ],
+    "binary_sha256": "7dc84a0589b8082a2f2e9a505a59284bc4bcc193255e7c69269c65a9f219764f"
+  },
+  {
+    "method": "DTGP",
+    "scale": 100000,
+    "entry": "comparators/DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/DTGP/../../common/ced/benchmark_config.h",
+      "comparators/DTGP/../../common/gp/am_reference.h",
+      "comparators/DTGP/../../common/gp/input_ranges.h",
+      "comparators/DTGP/../../common/gp/policy.h",
+      "comparators/DTGP/Problems.cpp",
+      "comparators/DTGP/Problems.h",
+      "comparators/DTGP/ced_problem.cpp",
+      "comparators/DTGP/ced_problem.h",
+      "comparators/DTGP/dispatch.h",
+      "comparators/DTGP/main.cpp",
+      "comparators/DTGP/mpi_support.h",
+      "comparators/DTGP/prepared_tree.h",
+      "comparators/DTGP/search_core.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 766182,
+        "sha256": "562420a97b02c6fa784e17163c9d2d7b0c17cfb55ffeff14c10541d93cb56ca2"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=0",
+      "-DPROXY_MODE=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DAM_ENABLED=0",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/DTGP_t100000"
+    ],
+    "binary_sha256": "ac0c7cd84aa0de892ac8a2bccb8f517bd39a1b1f927f4638dd53080c281fd2fc"
+  },
+  {
+    "method": "DTGP",
+    "scale": 1000000,
+    "entry": "comparators/DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/DTGP/../../common/ced/benchmark_config.h",
+      "comparators/DTGP/../../common/gp/am_reference.h",
+      "comparators/DTGP/../../common/gp/input_ranges.h",
+      "comparators/DTGP/../../common/gp/policy.h",
+      "comparators/DTGP/Problems.cpp",
+      "comparators/DTGP/Problems.h",
+      "comparators/DTGP/ced_problem.cpp",
+      "comparators/DTGP/ced_problem.h",
+      "comparators/DTGP/dispatch.h",
+      "comparators/DTGP/main.cpp",
+      "comparators/DTGP/mpi_support.h",
+      "comparators/DTGP/prepared_tree.h",
+      "comparators/DTGP/search_core.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 766182,
+        "sha256": "45882b0b269472a5e3a9db9109358ad41fb26fdf881d70b1c4c0dc6f35cd089d"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=0",
+      "-DPROXY_MODE=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DAM_ENABLED=0",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/DTGP_t1000000"
+    ],
+    "binary_sha256": "06e2383a470e0a1207cffe760203204a309cb3a95489c3abb8abd9f829de3ccb"
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000,
+    "entry": "comparators/DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/DTGP/../../common/ced/benchmark_config.h",
+      "comparators/DTGP/../../common/gp/am_reference.h",
+      "comparators/DTGP/../../common/gp/input_ranges.h",
+      "comparators/DTGP/../../common/gp/policy.h",
+      "comparators/DTGP/Problems.cpp",
+      "comparators/DTGP/Problems.h",
+      "comparators/DTGP/ced_problem.cpp",
+      "comparators/DTGP/ced_problem.h",
+      "comparators/DTGP/dispatch.h",
+      "comparators/DTGP/main.cpp",
+      "comparators/DTGP/mpi_support.h",
+      "comparators/DTGP/prepared_tree.h",
+      "comparators/DTGP/search_core.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 766182,
+        "sha256": "c602b7acfd5f4c06130aeb6b6ab69c415aca0c8b0366ad7cbc8e96a5e95692e9"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=0",
+      "-DPROXY_MODE=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DAM_ENABLED=1",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/DTGP-AM_t1000"
+    ],
+    "binary_sha256": "fb124a38f1f2726bec201e1bef18fcd9613b1911bbf2448638acace1a2c391c7"
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 10000,
+    "entry": "comparators/DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/DTGP/../../common/ced/benchmark_config.h",
+      "comparators/DTGP/../../common/gp/am_reference.h",
+      "comparators/DTGP/../../common/gp/input_ranges.h",
+      "comparators/DTGP/../../common/gp/policy.h",
+      "comparators/DTGP/Problems.cpp",
+      "comparators/DTGP/Problems.h",
+      "comparators/DTGP/ced_problem.cpp",
+      "comparators/DTGP/ced_problem.h",
+      "comparators/DTGP/dispatch.h",
+      "comparators/DTGP/main.cpp",
+      "comparators/DTGP/mpi_support.h",
+      "comparators/DTGP/prepared_tree.h",
+      "comparators/DTGP/search_core.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 766182,
+        "sha256": "b95624a5d0554247770996eaf3e76ad56dc0fbd4f036b365284786d78c8d747c"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=0",
+      "-DPROXY_MODE=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DAM_ENABLED=1",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/DTGP-AM_t10000"
+    ],
+    "binary_sha256": "608e8bd33f81fe02a55e2fc0ab1579a997f2373f0fe3436960ce598e0d4cfa28"
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 100000,
+    "entry": "comparators/DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/DTGP/../../common/ced/benchmark_config.h",
+      "comparators/DTGP/../../common/gp/am_reference.h",
+      "comparators/DTGP/../../common/gp/input_ranges.h",
+      "comparators/DTGP/../../common/gp/policy.h",
+      "comparators/DTGP/Problems.cpp",
+      "comparators/DTGP/Problems.h",
+      "comparators/DTGP/ced_problem.cpp",
+      "comparators/DTGP/ced_problem.h",
+      "comparators/DTGP/dispatch.h",
+      "comparators/DTGP/main.cpp",
+      "comparators/DTGP/mpi_support.h",
+      "comparators/DTGP/prepared_tree.h",
+      "comparators/DTGP/search_core.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 766182,
+        "sha256": "a977bed8b7ea5fb39a557a522082ed57329317f17781f75f3d7479d0aad5f408"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=0",
+      "-DPROXY_MODE=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DAM_ENABLED=1",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/DTGP-AM_t100000"
+    ],
+    "binary_sha256": "44a68fd471998562fdd41d046f0ba5b17b0d65850151e329307b3e02839e141e"
+  },
+  {
+    "method": "DTGP-AM",
+    "scale": 1000000,
+    "entry": "comparators/DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "comparators/DTGP/../../common/ced/benchmark_config.h",
+      "comparators/DTGP/../../common/gp/am_reference.h",
+      "comparators/DTGP/../../common/gp/input_ranges.h",
+      "comparators/DTGP/../../common/gp/policy.h",
+      "comparators/DTGP/Problems.cpp",
+      "comparators/DTGP/Problems.h",
+      "comparators/DTGP/ced_problem.cpp",
+      "comparators/DTGP/ced_problem.h",
+      "comparators/DTGP/dispatch.h",
+      "comparators/DTGP/main.cpp",
+      "comparators/DTGP/mpi_support.h",
+      "comparators/DTGP/prepared_tree.h",
+      "comparators/DTGP/search_core.h"
+    ],
+    "units": [
+      {
+        "unit": "comparators/DTGP/main.cpp",
+        "tokens": 766182,
+        "sha256": "4f8e8a7a6b786a4ec42a08950d231e00ccc1d8e1f77dee38810d60e8e175582b"
+      },
+      {
+        "unit": "comparators/DTGP/ced_problem.cpp",
+        "tokens": 618268,
+        "sha256": "5b2bfa749a367212cac46cc5e73fee04b3bbdd25f8bd176212fedd488c58d999"
+      },
+      {
+        "unit": "comparators/DTGP/Problems.cpp",
+        "tokens": 539549,
+        "sha256": "81909734f169eac9de477ddefb6c68feca026a8ada9188baf89b12b3d5dea765"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=0",
+      "-DPROXY_MODE=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DAM_ENABLED=1",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/comparators/DTGP/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/DTGP-AM_t1000000"
+    ],
+    "binary_sha256": "c3a4d75bdfa4eef4bd9e4ff23378ddf7b25a66ba0ee2bc7d9b663787103e752f"
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000,
+    "entry": "CED_schedule/UCP-DCDTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-DCDTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/benchmark_config.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/encoding_adapter/../ucp/Problems.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/encoding_adapter/ced_problem.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../mpi/gp_support.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../input_ranges.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../policy.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../tree/prepared_tree.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../tree/rule_coordinate.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/direct_encoding.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/resource_encoding.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/search_core.h",
+      "CED_schedule/UCP-DCDTGP/main.cpp",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/encoding_adapter/../ucp/Problems.h",
+      "common/ced/encoding_adapter/ced_problem.cpp",
+      "common/ced/encoding_adapter/ced_problem.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "8b6c00a2668a85f98bd319d01225050aaeeba916611e10d56bc48850e09542ec"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DENCODING_MODE=1",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-DCDTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/encoding_adapter/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-DCDTGP_t1000"
+    ],
+    "binary_sha256": "bcdebbc38c83c77c2cdcf1585b4700a00d2348a90e740944beffab6353ac9b17"
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 10000,
+    "entry": "CED_schedule/UCP-DCDTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-DCDTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/benchmark_config.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/encoding_adapter/../ucp/Problems.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/encoding_adapter/ced_problem.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../mpi/gp_support.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../input_ranges.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../policy.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../tree/prepared_tree.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../tree/rule_coordinate.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/direct_encoding.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/resource_encoding.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/search_core.h",
+      "CED_schedule/UCP-DCDTGP/main.cpp",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/encoding_adapter/../ucp/Problems.h",
+      "common/ced/encoding_adapter/ced_problem.cpp",
+      "common/ced/encoding_adapter/ced_problem.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "6d6fbefa01958329c000d8cb5e4216b3f04b058b9d940f19a59ac43dde65846b"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DENCODING_MODE=1",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-DCDTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/encoding_adapter/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-DCDTGP_t10000"
+    ],
+    "binary_sha256": "1ae3dfc519cebb61fd260e6b5e1b491d33243ac044a44f3ea162c8dcaa3ea2fa"
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 100000,
+    "entry": "CED_schedule/UCP-DCDTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-DCDTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/benchmark_config.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/encoding_adapter/../ucp/Problems.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/encoding_adapter/ced_problem.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../mpi/gp_support.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../input_ranges.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../policy.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../tree/prepared_tree.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../tree/rule_coordinate.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/direct_encoding.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/resource_encoding.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/search_core.h",
+      "CED_schedule/UCP-DCDTGP/main.cpp",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/encoding_adapter/../ucp/Problems.h",
+      "common/ced/encoding_adapter/ced_problem.cpp",
+      "common/ced/encoding_adapter/ced_problem.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "dd4ce9bc966aa64c52d7073840a68f021a0f4895fe69a315a1a585f6317f3949"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DENCODING_MODE=1",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-DCDTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/encoding_adapter/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-DCDTGP_t100000"
+    ],
+    "binary_sha256": "cdac9a71cc7c0702e86439f40f103ad859486407542385c85bd391df83559630"
+  },
+  {
+    "method": "UCP-DCDTGP",
+    "scale": 1000000,
+    "entry": "CED_schedule/UCP-DCDTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-DCDTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/benchmark_config.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/encoding_adapter/../ucp/Problems.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../ced/encoding_adapter/ced_problem.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../../mpi/gp_support.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../input_ranges.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../policy.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../tree/prepared_tree.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/../tree/rule_coordinate.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/direct_encoding.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/resource_encoding.h",
+      "CED_schedule/UCP-DCDTGP/../../common/gp/encoding/search_core.h",
+      "CED_schedule/UCP-DCDTGP/main.cpp",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/encoding_adapter/../ucp/Problems.h",
+      "common/ced/encoding_adapter/ced_problem.cpp",
+      "common/ced/encoding_adapter/ced_problem.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DCDTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "30241278defb9049751081d1f9ceaf42195a2183d4fb03587752fc8af16bdeb9"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DENCODING_MODE=1",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-DCDTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/encoding_adapter/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-DCDTGP_t1000000"
+    ],
+    "binary_sha256": "b8c60c950e6294dfa1a2c18f1d7a23007dc4b1f15edea1f0ac80cd547818a6cd"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000,
+    "entry": "CED_schedule/UCP-DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-DTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/benchmark_config.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/encoding_adapter/../ucp/Problems.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/encoding_adapter/ced_problem.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../mpi/gp_support.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../input_ranges.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../policy.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../tree/prepared_tree.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../tree/rule_coordinate.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/direct_encoding.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/resource_encoding.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/search_core.h",
+      "CED_schedule/UCP-DTGP/main.cpp",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/encoding_adapter/../ucp/Problems.h",
+      "common/ced/encoding_adapter/ced_problem.cpp",
+      "common/ced/encoding_adapter/ced_problem.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "295e97f42de9f5bfd5f62af179978e219027ad32b46620d709f0201188f04683"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DENCODING_MODE=2",
+      "-DTNUM=1000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/encoding_adapter/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-DTGP_t1000"
+    ],
+    "binary_sha256": "5d03a1ab747b63a727a68b129a8a667284dd157f7daaaf2a3f118851c3441241"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 10000,
+    "entry": "CED_schedule/UCP-DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-DTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/benchmark_config.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/encoding_adapter/../ucp/Problems.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/encoding_adapter/ced_problem.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../mpi/gp_support.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../input_ranges.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../policy.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../tree/prepared_tree.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../tree/rule_coordinate.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/direct_encoding.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/resource_encoding.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/search_core.h",
+      "CED_schedule/UCP-DTGP/main.cpp",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/encoding_adapter/../ucp/Problems.h",
+      "common/ced/encoding_adapter/ced_problem.cpp",
+      "common/ced/encoding_adapter/ced_problem.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "f264d0d848066291e74fb1079a9176bd7addc1bf1cb9fa0b69b6f1b0afa6389e"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DENCODING_MODE=2",
+      "-DTNUM=10000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/encoding_adapter/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-DTGP_t10000"
+    ],
+    "binary_sha256": "26012cea5bf3769180758c4e8d1825861e8c84db93b213b6662093f0b1dd1f11"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 100000,
+    "entry": "CED_schedule/UCP-DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-DTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/benchmark_config.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/encoding_adapter/../ucp/Problems.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/encoding_adapter/ced_problem.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../mpi/gp_support.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../input_ranges.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../policy.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../tree/prepared_tree.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../tree/rule_coordinate.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/direct_encoding.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/resource_encoding.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/search_core.h",
+      "CED_schedule/UCP-DTGP/main.cpp",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/encoding_adapter/../ucp/Problems.h",
+      "common/ced/encoding_adapter/ced_problem.cpp",
+      "common/ced/encoding_adapter/ced_problem.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "b7e8daa96c9e84ccee8d761597f4aa638fde62618db53ff907aa905c0fe980a7"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DENCODING_MODE=2",
+      "-DTNUM=100000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/encoding_adapter/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-DTGP_t100000"
+    ],
+    "binary_sha256": "dc92c1ab511352ce8dbb90787cf56ee2ddd990d59256cabe0caae2612bfa5914"
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000000,
+    "entry": "CED_schedule/UCP-DTGP/main.cpp",
+    "status": "built_one_main_and_identical_preprocessed_tokens",
+    "dependencies": [
+      "CED_schedule/UCP-DTGP/../../common/gp/am_reference.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/benchmark_config.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/encoding_adapter/../ucp/Problems.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../ced/encoding_adapter/ced_problem.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../mpi/../ced/ucp/Problems.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../../mpi/gp_support.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../input_ranges.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../policy.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../tree/prepared_tree.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/../tree/rule_coordinate.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/direct_encoding.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/resource_encoding.h",
+      "CED_schedule/UCP-DTGP/../../common/gp/encoding/search_core.h",
+      "CED_schedule/UCP-DTGP/main.cpp",
+      "MPI:mpi.h",
+      "MPI:mpi_proto.h",
+      "MPI:mpicxx.h",
+      "common/ced/encoding_adapter/../ucp/Problems.h",
+      "common/ced/encoding_adapter/ced_problem.cpp",
+      "common/ced/encoding_adapter/ced_problem.h",
+      "common/ced/ucp/../../gp/surrogate/masks.h",
+      "common/ced/ucp/Problems.cpp",
+      "common/ced/ucp/Problems.h"
+    ],
+    "units": [
+      {
+        "unit": "CED_schedule/UCP-DTGP/main.cpp",
+        "tokens": 774288,
+        "sha256": "e9a68b2e1e282c1eea0599db8bb3139e9693a91055c55a2ec77e3bdff1006274"
+      },
+      {
+        "unit": "common/ced/encoding_adapter/ced_problem.cpp",
+        "tokens": 618252,
+        "sha256": "020a320aff2a72a6fbd5e15973120f5411cf847f77cf004e7261cef372c6022b"
+      },
+      {
+        "unit": "common/ced/ucp/Problems.cpp",
+        "tokens": 692118,
+        "sha256": "7b54b32881c4051515c71c344ad29bbd3f7a15ccca8fcb8d7fceb0cd10c693dc"
+      }
+    ],
+    "build_command": [
+      "<workspace>/.local/mpich/bin/mpic++",
+      "-std=c++17",
+      "-O2",
+      "-DUSE_MPI",
+      "-DDECODER=2",
+      "-DMAXGEN=50",
+      "-DPOPSIZE=8",
+      "-DBASE_SEED=20260616",
+      "-DMPI_INDEPENDENT_SEED=0",
+      "-DGLOBAL_SEARCH_ENABLED=0",
+      "-DMEME_SEARCH_MODE=0",
+      "-DCONTROL_POLICY=1",
+      "-DPROXY_MODE=2",
+      "-DAM_ENABLED=0",
+      "-DTREE_ARCHIVE_CAPACITY=8",
+      "-DPROXY_ERROR_STATS_FIXED=1",
+      "-DPROXY_CHOOSE_CROSS_SIDE=9",
+      "-DDTGP_RULE_ONLY_ACTIVE",
+      "-DDTGP_FUSED_ELITE",
+      "-DDTGP_SPARSE_TERMINALS",
+      "-DDTGP_REUSE_EXPANDED",
+      "-DDTGP_BATCH_TREE",
+      "-DENABLE_SUPPORT=1",
+      "-DDTGP_RANK_PROFILE",
+      "-DDTGP_FAST_EXPAND",
+      "-DDTGP_MEMO_LINK",
+      "-DDTGP_SINGLE_NODE",
+      "-DENCODING_MODE=2",
+      "-DTNUM=1000000",
+      "<workspace>/output/github15_audit_20261208/checkout/CED_schedule/UCP-DTGP/main.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/encoding_adapter/ced_problem.cpp",
+      "<workspace>/output/github15_audit_20261208/checkout/common/ced/ucp/Problems.cpp",
+      "-o",
+      "<workspace>/output/github15_audit_20261208/checkout/build/UCP-DTGP_t1000000"
+    ],
+    "binary_sha256": "195e274f6f83c6d4317f47065fd26fe39be9ec0bd67a7beee723286762e4e552"
+  }
+]

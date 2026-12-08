@@ -1,0 +1,17 @@
+Verified existing datamatrix_1000.gz
+Verified existing datamatrix_10000.gz
+Verified existing datamatrix_100000.gz
+Verified existing datamatrix_1000000_compact.gz
+datamatrix_1000.gz: OK
+datamatrix_10000.gz: OK
+datamatrix_100000.gz: OK
+datamatrix_1000000_compact.gz: OK
+Extracting datamatrix_1000.gz -> datamatrix_1000
+Verified existing datamatrix_10000
+Verified existing datamatrix_100000
+Verified existing datamatrix_1000000_compact
+datamatrix_1000: OK
+datamatrix_10000: OK
+datamatrix_100000: OK
+datamatrix_1000000_compact: OK
+All four UCP-SDTGP datasets are ready in /private/var/folders/9d/lvcztw_j247gp99lj8r7k5d00000gn/T/ced_real_dataset_script_6xbar1mp/data

@@ -1,0 +1,22 @@
+[
+  {
+    "asset": "datamatrix_1000.gz",
+    "compressed_sha256": "dfd356d931a89ae3ed5b763502f3a77ecf6e93b1d102d3058e5e0cb52b96cc5f",
+    "raw_sha256": "c1e0cb07395d44dabc3bedcfdfb927f176302d4a182942ca0d67d26451f60ef1"
+  },
+  {
+    "asset": "datamatrix_10000.gz",
+    "compressed_sha256": "67e646b5c2dcf12f996dfefa653de21b9f03f2fab61634acfa923af3753d8fcd",
+    "raw_sha256": "ec76c4e862726f840eb44d17b6b6d01e21134a74384168907f1197161e237aba"
+  },
+  {
+    "asset": "datamatrix_100000.gz",
+    "compressed_sha256": "3a67268a245856d7c8dbe54efad4e77f3b7cc7c779434b7cc24a715137b24cfc",
+    "raw_sha256": "64a660f7fab4413be0ecb14325addb629fdd7c70c155abe6e5170d8f1ba69c4c"
+  },
+  {
+    "asset": "datamatrix_1000000_compact.gz",
+    "compressed_sha256": "76ecf5757c44ecf97705dc0b68c040d2ab41eb89bfc5696c19f5c090a553e314",
+    "raw_sha256": "e8a93f0bb4c1a72d0e1460b495e9c27a6dcf85ed790b5f9c8f28d75bc8cdad37"
+  }
+]
