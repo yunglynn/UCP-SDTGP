@@ -102,7 +102,7 @@ evaluation limits. For an explicit historical matched-seed replication, use
 ## Latest comprehensive audit
 
 [All 15 entrypoints, exact commands and four-scale audit](docs/GITHUB_15_AUDIT.md).
-60 configurations compile; 59/60 runtime pairs pass, with UCP-DTGP million-task runtime pending after signal-9 interruptions. The audit separates numerical evidence from measured runtime variability.
+60 configurations compile; 60/60 runtime pairs pass; the final UCP-DTGP million-task pair completed on 2026-12-09. Earlier interrupted attempts remain excluded. The audit separates numerical evidence from measured runtime variability.
 
 ## Documentation
 

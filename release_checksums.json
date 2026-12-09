@@ -57,7 +57,7 @@
   },
   "README.md": {
     "type": "file",
-    "sha256": "aa2618796b00ab940370c2f8dd00b8f20c63511a04a97e83ba92854208dc854c"
+    "sha256": "30178e8839fea1cee3f01062900ae50c452d3423a31970c530c4d0cebb8e6e86"
   },
   "common/README.md": {
     "type": "file",
@@ -417,7 +417,7 @@
   },
   "docs/GITHUB_15_AUDIT.md": {
     "type": "file",
-    "sha256": "fec8ccb1d9182c14da090f05f5af3d00f38ebe59b5b86c3da2ecba962dacb3bc"
+    "sha256": "62798b69813651ad78b87377fe2a9b6abd62a5d328ce369a8107c6c2a3a6dde7"
   },
   "docs/MetaDE_LICENSE": {
     "type": "file",
@@ -473,7 +473,7 @@
   },
   "docs/validation/github15_audit_20261208/historical_objectives.json": {
     "type": "file",
-    "sha256": "a5e67250be2f8e7e8eb24f41c478c0d205ef7e0c712032339dac171a05e839f9"
+    "sha256": "8421b1a51de2355a11206b79d5e4321735be0a1536f6661a5d0b2ff3ce7b888d"
   },
   "docs/validation/github15_audit_20261208/interrupted_attempts.json": {
     "type": "file",
@@ -2275,6 +2275,86 @@
     "type": "file",
     "sha256": "8c33aa26b55e25654182bb0b63709beddc889241c1be1dbe33e7d06d43651003"
   },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/build.log": {
+    "type": "file",
+    "sha256": "012498bd9bea15c25a2a690fb9dc9498e3b4fc082234c333b5a25bb2db5a8b96"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "3d3c5957892c2f4ea41efe64f7a46c8650a1f2ad228d50867e21976baa8f8fa3"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "a3c1e6d9cbdde8241652f80a6e117d46287d277122c7beb93cc83234592f554b"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "150ed47fe49cfc73db50b7d71c4072518319b7175968da4ccd1946fba400cceb"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "bac125dbaa444b4710b4b6b11dac13c3d2438baca37ce2439fd02933cbcc0f80"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "aa44a23ca5216230065d57b913a496510ba092c06b37995394c88432b3a39324"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "f82f7ed00208ae0175756b60a518a23f1c240c4443a416792ca68faa230a1be2"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "fe8f0cb077ae52622b2ae5d00e330f7708e3c3ce7795d7e17308e14d295c4558"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/github/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "6384304c97fe9afbde24413942d7dd0362e5572a042d920cd9ee4686cce1e05d"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/build.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/launcher.log": {
+    "type": "file",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/rank-0.stdout.log": {
+    "type": "file",
+    "sha256": "b7f419647d1942b90f70a4d08a0d9ae8b15e4b233e71d97957ae31a85ab4ed13"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/rank-1.stdout.log": {
+    "type": "file",
+    "sha256": "a3c1e6d9cbdde8241652f80a6e117d46287d277122c7beb93cc83234592f554b"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/rank-2.stdout.log": {
+    "type": "file",
+    "sha256": "150ed47fe49cfc73db50b7d71c4072518319b7175968da4ccd1946fba400cceb"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/rank-3.stdout.log": {
+    "type": "file",
+    "sha256": "bac125dbaa444b4710b4b6b11dac13c3d2438baca37ce2439fd02933cbcc0f80"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/rank-4.stdout.log": {
+    "type": "file",
+    "sha256": "aa44a23ca5216230065d57b913a496510ba092c06b37995394c88432b3a39324"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/rank-5.stdout.log": {
+    "type": "file",
+    "sha256": "f82f7ed00208ae0175756b60a518a23f1c240c4443a416792ca68faa230a1be2"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/rank-6.stdout.log": {
+    "type": "file",
+    "sha256": "fe8f0cb077ae52622b2ae5d00e330f7708e3c3ce7795d7e17308e14d295c4558"
+  },
+  "docs/validation/github15_audit_20261208/logs/UCP-DTGP/1000000/original/rank-7.stdout.log": {
+    "type": "file",
+    "sha256": "6384304c97fe9afbde24413942d7dd0362e5572a042d920cd9ee4686cce1e05d"
+  },
   "docs/validation/github15_audit_20261208/logs/UCP-SDTGP/1000/github/launcher.log": {
     "type": "file",
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -2583,17 +2663,21 @@
     "type": "file",
     "sha256": "66d3bc617e1fb5fdfbd26a8fbd7f0e25e0fb34d2c382d6c00c5cc826c0f18097"
   },
+  "docs/validation/github15_audit_20261208/retry_20261209_summary.json": {
+    "type": "file",
+    "sha256": "5c1316aeb064a7f50ff2368c93e45a616e09c952f55f566ce6bf90689106dcb1"
+  },
   "docs/validation/github15_audit_20261208/runtime.json": {
     "type": "file",
-    "sha256": "4c0a19ad880ba286fbeefec42071685c9b56b32a33c041e5721d2ffffbfed96c"
+    "sha256": "e49ccc20d189776060d16c602bc5fc2e87517a658731ad8d67e5b90bf2a4c589"
   },
   "docs/validation/github15_audit_20261208/search_timings.csv": {
     "type": "file",
-    "sha256": "899294f92af3c453db611bfa3edfc1c0ff0f0f7da0a877d36b88f3876724b44b"
+    "sha256": "7fc907dfbe93c289149861e399085b0a114ea9aab77d11a635ad31c35ad8175e"
   },
   "docs/validation/github15_audit_20261208/sleep_audit.json": {
     "type": "file",
-    "sha256": "6b3a9ac0421c3ce06ba803f25bdb2ad5d46f5165a5127e98bc17157315913e7e"
+    "sha256": "5918f6a2cd0fd81f6c64f0f61a89782f12c7d9704b29e21d40184e2d212d4fff"
   },
   "docs/validation/logs/AMTSA/baseline/launcher.log": {
     "type": "file",

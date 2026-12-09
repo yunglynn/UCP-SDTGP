@@ -2653,5 +2653,60 @@
         "binary_sha256": "dc92c1ab511352ce8dbb90787cf56ee2ddd990d59256cabe0caae2612bfa5914"
       }
     ]
+  },
+  {
+    "method": "UCP-DTGP",
+    "scale": 1000000,
+    "seed": 20260616,
+    "mpi": 8,
+    "status": "identical_non_timing_output_all_ranks",
+    "runs": [
+      {
+        "kind": "original",
+        "exit_code": 0,
+        "started_unix": 1796791122.716544,
+        "ended_unix": 1796791307.0392761,
+        "elapsed_wall_seconds": 184.3227322101593,
+        "command": [
+          "<workspace>/output/github15_audit_20261208/validation/runtime_retry_20261209_123839/record_mpi.py",
+          "-np",
+          "8",
+          "<workspace>/output/github15_audit_20261208/validation/runtime_retry_20261209_123839/original_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_retry_20261209_123839/original",
+        "binary_path": "<workspace>/output/github15_audit_20261208/validation/runtime_retry_20261209_123839/original_t1000000",
+        "binary_sha256": "187cfaf1709ab0efd59a276cc34c2cf4f1642540f7edff01106f384f1ffd9ad6",
+        "objective": "61.29436734956608",
+        "log_interval_start_unix": 1796791122.716544,
+        "log_interval_end_unix": 1796791307.0392761,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true
+      },
+      {
+        "kind": "github",
+        "exit_code": 0,
+        "started_unix": 1796791309.7780962,
+        "ended_unix": 1796791517.8911371,
+        "elapsed_wall_seconds": 208.11304092407227,
+        "command": [
+          "python3",
+          "tools/run.py",
+          "--method",
+          "UCP-DTGP",
+          "--scale",
+          "1000000",
+          "--binary",
+          "<workspace>/output/github15_audit_20261208/validation/runtime_retry_20261209_123839/published_t1000000"
+        ],
+        "logs": "<workspace>/output/github15_audit_20261208/validation/runtime_retry_20261209_123839/github",
+        "binary_path": "<workspace>/output/github15_audit_20261208/validation/runtime_retry_20261209_123839/published_t1000000",
+        "binary_sha256": "6457d5df59f71669add1f58f53b5affc92d7044d4b1e6789afca6bd3f410c628",
+        "objective": "61.29436734956608",
+        "log_interval_start_unix": 1796791309.7780962,
+        "log_interval_end_unix": 1796791517.8911371,
+        "sleep_overlap_seconds": 0,
+        "timing_valid_no_sleep": true
+      }
+    ]
   }
 ]
